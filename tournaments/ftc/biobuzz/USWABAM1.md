@@ -13,7 +13,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 24 qualificati
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
-[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USWABAM1) · [Livestream](https://ftcwa.live/bardeen)
+[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USWABAM1) · [Livestream](https://www.youtube.com/live/1h77FVxAbQQ)
 
 - Qualification matches played: 24 of 24
 - Teams: 16 · Playoff alliances: 4 · Average OPR: 32.4 · Match margin σ: 22.4

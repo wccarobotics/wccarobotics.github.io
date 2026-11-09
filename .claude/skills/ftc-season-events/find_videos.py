@@ -161,7 +161,8 @@ def main():
         print()
 
     unmatched = [v for v in recent if v["id"] not in matched and FTC_WORDS.search(v["title"])]
-    known = {re.search(r"[\w-]{11}", v["url"]).group(0) for vs in curated.values() if isinstance(vs, list) for v in vs}
+    known = {m.group(0) for vs in curated.values() if isinstance(vs, list) for v in vs
+             if (m := re.search(r"[\w-]{11}", v["url"]))}
     unmatched = [v for v in unmatched if v["id"] not in known]
     if unmatched:
         print("== Recent FTC-looking videos on the channels that didn't match an event")

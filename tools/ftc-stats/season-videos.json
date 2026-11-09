@@ -44,8 +44,25 @@
   "USFLNEM1": [
     { "label": "Livestream", "url": "https://www.youtube.com/live/jD2rz7zcxCg" }
   ],
+  "USWATUM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/HPoPieGB7_k" },
+    { "url": "https://ftcwa.live/2027/turing-lm1", "hide": true, "why": "API link is a redirect to the stream (HPoPieGB7_k); link the video directly" }
+  ],
+  "USWASPM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/fUYoetycsPY" },
+    { "url": "https://ftcwa.live/2027/spencer-lm1", "hide": true, "why": "API link is a redirect to the stream (fUYoetycsPY); link the video directly" }
+  ],
+  "USWASAM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/7VF5ax17flg" },
+    { "url": "https://ftcwa.live/2027/salk-lm1", "hide": true, "why": "API link is a redirect to the stream (7VF5ax17flg); link the video directly" }
+  ],
+  "USWABAM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/1h77FVxAbQQ" },
+    { "url": "https://ftcwa.live/2027/bardeen-lm1", "hide": true, "why": "API link is a redirect to the stream (1h77FVxAbQQ); link the video directly" }
+  ],
   "USWARIM1": [
-    { "label": "Livestream", "url": "https://www.youtube.com/live/DH8gT_3iDLo" }
+    { "label": "Livestream", "url": "https://www.youtube.com/live/DH8gT_3iDLo" },
+    { "url": "https://ftcwa.live/2027/ritchie-lm1", "hide": true, "why": "API link is a redirect to the stream (DH8gT_3iDLo); link the video directly" }
   ],
   "USCALASOS1": [
     { "label": "Livestream", "url": "https://www.youtube.com/live/ShX0K1kBlXQ" },
@@ -63,5 +80,113 @@
   "USOKOKCRM1": [
     { "label": "Livestream part 1", "url": "https://www.youtube.com/live/wdSvEzzNXLI" },
     { "label": "Livestream part 2", "url": "https://www.youtube.com/live/GfnGVDw5u5E" }
+  ],
+  "USWALAM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/sTIfwAaLPzk" },
+    { "url": "https://ftcwa.live/2027/lamarr-lm1", "hide": true, "why": "API link is a redirect to the stream (sTIfwAaLPzk); link the video directly" }
+  ],
+  "USMIBEQ": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/RE0KNvjR07c" },
+    { "url": "https://fimav.us/live/2026/USMIBEQ", "hide": true, "why": "API link is a redirect to the stream (RE0KNvjR07c); link the video directly" }
+  ],
+  "USMICOQ": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/ghEe-5fH_Kw" },
+    { "url": "https://fimav.us/live/2026/USMICOQ", "hide": true, "why": "API link is a redirect to the stream (ghEe-5fH_Kw); link the video directly" }
+  ],
+  "USMIHOQ": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/A5n0Xamahk8" },
+    { "url": "https://fimav.us/live/2026/USMIHOQ", "hide": true, "why": "API link is a redirect to the stream (A5n0Xamahk8); link the video directly" }
+  ],
+  "USMIMIQ1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/jXgqS-2PGvY" },
+    { "url": "https://fimav.us/live/2026/USMIMIQ1", "hide": true, "why": "API link is a redirect to the stream (jXgqS-2PGvY); link the video directly" }
+  ],
+  "USMIROQ": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/FGiUuys_-BE" },
+    { "url": "https://fimav.us/live/2026/USMIROQ", "hide": true, "why": "API link is a redirect to the stream (FGiUuys_-BE); link the video directly" }
+  ],
+  "USMISOQ": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/s47802Jj5uk" },
+    { "url": "https://fimav.us/live/2026/USMISOQ", "hide": true, "why": "API link is a redirect to the stream (s47802Jj5uk); link the video directly" }
+  ],
+  "USPAKSN": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/qfOtpwmt9OY" },
+    { "url": "https://ftcpenn.org/live", "hide": true, "why": "API link is the channel's streams page; the stream is qfOtpwmt9OY" }
+  ],
+  "USCALAESS2": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/dPvQOBl46Lo" },
+    { "url": "https://www.youtube.com/live/a_lZVsHGLx8", "hide": true, "why": "API link is the group's Scrimmage 0 stream (Oct 24)" }
+  ],
+  "USCALACAS2": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/KPBst56_Nxs" }
+  ],
+  "USIAMILKM5": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/H-b0wDS8ydk" }
+  ],
+  "USFLROM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/waLeUhQKQZ4" }
+  ],
+  "USMIWMM2": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/1K5DNOqzuIg" }
+  ],
+  "USWAAGM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/fRfwhG-Eei0" },
+    { "url": "https://ftcwa.live/2027/agnesi-lm1", "hide": true, "why": "API link is a redirect to the stream (fRfwhG-Eei0); link the video directly" }
+  ],
+  "USCALALAS3": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/g64_7TLCO7g" }
+  ],
+  "USTXCEHCM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/5XnsWc7THO4" }
+  ],
+  "USTXCENSM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/5XnsWc7THO4" }
+  ],
+  "USMOKSSTLSM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/OMN4AaLeIdc" }
+  ],
+  "USILCIM6": [
+    { "label": "Video", "url": "https://www.youtube.com/watch?v=A0EMYU9Gn4s" }
+  ],
+  "CAABMOM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/fpYyWn9JR-o" }
+  ],
+  "AUBRQ1": [
+    { "label": "Day 1 livestream", "url": "https://www.youtube.com/live/o9GDkl0h5es" },
+    { "label": "Day 2 livestream", "url": "https://www.youtube.com/live/DDWy6YpjRpU" }
+  ],
+  "AUTBQ": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/nesxS5UsM24" }
+  ],
+  "USIAWINBM4": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/SSusBxIdkrE" }
+  ],
+  "USIAIRISM3": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/ZSGTB9kt9t4" }
+  ],
+  "USILCCM1H1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/LyMeM9eKZg8" }
+  ],
+  "USILCCM1H2": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/LyMeM9eKZg8" }
+  ],
+  "USILNIM5": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/7dYfY69s380" }
+  ],
+  "USOKOKHFM2": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/iHPbeY8czGk" }
+  ],
+  "USTXCEGDM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/pY7lDVwHnJA" }
+  ],
+  "USTXCEGEM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/1Gq5v8ZLZzo" }
+  ],
+  "USWALOM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/WkNPx3frKlg" }
+  ],
+  "USOHSON": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/vp4IWvpS-io" },
+    { "url": "https://youtu.be/lG9PpwTA-P8", "hide": true, "why": "API link is KSS Turtle Friendly (Aug 8, 2026, DECODE), not this event; the stream is vp4IWvpS-io" }
   ]
 }

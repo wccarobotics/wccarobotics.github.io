@@ -158,6 +158,9 @@ Add confirmed videos to `tools/ftc-stats/season-videos.json`, in the order they 
   Look for a recording on the team's YouTube channel (Stars of the Galaxy re-posts its streams
   there a day or so later), and if there's none, hide the API link:
   `{ "url": "https://www.twitch.tv/CHANNEL", "hide": true, "why": "no saved broadcast (checked DATE)" }`.
+  Short links that redirect to a league's current stream (`ftcwa.live/turing`) move on to the next
+  meet's stream: resolve them (`curl -sIL -o /dev/null -w "%{url_effective}" URL`), add the video
+  they point to, and hide the short link.
 
 If a confirmed video came from a channel that isn't in `channels.json`, add the channel (handle from
 `--print "%(uploader_id)s"`) so the next run checks it automatically.

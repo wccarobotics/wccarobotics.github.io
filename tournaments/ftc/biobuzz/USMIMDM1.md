@@ -1,9 +1,9 @@
 ---
 layout: page
-title: "Metro Detroit League Meet Red — Event Stats"
+title: "Metro Detroit Non-Advancement Event Red — Event Stats"
 ---
 
-# Metro Detroit League Meet Red — Event Stats
+# Metro Detroit Non-Advancement Event Red — Event Stats
 
 **October 20, 2026 · Belleville, MI · 2026–27 BIOBUZZ Season**
 
@@ -29,8 +29,6 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 9 qualificatio
 | 5 | 21615 Rocket Robotics | 2-3-0 | 1.80 | 46.2 | 60% | 0% | 0% |
 | 6 | 25828 Comet Robotics | 2-3-0 | 1.60 | 40.6 | 40% | 0% | 0% |
 | 7 | 5559 Holmes RoboHawks | 1-4-0 | 1.00 | 31.0 | 40% | 0% | 0% |
-
-These rankings cover this meet only; the official rankings are league rankings that combine matches from every league meet.
 
 ## Team ratings
 

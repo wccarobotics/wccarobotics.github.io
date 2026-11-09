@@ -23,7 +23,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 44 qualificati
 | Rank | Team | W-L-T | RP | Tiebreak | Swarm% | Pollinator1% | Pollinator2% |
 |---:|---|---:|---:|---:|---:|---:|---:|
 | 1 | 19163 MLP | 5-0-0 | 4.60 | 172.2 | 80% | 80% | 0% |
-| 2 | 21059 XLNC qTECH | 5-0-0 | 4.20 | 141.4 | 100% | 20% | 0% |
+| 2 | 21059 xCylia ꒰(˶• ᴗ •˶)꒱ | 5-0-0 | 4.20 | 141.4 | 100% | 20% | 0% |
 | 3 | 28061 FIZMAT ROBOTICS | 4-1-0 | 3.40 | 105.4 | 80% | 20% | 0% |
 | 4 | 21058 Panheya (ᵔ ◡ ᵔ) | 4-1-0 | 3.40 | 99.8 | 80% | 20% | 0% |
 | 5 | 32728 Celestial | 4-1-0 | 3.40 | 93.2 | 100% | 0% | 0% |
@@ -66,7 +66,7 @@ Computed rankings match the official rankings.
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | 19163 MLP | 5-0-0 | 127.6 | 125.0 | 22.8 | -2.0 | 125.6 | 176.2 | 5.0 | 0.0 |
 | 2 | 21094 SWB | 4-1-0 | 95.2 | 66.6 | 26.7 | -15.4 | 79.8 | 112.2 | 4.5 | -0.5 |
-| 3 | 21059 XLNC qTECH | 5-0-0 | 87.1 | 87.2 | 16.8 | 9.9 | 97.0 | 141.4 | 4.8 | +0.2 |
+| 3 | 21059 xCylia ꒰(˶• ᴗ •˶)꒱ | 5-0-0 | 87.1 | 87.2 | 16.8 | 9.9 | 97.0 | 141.4 | 4.8 | +0.2 |
 | 4 | 28061 FIZMAT ROBOTICS | 4-1-0 | 81.0 | 60.0 | 12.2 | -5.8 | 75.1 | 129.4 | 3.9 | +0.1 |
 | 5 | 21058 Panheya (ᵔ ◡ ᵔ) | 4-1-0 | 72.7 | 74.0 | 23.6 | -2.2 | 70.6 | 103.8 | 4.3 | -0.3 |
 | 6 | 34730 sipisix | 3-2-0 | 56.7 | 54.8 | 1.3 | -12.4 | 44.3 | 86.8 | 3.3 | -0.3 |
@@ -138,7 +138,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 30 | 28061 FIZMAT ROBOTICS | 48.4 | 84.0 | 65% |
 | 31 | 31881 Qazaq style | 48.9 | 70.6 | 65% |
 | 32 | 34155 GPT | 46.4 | 76.8 | 65% |
-| 33 | 21059 XLNC qTECH | 54.3 | 63.7 | 71% |
+| 33 | 21059 xCylia ꒰(˶• ᴗ •˶)꒱ | 54.3 | 63.7 | 71% |
 | 34 | 19163 MLP | 48.6 | 62.7 | 72% |
 | 35 | 24697 SANA | 63.8 | 46.2 | 87% |
 
@@ -150,7 +150,7 @@ Def: differences between teams are consistent with random match-to-match variati
 
 | Alliance | Captain | 1st pick | Record | Result |
 |---:|---|---|---:|---|
-| 1 | 19163 MLP | 21059 XLNC qTECH | 3-2 | Finalist |
+| 1 | 19163 MLP | 21059 xCylia ꒰(˶• ᴗ •˶)꒱ | 3-2 | Finalist |
 | 2 | 28061 FIZMAT ROBOTICS | 34350 OZGE | 1-2 | Out in Lower Bracket Round 4 |
 | 3 | 21058 Panheya (ᵔ ◡ ᵔ) | 32728 Celestial | 4-1 | Winner |
 | 4 | 34111 Delta | 34155 GPT | 0-2 | Out in Lower Bracket Round 3 |
@@ -180,7 +180,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Winning Alliance - Captain | 21058 Panheya (ᵔ ◡ ᵔ) |
 | Winning Alliance - 1st Team Selected | 32728 Celestial |
 | Finalist Alliance - Captain | 19163 MLP |
-| Finalist Alliance - 1st Team Selected | 21059 XLNC qTECH |
+| Finalist Alliance - 1st Team Selected | 21059 xCylia ꒰(˶• ᴗ •˶)꒱ |
 
 ## Glossary
 

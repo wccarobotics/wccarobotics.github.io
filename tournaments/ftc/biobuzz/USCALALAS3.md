@@ -13,7 +13,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 19 qualificati
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
-[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USCALALAS3)
+[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USCALALAS3) · [Livestream](https://www.youtube.com/live/g64_7TLCO7g)
 
 - Qualification matches played: 19 of 19
 - Teams: 15 · Playoff alliances: 4 · Average OPR: 23.8 · Match margin σ: 17.5

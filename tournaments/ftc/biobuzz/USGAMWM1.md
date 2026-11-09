@@ -33,9 +33,9 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 19 qualificati
 | 9 | 11347 CircuitRunners Robotics… | 2-3-0 | 1.80 | 54.2 | 60% | 0% | 0% |
 | 10 | 9686 Raiders of the A.R.C. | 2-3-0 | 1.60 | 49.8 | 40% | 0% | 0% |
 | 11 | 21183 Walton Robotics - RED | 2-3-0 | 1.60 | 43.4 | 20% | 20% | 0% |
-| 12 | 25747 Innovation Academy 2nd … | 2-3-0 | 1.60 | 36.8 | 40% | 0% | 0% |
+| 12 | 25747 Innovation Robotics - S… | 2-3-0 | 1.60 | 36.8 | 40% | 0% | 0% |
 | 13 | 36569 Team Star | 2-3-0 | 1.40 | 58.8 | 20% | 0% | 0% |
-| 14 | 25745 Innovation Academy 1st … | 1-4-0 | 1.20 | 52.2 | 60% | 0% | 0% |
+| 14 | 25745 Innovation Robotics - T… | 1-4-0 | 1.20 | 52.2 | 60% | 0% | 0% |
 | 15 | 37251 Bermy Bots | 0-5-0 | 0.60 | 39.0 | 60% | 0% | 0% |
 
 These rankings cover this meet only; the official rankings are league rankings that combine matches from every league meet.
@@ -49,12 +49,12 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 3 | 23638 Firestorm | 2-3-0 | 43.4 | 43.9 | 15.3 | 9.2 | 52.6 | 67.6 | 3.0 | -1.0 |
 | 4 | 1002 CircuitRunners Robotics… | 4-1-0 | 42.4 | 46.6 | 10.5 | -4.5 | 37.9 | 73.2 | 3.6 | +0.4 |
 | 5 | 21184 Walton Robotics - BLUE | 4-1-0 | 35.6 | 36.2 | 7.3 | 1.8 | 37.4 | 63.2 | 2.8 | +1.2 |
-| 6 | 25745 Innovation Academy 1st … | 1-4-0 | 35.1 | 22.3 | 2.9 | -20.9 | 14.2 | 65.2 | 2.5 | -1.5 |
+| 6 | 25745 Innovation Robotics - T… | 1-4-0 | 35.1 | 22.3 | 2.9 | -20.9 | 14.2 | 65.2 | 2.5 | -1.5 |
 | 7 | 36569 Team Star | 2-3-0 | 26.8 | 23.8 | 11.0 | -12.2 | 14.6 | 62.8 | 2.9 | -0.9 |
 | 8 | 9785 Cronos | 2-3-0 | 26.6 | 27.3 | 5.6 | 1.3 | 27.9 | 54.6 | 2.1 | -0.1 |
 | 9 | 11347 CircuitRunners Robotics… | 2-3-0 | 24.5 | 26.3 | 23.8 | 12.6 | 37.1 | 54.2 | 2.2 | -0.2 |
 | 10 | 26481 Frostbite | 2-3-0 | 22.0 | 22.8 | 9.6 | -12.2 | 9.9 | 46.6 | 1.6 | +0.4 |
-| 11 | 25747 Innovation Academy 2nd … | 2-3-0 | 21.2 | 14.5 | 8.0 | 15.0 | 36.2 | 45.8 | 1.6 | +0.4 |
+| 11 | 25747 Innovation Robotics - S… | 2-3-0 | 21.2 | 14.5 | 8.0 | 15.0 | 36.2 | 45.8 | 1.6 | +0.4 |
 | 12 | 9686 Raiders of the A.R.C. | 2-3-0 | 19.3 | 17.4 | 11.3 | -7.5 | 11.7 | 49.8 | 2.5 | -0.5 |
 | 13 | 14821 Team Rocket | 4-1-0 | 18.8 | 20.4 | 6.3 | -1.6 | 17.2 | 55.6 | 2.9 | +1.1 |
 | 14 | 21183 Walton Robotics - RED | 2-3-0 | 12.5 | 15.0 | 4.1 | 9.6 | 22.1 | 43.4 | 1.4 | +0.6 |
@@ -66,11 +66,11 @@ Def: differences between teams are consistent with random match-to-match variati
 
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
-| 1 | 25747 Innovation Academy 2nd … | 24.6 | 64.3 | 39% |
+| 1 | 25747 Innovation Robotics - S… | 24.6 | 64.3 | 39% |
 | 2 | 26481 Frostbite | 24.6 | 62.9 | 40% |
 | 3 | 9785 Cronos | 26.7 | 67.9 | 40% |
 | 4 | 37251 Bermy Bots | 30.3 | 66.4 | 43% |
-| 5 | 25745 Innovation Academy 1st … | 30.1 | 64.6 | 45% |
+| 5 | 25745 Innovation Robotics - T… | 30.1 | 64.6 | 45% |
 | 6 | 21183 Walton Robotics - RED | 30.9 | 64.2 | 45% |
 | 7 | 23638 Firestorm | 24.2 | 54.3 | 47% |
 | 8 | 11347 CircuitRunners Robotics… | 29.7 | 60.2 | 48% |
