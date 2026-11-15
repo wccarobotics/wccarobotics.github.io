@@ -1,0 +1,152 @@
+{
+ "event": "USWAAGM1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 4789.0,
+   "clock": "1:19:49",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 5530.0,
+   "clock": "1:32:10",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 5988.0,
+   "clock": "1:39:48",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 6563.0,
+   "clock": "1:49:23",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 7063.0,
+   "clock": "1:57:43",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 7450.0,
+   "clock": "2:04:10",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 10083.0,
+   "clock": "2:48:03",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 10597.0,
+   "clock": "2:56:37",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 11048.0,
+   "clock": "3:04:08",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 11480.0,
+   "clock": "3:11:20",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 12072.0,
+   "clock": "3:21:12",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 12457.0,
+   "clock": "3:27:37",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 12856.0,
+   "clock": "3:34:16",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 13438.0,
+   "clock": "3:43:58",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 13882.0,
+   "clock": "3:51:22",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 16432.0,
+   "clock": "4:33:52",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 16837.0,
+   "clock": "4:40:37",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 17320.0,
+   "clock": "4:48:40",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers. Pan came about 37 s later than the API start time predicts (other matches within about 20 s)."
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 17699.0,
+   "clock": "4:54:59",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 18071.0,
+   "clock": "5:01:11",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  },
+  "Q21": {
+   "video": "https://www.youtube.com/live/fRfwhG-Eei0",
+   "end": 18513.0,
+   "clock": "5:08:33",
+   "frame_offset": -1.0,
+   "note": "Stream has no overlay or timer. End is when the camera pans from the field to the scoreboard (which reads 0:00); the frame is the last steady field frame, 1 s before the pan (offset -1), so it can be seconds after the real 0:00. Match identified from the API schedule order and robot numbers."
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "event": "USILCCM1H1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 481.1,
+   "clock": "0:08:01",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 1127.4,
+   "clock": "0:18:47",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 1841.8,
+   "clock": "0:30:42",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 2468.0,
+   "clock": "0:41:08",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 3389.3,
+   "clock": "0:56:29",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 4105.4,
+   "clock": "1:08:25",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 4836.1,
+   "clock": "1:20:36",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 5347.5,
+   "clock": "1:29:07",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 5952.3,
+   "clock": "1:39:12",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 6504.5,
+   "clock": "1:48:24",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 6902.0,
+   "clock": "1:55:02",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 7357.7,
+   "clock": "2:02:38",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 7816.7,
+   "clock": "2:10:17",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/LyMeM9eKZg8",
+   "end": 8463.4,
+   "clock": "2:21:03",
+   "frame_offset": 5.0
+  }
+ }
+}

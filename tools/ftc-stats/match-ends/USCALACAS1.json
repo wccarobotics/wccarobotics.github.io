@@ -1,0 +1,70 @@
+{
+ "event": "USCALACAS1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 159.8,
+   "clock": "0:02:40"
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 1163.5,
+   "clock": "0:19:24"
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 1907.6,
+   "clock": "0:31:48"
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 2506.4,
+   "clock": "0:41:46"
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 3135.7,
+   "clock": "0:52:16"
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 3939.0,
+   "clock": "1:05:39"
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 4495.9,
+   "clock": "1:14:56"
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 5188.1,
+   "clock": "1:26:28"
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 5782.4,
+   "clock": "1:36:22"
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 6492.6,
+   "clock": "1:48:13"
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 7385.5,
+   "clock": "2:03:05"
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 7884.4,
+   "clock": "2:11:24"
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/thoD8vPXnx4",
+   "end": 8441.0,
+   "clock": "2:20:41"
+  }
+ }
+}

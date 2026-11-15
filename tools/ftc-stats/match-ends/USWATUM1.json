@@ -1,0 +1,95 @@
+{
+ "event": "USWATUM1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 3223.2,
+   "clock": "0:53:43"
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 3757.0,
+   "clock": "1:02:37"
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 4303.1,
+   "clock": "1:11:43"
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 7759.5,
+   "clock": "2:09:19"
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 8318.5,
+   "clock": "2:18:39"
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 8795.5,
+   "clock": "2:26:35"
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 9565.0,
+   "clock": "2:39:25"
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 10006.5,
+   "clock": "2:46:46"
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 10782.7,
+   "clock": "2:59:43"
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 11261.8,
+   "clock": "3:07:42"
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 11682.3,
+   "clock": "3:14:42"
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 12380.6,
+   "clock": "3:26:21"
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 13446.3,
+   "clock": "3:44:06"
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 13940.9,
+   "clock": "3:52:21"
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 14441.3,
+   "clock": "4:00:41"
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 14902.8,
+   "clock": "4:08:23"
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 15428.4,
+   "clock": "4:17:08"
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/HPoPieGB7_k",
+   "end": 16111.8,
+   "clock": "4:28:32"
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "event": "USCALALAS3",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 1787.3,
+   "clock": "0:29:47",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 2416.7,
+   "clock": "0:40:17",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 2826.1,
+   "clock": "0:47:06",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 3225.5,
+   "clock": "0:53:45",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 3582.5,
+   "clock": "0:59:43",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 4064.0,
+   "clock": "1:07:44",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 4431.0,
+   "clock": "1:13:51",
+   "frame_offset": 3.0,
+   "note": "The +5 s frame was a garbled stream glitch (half-drawn overlay for Q8); Q7 uses a 3 s offset, which shows Q7 at 0:00 with a steady camera."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 4858.6,
+   "clock": "1:20:59",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 5191.3,
+   "clock": "1:26:31",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 5589.9,
+   "clock": "1:33:10",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 5985.8,
+   "clock": "1:39:46",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 6372.9,
+   "clock": "1:46:13",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 6720.9,
+   "clock": "1:52:01",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 7112.2,
+   "clock": "1:58:32",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 7520.1,
+   "clock": "2:05:20",
+   "frame_offset": 5.0
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 8026.4,
+   "clock": "2:13:46",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 8462.7,
+   "clock": "2:21:03",
+   "frame_offset": 5.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 8834.6,
+   "clock": "2:27:15",
+   "frame_offset": 5.0
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/g64_7TLCO7g",
+   "end": 9209.6,
+   "clock": "2:33:30",
+   "frame_offset": 5.0
+  }
+ }
+}

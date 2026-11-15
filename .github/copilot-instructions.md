@@ -29,13 +29,14 @@ Header nav is hardcoded in `_includes/header.html`. FTC and FLL are both dropdow
 
 ### Skills (`.claude/skills/`)
 
-Skills are AI agent playbooks — detailed SKILL.md files with step-by-step workflows, heuristics, and output templates. They are NOT CI workflows. Five exist:
+Skills are AI agent playbooks — detailed SKILL.md files with step-by-step workflows, heuristics, and output templates. They are NOT CI workflows. Six exist:
 
 - `fll-tournament-analyzer` — creates FLL tournament result pages from YouTube livestream + FLL Gameday API
 - `ftc-tournament-analyzer` — creates FTC tournament result pages from YouTube livestream + FTC Events website
 - `ftc-scorecard-generator` — screenshots FTC Events pages into branded 1920×1080 PNGs using Playwright
 - `ftc-scouting-processor` — reads photos of handwritten scouting forms and updates the scouting pages
 - `ftc-season-events` — refreshes the season events page (`tournaments/ftc/biobuzz/`): finds and confirms event videos on YouTube and regenerates the per-event stats pages
+- `ftc-hive-tip-check` — compares each hive's final position in a frame at the end of a match with the parity of its registered tips, to find BIOBUZZ matches where a tip was probably missed
 
 They live in `.claude/skills/` because both Claude Code and GitHub Copilot discover
 repository skills from that path — Copilot also accepts `.github/skills/`, but Claude Code
@@ -61,6 +62,8 @@ does not.
   `tools/ftc-stats/season-videos.json`. Rerun it to update the pages as the season goes on.
   Events that aren't on FTC Events (unofficial scrimmages) can be added to
   `tools/ftc-stats/unofficial-events.json` with results read off their livestream.
+- `tools/ftc-stats/match-ends/` — stream times when each qual ended, per event, confirmed from the
+  on-screen timer and saved by the `ftc-hive-tip-check` skill so they don't have to be found again.
 - FTC API gotchas: in `matches`, `score{Color}Foul` is foul points that alliance *committed*
   (awarded to the opponent). Bonus RPs are the boolean `...RP` fields in `scores/{event}/qual`.
   A `noShow` team in `schedule` gets 0 RP and 0 tiebreak points and is left out of OPR.

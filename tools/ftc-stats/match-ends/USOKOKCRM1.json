@@ -1,0 +1,96 @@
+{
+ "event": "USOKOKCRM1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/wdSvEzzNXLI",
+   "end": 5873.0,
+   "clock": "1:37:53",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 804.0,
+   "clock": "0:13:24",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 1184.0,
+   "clock": "0:19:44",
+   "frame_offset": 5.0,
+   "note": "Stream lost about 15 s late in the match: the timer read 0:03 (transition) at 0:17:56, which predicts an end of 0:19:59, but the first frame at 0:00 is 0:19:44 (the BIOBUZZ logo is up by 0:19:52). End is the first 0:00 frame."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 1716.0,
+   "clock": "0:28:36",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 2230.0,
+   "clock": "0:37:10",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 2683.0,
+   "clock": "0:44:43",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 3100.0,
+   "clock": "0:51:40",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 3604.0,
+   "clock": "1:00:04",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 4059.0,
+   "clock": "1:07:39",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 4462.0,
+   "clock": "1:14:22",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 4865.0,
+   "clock": "1:21:05",
+   "frame_offset": 5.0
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 5296.0,
+   "clock": "1:28:16",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 5828.0,
+   "clock": "1:37:08",
+   "frame_offset": 5.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 6244.0,
+   "clock": "1:44:04",
+   "frame_offset": 5.0
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/GfnGVDw5u5E",
+   "end": 6633.0,
+   "clock": "1:50:33",
+   "frame_offset": 5.0
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "event": "AUTBQ",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 8550.6,
+   "clock": "2:22:31",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 9090.0,
+   "clock": "2:31:30",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 9701.4,
+   "clock": "2:41:41",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 13148.2,
+   "clock": "3:39:08",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 13698.5,
+   "clock": "3:48:19",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 14241.5,
+   "clock": "3:57:21",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 14822.4,
+   "clock": "4:07:02",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 15418.7,
+   "clock": "4:16:59",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 15982.7,
+   "clock": "4:26:23",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 16529.3,
+   "clock": "4:35:29",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 17244.8,
+   "clock": "4:47:25",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 17765.6,
+   "clock": "4:56:06",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 18569.5,
+   "clock": "5:09:30",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 19243.5,
+   "clock": "5:20:44",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/nesxS5UsM24",
+   "end": 20076.8,
+   "clock": "5:34:37",
+   "frame_offset": 5.0
+  }
+ }
+}

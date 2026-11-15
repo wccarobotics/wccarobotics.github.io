@@ -1,0 +1,69 @@
+{
+ "event": "USOKOKDVM1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/gBloQhx9MTo",
+   "end": 1789.0,
+   "clock": "0:29:49",
+   "frame_offset": 5.0,
+   "note": "Identified from the robots on the field (Q1's teams) and the TV's 'Up Next: Qualification 2' just after 0:00. Q2 was played during a stream gap around 0:34:35."
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/gBloQhx9MTo",
+   "end": 2372.0,
+   "clock": "0:39:32",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/gBloQhx9MTo",
+   "end": 3036.0,
+   "clock": "0:50:36",
+   "frame_offset": 5.0,
+   "note": "Stream lost about 4 s between the 0:40 reading at 0:50:00 and the end; first 0:00 frame at 0:50:36 (timer arithmetic gave 0:50:40)."
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/gBloQhx9MTo",
+   "end": 3838.0,
+   "clock": "1:03:58",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/gBloQhx9MTo",
+   "end": 4559.0,
+   "clock": "1:15:59",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/gBloQhx9MTo",
+   "end": 5065.0,
+   "clock": "1:24:25",
+   "frame_offset": 5.0,
+   "note": "The scoreboard switched from 0:03 (1:24:24) to the Up Next screen at 1:24:25, so no 0:00 frame exists; the end is the first frame after the switch (timer arithmetic gave about 1:24:27)."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/gBloQhx9MTo",
+   "end": 5575.0,
+   "clock": "1:32:55",
+   "frame_offset": 5.0,
+   "note": "Stream lost about 10 s between the 1:24 reading at 1:31:41 and the end; first 0:00 frame at 1:32:55 (timer arithmetic gave 1:33:05)."
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/gBloQhx9MTo",
+   "end": 6360.0,
+   "clock": "1:46:00",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/gBloQhx9MTo",
+   "end": 6952.0,
+   "clock": "1:55:52",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/gBloQhx9MTo",
+   "end": 7450.0,
+   "clock": "2:04:10",
+   "frame_offset": 5.0
+  }
+ }
+}

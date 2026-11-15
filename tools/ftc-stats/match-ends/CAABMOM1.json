@@ -1,0 +1,113 @@
+{
+ "event": "CAABMOM1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 3525.9,
+   "clock": "0:58:46",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 4175.5,
+   "clock": "1:09:35",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 4792.7,
+   "clock": "1:19:53",
+   "frame_offset": 3.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 5328.9,
+   "clock": "1:28:49",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 5826.6,
+   "clock": "1:37:07",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 6459.1,
+   "clock": "1:47:39",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 6907.6,
+   "clock": "1:55:08",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 10178.8,
+   "clock": "2:49:39",
+   "frame_offset": 0.5
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 10657.8,
+   "clock": "2:57:38",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 11222.0,
+   "clock": "3:07:02",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 11742.6,
+   "clock": "3:15:43",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 12204.5,
+   "clock": "3:23:25",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 12588.8,
+   "clock": "3:29:49",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 13116.1,
+   "clock": "3:38:36",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 13751.6,
+   "clock": "3:49:12",
+   "frame_offset": 5.0
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 14394.2,
+   "clock": "3:59:54",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 15289.2,
+   "clock": "4:14:49",
+   "frame_offset": 5.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/fpYyWn9JR-o",
+   "end": 16052.0,
+   "clock": "4:27:32",
+   "frame_offset": 5.0
+  }
+ }
+}

@@ -7,6 +7,8 @@ title: "2026–27 BIOBUZZ Events"
 
 FIRST Tech Challenge events from the 2026–27 BIOBUZZ season that have posted match results, most recent first, with a link to the livestream or video when we could find one. Click an event for its stats page: rankings, OPR, and schedule difficulty calculated from its qualification matches, the playoffs and awards, and a link to the official results.
 
+See also [hive tip scoring errors](./missed-tips): matches where the official hive tips don't match what happened on the field.
+
 | Date | Event | Location | Teams | Quals | Avg OPR | Top OPR | High score | Winners | Video |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
 | Nov 7 | [Lovelace League Meet 1](./USWALOM1) | Olympia, WA | 20 | 30 | 19.9 | 39.0 | 101 | — | [Livestream](https://www.youtube.com/live/WkNPx3frKlg) |

@@ -1,0 +1,215 @@
+{
+ "event": "USMIROQ",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 11838.0,
+   "clock": "3:17:18",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 12219.3,
+   "clock": "3:23:39",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 12746.0,
+   "clock": "3:32:26",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 13148.7,
+   "clock": "3:39:09",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 13510.5,
+   "clock": "3:45:10",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 13889.4,
+   "clock": "3:51:29",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 14241.5,
+   "clock": "3:57:21",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 14824.7,
+   "clock": "4:07:05",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 15109.8,
+   "clock": "4:11:50",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 15704.8,
+   "clock": "4:21:45",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 16052.5,
+   "clock": "4:27:32",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 16463.5,
+   "clock": "4:34:23",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 18556.5,
+   "clock": "5:09:16",
+   "frame_offset": 0.3
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 19013.0,
+   "clock": "5:16:53",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 19465.1,
+   "clock": "5:24:25",
+   "frame_offset": 5.0
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 19750.6,
+   "clock": "5:29:11",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 20076.4,
+   "clock": "5:34:36",
+   "frame_offset": -1.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 20356.9,
+   "clock": "5:39:17",
+   "frame_offset": 3.0
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 20932.3,
+   "clock": "5:48:52",
+   "frame_offset": 5.0
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 21284.8,
+   "clock": "5:54:45",
+   "frame_offset": 1.0
+  },
+  "Q21": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 21598.1,
+   "clock": "5:59:58",
+   "frame_offset": 5.0
+  },
+  "Q22": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 22044.3,
+   "clock": "6:07:24",
+   "frame_offset": 5.0
+  },
+  "Q23": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 22463.9,
+   "clock": "6:14:24",
+   "frame_offset": 5.0
+  },
+  "Q24": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 22769.2,
+   "clock": "6:19:29",
+   "frame_offset": 5.0
+  },
+  "Q25": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 23170.9,
+   "clock": "6:26:11",
+   "frame_offset": 5.0
+  },
+  "Q26": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 23497.8,
+   "clock": "6:31:38",
+   "frame_offset": 5.0
+  },
+  "Q27": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 23850.9,
+   "clock": "6:37:31",
+   "frame_offset": -1.0
+  },
+  "Q28": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 24229.4,
+   "clock": "6:43:49",
+   "frame_offset": 5.0
+  },
+  "Q29": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 24821.7,
+   "clock": "6:53:42",
+   "frame_offset": 5.0
+  },
+  "Q30": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 25195.9,
+   "clock": "6:59:56",
+   "frame_offset": 5.0
+  },
+  "Q31": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 25553.4,
+   "clock": "7:05:53",
+   "frame_offset": 5.0
+  },
+  "Q32": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 25822.3,
+   "clock": "7:10:22",
+   "frame_offset": 5.0
+  },
+  "Q33": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 26061.0,
+   "clock": "7:14:21",
+   "frame_offset": 5.0
+  },
+  "Q34": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 26361.9,
+   "clock": "7:19:22",
+   "frame_offset": 5.0
+  },
+  "Q35": {
+   "video": "https://www.youtube.com/live/FGiUuys_-BE",
+   "end": 26691.0,
+   "clock": "7:24:51",
+   "frame_offset": 5.0
+  }
+ }
+}

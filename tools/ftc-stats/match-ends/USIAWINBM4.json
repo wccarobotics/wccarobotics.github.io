@@ -1,0 +1,77 @@
+{
+ "event": "USIAWINBM4",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 423.2,
+   "clock": "0:07:03",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 921.6,
+   "clock": "0:15:22",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 1881.9,
+   "clock": "0:31:22",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 2340.0,
+   "clock": "0:39:00",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 3028.1,
+   "clock": "0:50:28",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 3487.6,
+   "clock": "0:58:08",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 4183.2,
+   "clock": "1:09:43",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 4606.5,
+   "clock": "1:16:46",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 5273.8,
+   "clock": "1:27:54",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 5759.6,
+   "clock": "1:36:00",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 6399.8,
+   "clock": "1:46:40",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/SSusBxIdkrE",
+   "end": 6754.1,
+   "clock": "1:52:34",
+   "frame_offset": 5.0
+  }
+ }
+}

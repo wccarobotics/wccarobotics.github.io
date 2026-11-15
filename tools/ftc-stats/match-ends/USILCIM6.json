@@ -1,0 +1,131 @@
+{
+ "event": "USILCIM6",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 170.6,
+   "clock": "0:02:51",
+   "frame_offset": 5.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it. Card came 8 s after the end."
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 357.6,
+   "clock": "0:05:58",
+   "frame_offset": 3.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 539.7,
+   "clock": "0:09:00",
+   "frame_offset": 5.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it. Card came 8 s after the end."
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 723.0,
+   "clock": "0:12:03",
+   "frame_offset": 2.5,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 899.7,
+   "clock": "0:15:00",
+   "frame_offset": 3.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 1074.7,
+   "clock": "0:17:55",
+   "frame_offset": 3.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 1256.7,
+   "clock": "0:20:57",
+   "frame_offset": 3.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 1425.7,
+   "clock": "0:23:46",
+   "frame_offset": 1.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 1603.5,
+   "clock": "0:26:44",
+   "frame_offset": 3.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 1778.7,
+   "clock": "0:29:39",
+   "frame_offset": 3.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 1951.6,
+   "clock": "0:32:32",
+   "frame_offset": 5.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it. Card came 8 s after the end."
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 2138.6,
+   "clock": "0:35:39",
+   "frame_offset": 2.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 2316.0,
+   "clock": "0:38:36",
+   "frame_offset": 1.5,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 2488.6,
+   "clock": "0:41:29",
+   "frame_offset": 3.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 2660.6,
+   "clock": "0:44:21",
+   "frame_offset": 4.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 2840.5,
+   "clock": "0:47:20",
+   "frame_offset": 1.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 3014.6,
+   "clock": "0:50:15",
+   "frame_offset": 3.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/watch?v=A0EMYU9Gn4s",
+   "end": 3190.6,
+   "clock": "0:53:11",
+   "frame_offset": 1.0,
+   "note": "No overlay timer in this edited video. End = teleop restart after the 8 s lull (seen from robots stopping and restarting) + 120 s; a score card follows the field footage 2 to 8 s after the end, so the frame offset stays before it."
+  }
+ }
+}

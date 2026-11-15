@@ -224,6 +224,9 @@ def index_page(rows, season_year, generated):
         "stats page: rankings, OPR, and schedule difficulty calculated from its qualification matches, the playoffs "
         "and awards, and a link to the official results.",
         "",
+        "See also [hive tip scoring errors](./missed-tips): matches where the official hive tips don't match what "
+        "happened on the field.",
+        "",
         "| Date | Event | Location | Teams | Quals | Avg OPR | Top OPR | High score | Winners | Video |",
         "|---|---|---|---:|---:|---:|---:|---:|---|---|",
     ]

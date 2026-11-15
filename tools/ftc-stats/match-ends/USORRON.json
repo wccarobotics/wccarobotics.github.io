@@ -1,0 +1,41 @@
+{
+ "event": "USORRON",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/Gam56B7DedQ",
+   "end": 1925.9,
+   "clock": "0:32:06",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/Gam56B7DedQ",
+   "end": 2806.0,
+   "clock": "0:46:46",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/Gam56B7DedQ",
+   "end": 3497.1,
+   "clock": "0:58:17",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/Gam56B7DedQ",
+   "end": 4272.2,
+   "clock": "1:11:12",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/Gam56B7DedQ",
+   "end": 4878.6,
+   "clock": "1:21:19",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/Gam56B7DedQ",
+   "end": 5813.9,
+   "clock": "1:36:54",
+   "frame_offset": 5.0
+  }
+ }
+}
