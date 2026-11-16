@@ -36,7 +36,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualificati
 | 12 | 20240 Slingshot | 1-4-0 | 1.00 | 31.8 | 40% | 0% | 0% |
 | 13 | 37931 The Spartans | 1-4-0 | 0.80 | 32.4 | 20% | 0% | 0% |
 | 14 | 19380 Millennium Falcons | 1-4-0 | 0.80 | 26.6 | 20% | 0% | 0% |
-| 15 | 36873 Crypto bots | 1-4-0 | 0.80 | 24.4 | 20% | 0% | 0% |
+| 15 | 36873 Crypto Bots | 1-4-0 | 0.80 | 24.4 | 20% | 0% | 0% |
 | 16 | 24167 Orion | 1-4-0 | 0.60 | 23.8 | 0% | 0% | 0% |
 
 These rankings cover this meet only; the official rankings are league rankings that combine matches from every league meet.
@@ -58,7 +58,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 11 | 19380 Millennium Falcons | 1-4-0 | 12.8 | 12.8 | -1.9 | 0.7 | 13.4 | 26.6 | 1.2 | -0.2 |
 | 12 | 30477 Clanker Builders | 3-2-0 | 10.6 | 10.6 | 3.1 | -2.3 | 8.2 | 42.6 | 2.7 | +0.3 |
 | 13 | 26373 Zweihander | 4-1-0 | 8.5 | 8.5 | 4.4 | -2.5 | 5.9 | 35.8 | 3.4 | +0.6 |
-| 14 | 36873 Crypto bots | 1-4-0 | 4.7 | 4.7 | 0.3 | -1.1 | 3.6 | 24.4 | 0.8 | +0.2 |
+| 14 | 36873 Crypto Bots | 1-4-0 | 4.7 | 4.7 | 0.3 | -1.1 | 3.6 | 24.4 | 0.8 | +0.2 |
 | 15 | 37931 The Spartans | 1-4-0 | 2.9 | 2.9 | 3.1 | -1.4 | 1.5 | 32.4 | 1.9 | -0.9 |
 | 16 | 24167 Orion | 1-4-0 | -3.0 | -3.0 | 2.7 | -2.6 | -5.6 | 23.8 | 1.0 | 0.0 |
 
@@ -73,7 +73,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 3 | 36500 Arbiter | 15.0 | 46.1 | 34% |
 | 4 | 26371 Caliburnus | 9.9 | 38.4 | 34% |
 | 5 | 24167 Orion | 26.8 | 47.4 | 38% |
-| 6 | 36873 Crypto bots | 19.7 | 49.9 | 39% |
+| 6 | 36873 Crypto Bots | 19.7 | 49.9 | 39% |
 | 7 | 37930 Perihelion | 17.1 | 38.9 | 48% |
 | 8 | 34324 Royal Robotics Guild | 15.5 | 32.6 | 50% |
 | 9 | 31666 Athletech Robotics | 13.6 | 38.8 | 51% |

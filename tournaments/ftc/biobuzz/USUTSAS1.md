@@ -29,7 +29,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 13 qualificati
 | 5 | 31683 Euclid's Engineers | 2-3-0 | 1.40 | 31.8 | 20% | 0% | 0% |
 | 6 | 19389 Angry Aliens | 2-3-0 | 1.40 | 23.4 | 20% | 0% | 0% |
 | 7 | 32272 Eagle Works | 2-3-0 | 1.40 | 20.8 | 20% | 0% | 0% |
-| 8 | 24087 Apex Robotics | 1-4-0 | 0.60 | 22.2 | 0% | 0% | 0% |
+| 8 | 24087 Elevate | 1-4-0 | 0.60 | 22.2 | 0% | 0% | 0% |
 | 9 | 30534 Odyssey Rovers | 1-4-0 | 0.60 | 16.4 | 0% | 0% | 0% |
 | 10 | 36546 Koalafied | 1-4-0 | 0.60 | 14.2 | 0% | 0% | 0% |
 
@@ -42,7 +42,7 @@ Computed rankings match the official rankings.
 | 1 | 5026 Tesla Coils | 5-0-0 | 42.5 | 42.5 | 6.7 | -3.3 | 39.3 | 52.2 | 4.8 | +0.2 |
 | 2 | 3747 The Hive | 4-1-0 | 28.8 | 28.8 | 7.0 | 0.4 | 29.2 | 45.2 | 3.9 | +0.1 |
 | 3 | 99999 Off-Season Demo Team | 3-2-0 | 21.1 | 21.1 | 7.5 | -0.6 | 20.5 | 27.6 | 2.8 | +0.2 |
-| 4 | 24087 Apex Robotics | 1-4-0 | 14.3 | 14.3 | -0.0 | -0.8 | 13.5 | 22.2 | 1.4 | -0.4 |
+| 4 | 24087 Elevate | 1-4-0 | 14.3 | 14.3 | -0.0 | -0.8 | 13.5 | 22.2 | 1.4 | -0.4 |
 | 5 | 31683 Euclid's Engineers | 2-3-0 | 11.5 | 11.5 | 2.9 | -1.5 | 10.0 | 31.8 | 1.9 | +0.1 |
 | 6 | 19389 Angry Aliens | 2-3-0 | 10.5 | 10.5 | 0.8 | 0.1 | 10.7 | 23.4 | 2.2 | -0.2 |
 | 7 | 32272 Eagle Works | 2-3-0 | 4.5 | 4.5 | 0.0 | 1.3 | 5.8 | 20.8 | 2.3 | -0.3 |
@@ -56,7 +56,7 @@ Def: differences between teams are consistent with random match-to-match variati
 
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
-| 1 | 24087 Apex Robotics | 7.9 | 30.8 | 27% |
+| 1 | 24087 Elevate | 7.9 | 30.8 | 27% |
 | 2 | 99999 Off-Season Demo Team | 6.5 | 26.0 | 38% |
 | 3 | 30534 Odyssey Rovers | 14.3 | 27.6 | 40% |
 | 4 | 36546 Koalafied | 11.6 | 28.0 | 40% |

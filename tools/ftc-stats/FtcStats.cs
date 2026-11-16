@@ -1096,9 +1096,11 @@ class Report(Tournament evt, Tournament full, Model model, Dictionary<int, Offic
                 .ToList();
             bool tiesDiffer = _standings.Order.Any(t => official.TryGetValue(t, out var o) && o.Rank != _standings.Rank(t));
             Console.WriteLine();
-            if (official.Values.Any(o => o.MatchesCounted != o.MatchesPlayed))
+            if (official.Values.Any(o => o.MatchesCounted != o.MatchesPlayed)
+                || official.Any(kv => _standings.Counted.TryGetValue(kv.Key, out int here) && kv.Value.MatchesPlayed > here + unposted))
                 // League meets rank teams across every meet in the league: counted is the league's
-                // match cap (10) until a team plays that many, then played passes it.
+                // match cap (10) until a team plays that many, then played passes it, and played
+                // also includes the team's matches at the league's other meets.
                 Console.WriteLine("These rankings cover this meet only; the official rankings are league rankings that combine matches from every league meet.");
             else if (mismatched.Count == 0)
                 Console.WriteLine(tiesDiffer

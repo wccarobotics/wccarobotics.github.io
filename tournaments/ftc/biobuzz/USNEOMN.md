@@ -30,10 +30,10 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 25 qualificati
 | 6 | 35736 Goliath 1 | 2-3-0 | 2.60 | 65.4 | 100% | 20% | 20% |
 | 7 | 32464 Homeschool Homies Horne… | 2-3-0 | 2.60 | 58.8 | 100% | 20% | 20% |
 | 8 | 33889 Homeschool Homies Quant… | 3-2-0 | 2.60 | 50.6 | 60% | 20% | 0% |
-| 9 | 37371 Russell Middle School T… | 3-2-0 | 2.60 | 44.0 | 60% | 20% | 0% |
+| 9 | 37371 The Autonomous Cupcakes | 3-2-0 | 2.60 | 44.0 | 60% | 20% | 0% |
 | 10 | 26842 NUCOR BOMB SQUAD | 2-3-0 | 2.40 | 60.6 | 80% | 20% | 20% |
 | 11 | 16754 Shark Bait | 3-2-0 | 2.40 | 44.4 | 60% | 0% | 0% |
-| 12 | 38346 Russell Middle School T… | 2-3-0 | 2.20 | 62.4 | 60% | 20% | 20% |
+| 12 | 38346 Accept  all Cookies | 2-3-0 | 2.20 | 62.4 | 60% | 20% | 20% |
 | 13 | 8824 N-Bots RoboStorm | 2-3-0 | 2.00 | 30.8 | 80% | 0% | 0% |
 | 14 | 35747 Titan 1 | 2-3-0 | 1.80 | 41.4 | 60% | 0% | 0% |
 | 15 | 17111 Untitled Robotics Team | 2-3-0 | 1.80 | 41.2 | 60% | 0% | 0% |
@@ -62,8 +62,8 @@ Computed rankings match the official rankings.
 | 11 | 32464 Homeschool Homies Horne… | 2-3-0 | 16.1 | 16.4 | 3.9 | 9.1 | 25.1 | 58.8 | 2.2 | -0.2 |
 | 12 | 23814 NUCOR CHANNEL CATS | 2-3-0 | 15.1 | 14.6 | 1.9 | -9.9 | 5.3 | 35.4 | 2.4 | -0.4 |
 | 13 | 24121 Shadow Wizard Money Gang | 2-3-0 | 14.9 | 14.3 | 2.9 | -5.2 | 9.8 | 31.4 | 2.1 | -0.1 |
-| 14 | 37371 Russell Middle School T… | 3-2-0 | 14.9 | 16.2 | 6.3 | 4.7 | 19.6 | 44.0 | 2.5 | +0.5 |
-| 15 | 38346 Russell Middle School T… | 2-3-0 | 14.5 | 14.3 | 3.0 | 7.4 | 21.9 | 62.4 | 2.1 | -0.1 |
+| 14 | 37371 The Autonomous Cupcakes | 3-2-0 | 14.9 | 16.2 | 6.3 | 4.7 | 19.6 | 44.0 | 2.5 | +0.5 |
+| 15 | 38346 Accept  all Cookies | 2-3-0 | 14.5 | 14.3 | 3.0 | 7.4 | 21.9 | 62.4 | 2.1 | -0.1 |
 | 16 | 19926 Bago Bots | 0-5-0 | 13.3 | 12.6 | 4.8 | -2.7 | 10.6 | 25.0 | 1.1 | -1.1 |
 | 17 | 8824 N-Bots RoboStorm | 2-3-0 | 10.8 | 10.5 | 5.1 | -2.8 | 8.1 | 30.8 | 1.7 | +0.3 |
 | 18 | 17111 Untitled Robotics Team | 2-3-0 | 10.2 | 13.4 | 7.4 | 2.5 | 12.7 | 41.2 | 2.3 | -0.3 |
@@ -85,9 +85,9 @@ Def: differences between teams are consistent with random match-to-match variati
 | 7 | 8824 N-Bots RoboStorm | 20.0 | 46.3 | 53% |
 | 8 | 32464 Homeschool Homies Horne… | 42.7 | 43.6 | 55% |
 | 9 | 26842 NUCOR BOMB SQUAD | 42.5 | 67.3 | 56% |
-| 10 | 38346 Russell Middle School T… | 47.9 | 49.1 | 56% |
+| 10 | 38346 Accept  all Cookies | 47.9 | 49.1 | 56% |
 | 11 | 24121 Shadow Wizard Money Gang | 16.5 | 58.0 | 57% |
-| 12 | 37371 Russell Middle School T… | 29.1 | 64.5 | 59% |
+| 12 | 37371 The Autonomous Cupcakes | 29.1 | 64.5 | 59% |
 | 13 | 17111 Untitled Robotics Team | 31.0 | 62.3 | 62% |
 | 14 | 23814 NUCOR CHANNEL CATS | 20.3 | 46.0 | 62% |
 | 15 | 17114 Cygnus x-1 | 22.8 | 59.4 | 64% |

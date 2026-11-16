@@ -27,7 +27,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 12 qualificati
 | 3 | 18482 Mechanical Soup | 3-3-0 | 2.33 | 25.3 | 83% | 0% | 0% |
 | 4 | 6072 Wildbot Robotics | 3-3-0 | 2.17 | 28.0 | 67% | 0% | 0% |
 | 5 | 37601 Central Lee MechaHawks | 3-3-0 | 2.00 | 22.3 | 50% | 0% | 0% |
-| 6 | 37017 Wapello Robotics | 2-3-1 | 1.33 | 25.8 | 17% | 0% | 0% |
+| 6 | 37017 Wapello Royalty | 2-3-1 | 1.33 | 25.8 | 17% | 0% | 0% |
 | 7 | 4237 Cyberhawks | 1-4-1 | 0.67 | 19.3 | 0% | 0% | 0% |
 | 8 | 37602 Central Lee Steel Syndi… | 1-5-0 | 0.67 | 19.0 | 17% | 0% | 0% |
 
@@ -40,7 +40,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 1 | 6072 Wildbot Robotics | 3-3-0 | 17.0 | 17.0 | 5.7 | -3.6 | 13.5 | 28.0 | 3.8 | -0.8 |
 | 2 | 20307 Clipper Krakens | 5-0-1 | 16.0 | 16.0 | 8.0 | 3.4 | 19.4 | 28.5 | 3.9 | +1.6 |
 | 3 | 11418 Clipper RoBoats | 4-1-1 | 14.9 | 14.9 | 7.1 | -1.7 | 13.2 | 27.0 | 3.7 | +0.8 |
-| 4 | 37017 Wapello Robotics | 2-3-1 | 14.9 | 14.9 | -0.9 | 1.0 | 15.8 | 25.8 | 3.3 | -0.8 |
+| 4 | 37017 Wapello Royalty | 2-3-1 | 14.9 | 14.9 | -0.9 | 1.0 | 15.8 | 25.8 | 3.3 | -0.8 |
 | 5 | 18482 Mechanical Soup | 3-3-0 | 12.1 | 12.1 | 6.9 | 1.0 | 13.1 | 25.3 | 3.4 | -0.4 |
 | 6 | 37601 Central Lee MechaHawks | 3-3-0 | 10.3 | 10.3 | 1.0 | -2.5 | 7.8 | 22.3 | 2.5 | +0.5 |
 | 7 | 37602 Central Lee Steel Syndi… | 1-5-0 | 6.5 | 6.5 | -0.5 | 0.7 | 7.2 | 19.0 | 1.5 | -0.5 |
@@ -53,7 +53,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
 | 1 | 37602 Central Lee Steel Syndi… | 12.5 | 26.2 | 45% |
-| 2 | 37017 Wapello Robotics | 11.0 | 24.6 | 45% |
+| 2 | 37017 Wapello Royalty | 11.0 | 24.6 | 45% |
 | 3 | 37601 Central Lee MechaHawks | 12.1 | 25.4 | 47% |
 | 4 | 6072 Wildbot Robotics | 11.0 | 23.8 | 48% |
 | 5 | 4237 Cyberhawks | 13.2 | 25.2 | 51% |

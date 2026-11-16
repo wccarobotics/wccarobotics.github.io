@@ -28,7 +28,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 17 qualificati
 | 4 | 38166 TenZai | 4-1-0 | 3.00 | 50.8 | 60% | 0% | 0% |
 | 5 | 27674 KIROSHI | 3-2-0 | 2.60 | 54.4 | 60% | 20% | 0% |
 | 6 | 38028 FIZTEX | 3-2-0 | 2.40 | 53.4 | 60% | 0% | 0% |
-| 7 | 32399 base64 | 3-2-0 | 2.20 | 34.6 | 40% | 0% | 0% |
+| 7 | 32399 Never2lose | 3-2-0 | 2.20 | 34.6 | 40% | 0% | 0% |
 | 8 | 39033 SIMPAPA | 3-2-0 | 1.80 | 24.6 | 0% | 0% | 0% |
 | 9 | 24697 SANA | 1-4-0 | 1.20 | 38.0 | 60% | 0% | 0% |
 | 10 | 31881 Qazaq style | 1-4-0 | 1.20 | 28.0 | 60% | 0% | 0% |
@@ -52,7 +52,7 @@ Computed rankings match the official rankings.
 | 8 | 38166 TenZai | 4-1-0 | 15.3 | 19.6 | -1.9 | -1.9 | 13.4 | 50.8 | 3.5 | +0.5 |
 | 9 | 38883 Silicon | 2-3-0 | 6.8 | 9.0 | 0.7 | 1.4 | 8.2 | 49.0 | 2.6 | -0.6 |
 | 10 | 31881 Qazaq style | 1-4-0 | 6.5 | 10.9 | 3.3 | -3.3 | 3.2 | 28.0 | 1.5 | -0.5 |
-| 11 | 32399 base64 | 3-2-0 | 6.5 | 6.0 | 2.1 | 7.4 | 13.9 | 34.6 | 2.4 | +0.6 |
+| 11 | 32399 Never2lose | 3-2-0 | 6.5 | 6.0 | 2.1 | 7.4 | 13.9 | 34.6 | 2.4 | +0.6 |
 | 12 | 39033 SIMPAPA | 3-2-0 | 6.3 | 1.9 | -0.9 | -9.5 | -3.1 | 28.6 | 2.3 | +0.7 |
 | 13 | 25055 SIRIUS | 0-5-0 | -12.8 | -14.8 | -2.0 | -7.6 | -20.4 | 17.0 | 0.8 | -0.8 |
 
@@ -73,7 +73,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 9 | 39033 SIMPAPA | 19.7 | 32.2 | 60% |
 | 10 | 25055 SIRIUS | 25.9 | 40.7 | 60% |
 | 11 | 38883 Silicon | 35.4 | 46.3 | 63% |
-| 12 | 32399 base64 | 28.1 | 42.8 | 63% |
+| 12 | 32399 Never2lose | 28.1 | 42.8 | 63% |
 | 13 | 38166 TenZai | 35.5 | 35.8 | 75% |
 
 ## Playoffs
@@ -87,7 +87,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 1 | 34212 Polaris⟣ | 27674 KIROSHI | 2-2 | Finalist |
 | 2 | 33033 larpbotics | 32717 ThunderBolts | 4-1 | Winner |
 | 3 | 38166 TenZai | 38028 FIZTEX | 1-2 | Out in Lower Bracket Round 3 |
-| 4 | 32399 base64 | 31881 Qazaq style | 0-2 | Out in Lower Bracket Round 2 |
+| 4 | 32399 Never2lose | 31881 Qazaq style | 0-2 | Out in Lower Bracket Round 2 |
 
 ### Playoff matches
 

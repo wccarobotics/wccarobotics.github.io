@@ -33,7 +33,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualificati
 | 8 | 37123 print("Team Name") | 3-2-0 | 1.80 | 27.8 | 0% | 0% | 0% |
 | 9 | 8696 Trobotix | 2-3-0 | 1.60 | 39.6 | 40% | 0% | 0% |
 | 10 | 25788 Byte Brawlers | 2-3-0 | 1.60 | 26.8 | 40% | 0% | 0% |
-| 11 | 37017 Wapello Robotics | 3-3-0 | 1.50 | 32.3 | 0% | 0% | 0% |
+| 11 | 37017 Wapello Royalty | 3-3-0 | 1.50 | 32.3 | 0% | 0% | 0% |
 | 12 | 36378 Thee Supernovae | 1-4-0 | 1.00 | 24.2 | 40% | 0% | 0% |
 | 13 | 5062 Mechanaries | 1-4-0 | 0.80 | 17.8 | 20% | 0% | 0% |
 | 14 | 36909 Comet_Crushers | 1-3-0 | 0.75 | 29.2 | 0% | 0% | 0% |
@@ -56,7 +56,7 @@ Computed rankings match the official rankings.
 | 9 | 25788 Byte Brawlers | 2-3-0 | 14.3 | 14.3 | 3.9 | -0.3 | 14.0 | 26.8 | 1.5 | +0.5 |
 | 10 | 36909 Comet_Crushers | 1-3-0 | 13.3 | 13.3 | -0.7 | 2.8 | 16.0 | 29.2 | 1.4 | -0.4 |
 | 11 | 36409 Bioluminaries | 0-5-0 | 11.9 | 11.9 | -0.9 | -5.0 | 7.0 | 34.0 | 1.4 | -1.4 |
-| 12 | 37017 Wapello Robotics | 3-3-0 | 11.1 | 11.1 | 2.6 | -5.2 | 5.9 | 32.3 | 3.0 | 0.0 |
+| 12 | 37017 Wapello Royalty | 3-3-0 | 11.1 | 11.1 | 2.6 | -5.2 | 5.9 | 32.3 | 3.0 | 0.0 |
 | 13 | 36378 Thee Supernovae | 1-4-0 | 10.4 | 10.4 | 1.5 | -6.7 | 3.7 | 24.2 | 1.5 | -0.5 |
 | 14 | 37123 print("Team Name") | 3-2-0 | 5.6 | 5.6 | 1.3 | 4.2 | 9.8 | 27.8 | 1.9 | +1.1 |
 | 15 | 5062 Mechanaries | 1-4-0 | 0.1 | 0.1 | 1.5 | 1.8 | 1.9 | 17.8 | 1.0 | 0.0 |
@@ -78,7 +78,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 9 | 36409 Bioluminaries | 23.1 | 37.6 | 49% |
 | 10 | 5062 Mechanaries | 17.7 | 36.3 | 49% |
 | 11 | 9925 Delta Robotics | 15.1 | 31.8 | 50% |
-| 12 | 37017 Wapello Robotics | 21.3 | 32.4 | 64% |
+| 12 | 37017 Wapello Royalty | 21.3 | 32.4 | 64% |
 | 13 | 15055 DeDucktive Thinkers | 20.1 | 32.1 | 64% |
 | 14 | 37123 print("Team Name") | 22.2 | 32.6 | 65% |
 | 15 | 8696 Trobotix | 20.2 | 29.6 | 70% |

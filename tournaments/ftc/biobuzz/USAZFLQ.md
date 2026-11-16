@@ -9,7 +9,7 @@ title: "High Country - Flagstaff Qualifier — Event Stats"
 
 [← All BIOBUZZ events](./)
 
-Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualification matches played by 17 teams, followed by the playoffs and awards when the event had them. The glossary at the bottom of the page explains each column.
+Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualification matches played by 18 teams, followed by the playoffs and awards when the event had them. The glossary at the bottom of the page explains each column.
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
@@ -108,6 +108,26 @@ Def: differences between teams are consistent with random match-to-match variati
 | Upper Bracket Round 2 Match 4 | 18291 / 38473 (A1) | **77** | 68 | 8081 / 13517 (A2) |
 | Lower Bracket Round 3 Match 5 | 8081 / 13517 (A2) | 67 | **68** | 26664 / 32026 (A4) |
 | Final Bracket Round 4 Match 6 | 18291 / 38473 (A1) | **74** | 45 | 26664 / 32026 (A4) |
+
+## Awards
+
+| Award | Recipient |
+|---|---|
+| Inspire Award | 38473 Warrior Dynamics |
+| Inspire Award 2nd Place | 8081 Knights of the Lab Table |
+| Winning Alliance - Captain | 18291 Mech Warriors |
+| Winning Alliance - 1st Team Selected | 38473 Warrior Dynamics |
+| Finalist Alliance - Captain | 26664 YetiMachina |
+| Finalist Alliance - 1st Team Selected | 32026 Safety Third |
+| Think Award | 23766 Az-Techs |
+| Connect Award | 24431 Sedona Scorpions |
+| Sustain Award | 26100 Warrior Bots |
+| Innovate Award sponsored by RTX | 18291 Mech Warriors |
+| Control Award | 13517 Cougar Pride Robotics |
+| Reach Award | 32026 Safety Third |
+| Design Award | 37440 Hozho X Robotics |
+| Judges' Choice Award | 26664 YetiMachina |
+| Volunteer Award | Grace Rosenvall |
 
 ## Glossary
 

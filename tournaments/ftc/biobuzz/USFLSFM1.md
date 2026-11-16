@@ -43,7 +43,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 32 qualificati
 | 19 | 9110 WiredCats Omega | 2-3-0 | 1.60 | 31.4 | 40% | 0% | 0% |
 | 20 | 13233 Cyber Knights | 1-4-0 | 1.40 | 36.0 | 80% | 0% | 0% |
 | 21 | 37810 BB-R8ERS | 1-4-0 | 1.20 | 29.4 | 60% | 0% | 0% |
-| 22 | 10022 WiredCats Gold | 1-4-0 | 1.20 | 26.6 | 60% | 0% | 0% |
+| 22 | 10022 WiredCats Delta | 1-4-0 | 1.20 | 26.6 | 60% | 0% | 0% |
 | 23 | 10366 WiredCats Future | 1-4-0 | 1.20 | 26.2 | 60% | 0% | 0% |
 | 24 | 18619 BuccaNEERS | 0-5-0 | 0.80 | 33.6 | 80% | 0% | 0% |
 | 25 | 9986 Eaglebotics Navy | 0-5-0 | 0.60 | 29.2 | 60% | 0% | 0% |
@@ -70,7 +70,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 14 | 21882 Cyber Spartans | 2-3-0 | 17.6 | 17.8 | 8.9 | -9.2 | 8.3 | 44.2 | 2.3 | -0.3 |
 | 15 | 5125 Raiderbots | 1-4-0 | 15.8 | 15.7 | 7.3 | 11.5 | 27.3 | 33.6 | 1.3 | -0.3 |
 | 16 | 37810 BB-R8ERS | 1-4-0 | 15.0 | 14.9 | 3.2 | -2.0 | 13.0 | 29.4 | 1.2 | -0.2 |
-| 17 | 10022 WiredCats Gold | 1-4-0 | 12.8 | 12.8 | 5.0 | -10.5 | 2.3 | 26.6 | 1.5 | -0.5 |
+| 17 | 10022 WiredCats Delta | 1-4-0 | 12.8 | 12.8 | 5.0 | -10.5 | 2.3 | 26.6 | 1.5 | -0.5 |
 | 18 | 10130 Crown Joules | 2-3-0 | 12.8 | 12.7 | 3.2 | 4.9 | 17.6 | 36.0 | 2.1 | -0.1 |
 | 19 | 11204 Shark A-Tech | 2-3-0 | 12.1 | 12.0 | 8.6 | -5.4 | 6.7 | 37.8 | 1.8 | +0.2 |
 | 20 | 6321 RoboRaiders | 3-2-0 | 11.2 | 10.3 | 1.2 | -4.6 | 6.6 | 53.0 | 2.9 | +0.1 |
@@ -94,7 +94,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 6 | 10366 WiredCats Future | 15.3 | 42.9 | 41% |
 | 7 | 31791 Joules of Wisdom | 16.1 | 50.7 | 42% |
 | 8 | 9987 Eaglebotics Gold | 12.1 | 39.4 | 43% |
-| 9 | 10022 WiredCats Gold | 13.8 | 48.6 | 45% |
+| 9 | 10022 WiredCats Delta | 13.8 | 48.6 | 45% |
 | 10 | 11204 Shark A-Tech | 25.7 | 61.5 | 46% |
 | 11 | 10088 Jouled Gauntlets | 21.2 | 48.9 | 48% |
 | 12 | 9986 Eaglebotics Navy | 21.6 | 46.3 | 50% |

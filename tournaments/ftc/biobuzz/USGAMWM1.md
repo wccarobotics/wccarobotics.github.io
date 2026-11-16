@@ -35,7 +35,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 19 qualificati
 | 11 | 21183 Walton Robotics - RED | 2-3-0 | 1.60 | 43.4 | 20% | 20% | 0% |
 | 12 | 25747 Innovation Robotics - S… | 2-3-0 | 1.60 | 36.8 | 40% | 0% | 0% |
 | 13 | 36569 Team Star | 2-3-0 | 1.40 | 58.8 | 20% | 0% | 0% |
-| 14 | 25745 Innovation Robotics - T… | 1-4-0 | 1.20 | 52.2 | 60% | 0% | 0% |
+| 14 | 25745 Innovation Robotics - L… | 1-4-0 | 1.20 | 52.2 | 60% | 0% | 0% |
 | 15 | 37251 Bermy Bots | 0-5-0 | 0.60 | 39.0 | 60% | 0% | 0% |
 
 These rankings cover this meet only; the official rankings are league rankings that combine matches from every league meet.
@@ -49,7 +49,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 3 | 23638 Firestorm | 2-3-0 | 43.4 | 43.9 | 15.3 | 9.2 | 52.6 | 67.6 | 3.0 | -1.0 |
 | 4 | 1002 CircuitRunners Robotics… | 4-1-0 | 42.4 | 46.6 | 10.5 | -4.5 | 37.9 | 73.2 | 3.6 | +0.4 |
 | 5 | 21184 Walton Robotics - BLUE | 4-1-0 | 35.6 | 36.2 | 7.3 | 1.8 | 37.4 | 63.2 | 2.8 | +1.2 |
-| 6 | 25745 Innovation Robotics - T… | 1-4-0 | 35.1 | 22.3 | 2.9 | -20.9 | 14.2 | 65.2 | 2.5 | -1.5 |
+| 6 | 25745 Innovation Robotics - L… | 1-4-0 | 35.1 | 22.3 | 2.9 | -20.9 | 14.2 | 65.2 | 2.5 | -1.5 |
 | 7 | 36569 Team Star | 2-3-0 | 26.8 | 23.8 | 11.0 | -12.2 | 14.6 | 62.8 | 2.9 | -0.9 |
 | 8 | 9785 Cronos | 2-3-0 | 26.6 | 27.3 | 5.6 | 1.3 | 27.9 | 54.6 | 2.1 | -0.1 |
 | 9 | 11347 CircuitRunners Robotics… | 2-3-0 | 24.5 | 26.3 | 23.8 | 12.6 | 37.1 | 54.2 | 2.2 | -0.2 |
@@ -70,7 +70,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 2 | 26481 Frostbite | 24.6 | 62.9 | 40% |
 | 3 | 9785 Cronos | 26.7 | 67.9 | 40% |
 | 4 | 37251 Bermy Bots | 30.3 | 66.4 | 43% |
-| 5 | 25745 Innovation Robotics - T… | 30.1 | 64.6 | 45% |
+| 5 | 25745 Innovation Robotics - L… | 30.1 | 64.6 | 45% |
 | 6 | 21183 Walton Robotics - RED | 30.9 | 64.2 | 45% |
 | 7 | 23638 Firestorm | 24.2 | 54.3 | 47% |
 | 8 | 11347 CircuitRunners Robotics… | 29.7 | 60.2 | 48% |
