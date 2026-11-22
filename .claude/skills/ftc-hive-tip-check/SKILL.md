@@ -177,6 +177,16 @@ seconds a frame. One that takes 30 fails rather than hanging. Don't replace the 
 selection without checking: yt-dlp's own choice on some streams is VP9 HLS, which ffmpeg can't seek in.
 It reads from the start of the video, logging "Cannot reuse HTTP connection" over and over.
 
+Two fallbacks are built into the script, so don't work around these failures by hand:
+
+- **403 Forbidden.** Some streams answer every direct request for part of the video with 403 (the
+  first half hour of USORWIN). The script then has yt-dlp download a 4 second clip around the frame,
+  which takes about 10 seconds a frame.
+- **Still processing.** For a few days after a stream ends, YouTube can report it as `post_live`, with
+  no index, and ffmpeg can only reach its last few seconds (USMIBCQ). The script then fetches the
+  stream's numbered segments (`&sq=N`) directly. A stream that is still `is_live` only reaches back
+  about 12 hours, so wait until it ends (USORSOM1 was left running for days after its event).
+
 ### 4. Read each match, blind
 
 Give about 16 matches to each subagent, using the Opus model, and **don't tell it the registered tips

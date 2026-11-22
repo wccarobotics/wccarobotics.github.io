@@ -1,0 +1,29 @@
+{
+ "event": "USILCCM1",
+ "matches": {
+  "Q2": {
+   "video": "https://www.youtube.com/live/9xmamsl18gg",
+   "end": 419.0,
+   "clock": "0:06:59",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/9xmamsl18gg",
+   "end": 1340.7,
+   "clock": "0:22:21",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/9xmamsl18gg",
+   "end": 1830.8,
+   "clock": "0:30:31",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/9xmamsl18gg",
+   "end": 2334.0,
+   "clock": "0:38:54",
+   "frame_offset": 5.0
+  }
+ }
+}

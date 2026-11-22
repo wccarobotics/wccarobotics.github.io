@@ -1,0 +1,87 @@
+{
+ "event": "USIALAVM9",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 1104.0,
+   "clock": "0:18:24",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 1526.0,
+   "clock": "0:25:26",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 1600.0,
+   "clock": "0:26:40",
+   "frame_offset": 5.0,
+   "note": "Stream lost time before the end: timer read 0:25 at 0:25:50 but 0:10 at 0:26:30. End taken from the 0:10 reading at 0:26:30; 0:10 confirmation passed."
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 2035.0,
+   "clock": "0:33:55",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 2466.0,
+   "clock": "0:41:06",
+   "frame_offset": 5.0,
+   "note": "Stream skips from 2:30 (not started) at 0:40:55 to 0:01 at 0:41:05, so the start of the match is cut out. End from 0:01 reading at 0:41:05; first 0:00 frame at 0:41:06. The 0:10 confirmation cannot be done."
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 3019.1,
+   "clock": "0:50:19",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 3423.4,
+   "clock": "0:57:03",
+   "frame_offset": 5.0,
+   "note": "Stream lost 1 s: end moved from the timer calculation by +1 s so the 0:10 frame reads 0:10."
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 4135.3,
+   "clock": "1:08:55",
+   "frame_offset": 5.0,
+   "note": "Stream lost 1 s: end moved from the timer calculation by +1 s so the 0:10 frame reads 0:10."
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 4593.0,
+   "clock": "1:16:33",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 5008.5,
+   "clock": "1:23:29",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 5673.0,
+   "clock": "1:34:33",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 6153.7,
+   "clock": "1:42:34",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/lUN72WQucFM",
+   "end": 6591.2,
+   "clock": "1:49:51",
+   "frame_offset": 5.0
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "event": "USCALALCS2",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 3702.9,
+   "clock": "1:01:43",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 4318.6,
+   "clock": "1:11:59",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 4887.1,
+   "clock": "1:21:27",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 5401.3,
+   "clock": "1:30:01",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 5820.6,
+   "clock": "1:37:01",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 6237.8,
+   "clock": "1:43:58",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 6921.4,
+   "clock": "1:55:21",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 7416.6,
+   "clock": "2:03:37",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 7815.0,
+   "clock": "2:10:15",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 8313.4,
+   "clock": "2:18:33",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 8980.0,
+   "clock": "2:29:40",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 9410.2,
+   "clock": "2:36:50",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 9825.4,
+   "clock": "2:43:45",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 10227.1,
+   "clock": "2:50:27",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 10643.0,
+   "clock": "2:57:23",
+   "frame_offset": 5.0
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 11003.6,
+   "clock": "3:03:24",
+   "frame_offset": 8.0,
+   "note": "Frame offset 8 s: at 0:00 to +5 s the camera was still panning/cross-fading (hives hidden behind people); steady from +8 s, and the stream cuts to a screen share at about +20 s."
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/rDSOZbI4mno",
+   "end": 11513.1,
+   "clock": "3:11:53",
+   "frame_offset": 5.0
+  }
+ }
+}

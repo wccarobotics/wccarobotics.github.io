@@ -1,0 +1,90 @@
+{
+ "event": "USOKOKDVM2",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 1067.0,
+   "clock": "0:17:47",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 1738.0,
+   "clock": "0:28:58",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 2536.0,
+   "clock": "0:42:16",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 3218.0,
+   "clock": "0:53:38",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 3852.0,
+   "clock": "1:04:12",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 4440.0,
+   "clock": "1:14:00",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 5338.0,
+   "clock": "1:28:58",
+   "frame_offset": 5.0,
+   "note": "Stream lost about 4 s before the end: the timer read 0:32 at 1:28:30 (arithmetic gave 1:29:02) but the 0:10 check frame read 0:06, and the first 0:00 frame is at 1:28:58. Identified from the TV timer and schedule order, with robots 4155, 19668 and 11572 seen on the field; no stream overlay."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 6005.0,
+   "clock": "1:40:05",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 6480.0,
+   "clock": "1:48:00",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 7037.0,
+   "clock": "1:57:17",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 7778.0,
+   "clock": "2:09:38",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 8177.0,
+   "clock": "2:16:17",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 8635.0,
+   "clock": "2:23:55",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/6Qh-uraABRw",
+   "end": 9106.0,
+   "clock": "2:31:46",
+   "frame_offset": 5.0
+  }
+ }
+}

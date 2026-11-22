@@ -1,0 +1,90 @@
+{
+ "event": "USWICLN",
+ "matches": {
+  "Q10": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 3052.7,
+   "clock": "0:50:53",
+   "frame_offset": 1.0,
+   "note": "About 2 s after 0:00 the stream cuts to an idle field; the +5 frame showed that view, so use +1."
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 3440.0,
+   "clock": "0:57:20",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 4021.2,
+   "clock": "1:07:01",
+   "frame_offset": 0.5
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 4369.4,
+   "clock": "1:12:49",
+   "frame_offset": 1.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 5100.4,
+   "clock": "1:25:00",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 5596.7,
+   "clock": "1:33:17",
+   "frame_offset": 2.0
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 6032.2,
+   "clock": "1:40:32",
+   "frame_offset": 3.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 6551.6,
+   "clock": "1:49:12",
+   "frame_offset": 3.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 7322.6,
+   "clock": "2:02:03",
+   "frame_offset": 0.0
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 7762.8,
+   "clock": "2:09:23",
+   "frame_offset": 3.0
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 8474.3,
+   "clock": "2:21:14",
+   "frame_offset": 0.5
+  },
+  "Q21": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 8824.9,
+   "clock": "2:27:05",
+   "frame_offset": 2.0
+  },
+  "Q22": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 9327.9,
+   "clock": "2:35:28",
+   "frame_offset": 0.5
+  },
+  "Q23": {
+   "video": "https://www.youtube.com/live/9dSvOraWVvo",
+   "end": 9903.2,
+   "clock": "2:45:03",
+   "frame_offset": 0.3
+  }
+ }
+}

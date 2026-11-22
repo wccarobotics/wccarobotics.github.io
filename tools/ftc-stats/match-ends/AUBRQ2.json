@@ -1,0 +1,201 @@
+{
+ "event": "AUBRQ2",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/M7ERWeqH5-U",
+   "end": 1064.9,
+   "clock": "0:17:45",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/M7ERWeqH5-U",
+   "end": 1942.7,
+   "clock": "0:32:23",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/M7ERWeqH5-U",
+   "end": 2334.1,
+   "clock": "0:38:54",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/M7ERWeqH5-U",
+   "end": 2758.0,
+   "clock": "0:45:58",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/M7ERWeqH5-U",
+   "end": 3240.9,
+   "clock": "0:54:01",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/M7ERWeqH5-U",
+   "end": 4087.9,
+   "clock": "1:08:08",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/M7ERWeqH5-U",
+   "end": 4579.9,
+   "clock": "1:16:20",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/M7ERWeqH5-U",
+   "end": 4963.7,
+   "clock": "1:22:44",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/M7ERWeqH5-U",
+   "end": 5307.9,
+   "clock": "1:28:28",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/M7ERWeqH5-U",
+   "end": 5955.3,
+   "clock": "1:39:15",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 2063.0,
+   "clock": "0:34:23",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 2413.8,
+   "clock": "0:40:14",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 2843.3,
+   "clock": "0:47:23",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 3301.2,
+   "clock": "0:55:01",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 3650.0,
+   "clock": "1:00:50",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 4067.6,
+   "clock": "1:07:48",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 4599.3,
+   "clock": "1:16:39",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 5194.8,
+   "clock": "1:26:35",
+   "frame_offset": 5.0
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 5679.2,
+   "clock": "1:34:39",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 6058.6,
+   "clock": "1:40:59",
+   "frame_offset": 5.0
+  },
+  "Q21": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 6742.5,
+   "clock": "1:52:23",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q22": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 7209.7,
+   "clock": "2:00:10",
+   "frame_offset": 0.0,
+   "note": "Camera swings away to a blurred pan within 0.4 s after 0:00 (grey frames from about +2 s), so the final frame is taken at offset 0, the last steady view of the field. Tips after that can't be seen."
+  },
+  "Q23": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 7787.1,
+   "clock": "2:09:47",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q24": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 8222.5,
+   "clock": "2:17:02",
+   "frame_offset": 5.0
+  },
+  "Q25": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 8533.8,
+   "clock": "2:22:14",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q26": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 9015.8,
+   "clock": "2:30:16",
+   "frame_offset": 5.0
+  },
+  "Q27": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 9716.4,
+   "clock": "2:41:56",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q28": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 10203.3,
+   "clock": "2:50:03",
+   "frame_offset": 5.0
+  },
+  "Q29": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 10650.4,
+   "clock": "2:57:30",
+   "frame_offset": 5.0,
+   "note": "Odd quals used a mirrored camera: grab frames with --hflip."
+  },
+  "Q30": {
+   "video": "https://www.youtube.com/live/W6Sxrq6g5dI",
+   "end": 11066.3,
+   "clock": "3:04:26",
+   "frame_offset": 5.0
+  }
+ }
+}

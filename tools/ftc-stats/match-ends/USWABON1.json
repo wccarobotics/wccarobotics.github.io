@@ -1,0 +1,173 @@
+{
+ "event": "USWABON1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 2197.0,
+   "clock": "0:36:37",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 3007.3,
+   "clock": "0:50:07",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 3733.9,
+   "clock": "1:02:14",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 4402.2,
+   "clock": "1:13:22",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 4956.9,
+   "clock": "1:22:37",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 5490.5,
+   "clock": "1:31:30",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 6079.6,
+   "clock": "1:41:20",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 6641.1,
+   "clock": "1:50:41",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 7126.2,
+   "clock": "1:58:46",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 7756.8,
+   "clock": "2:09:17",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 10812.1,
+   "clock": "3:00:12",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 11476.2,
+   "clock": "3:11:16",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 12007.3,
+   "clock": "3:20:07",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 12466.9,
+   "clock": "3:27:47",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 12845.8,
+   "clock": "3:34:06",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 13474.4,
+   "clock": "3:44:34",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 13972.4,
+   "clock": "3:52:52",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 14602.9,
+   "clock": "4:03:23",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 15179.5,
+   "clock": "4:12:59",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 15665.7,
+   "clock": "4:21:06",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q21": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 16240.1,
+   "clock": "4:30:40",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q22": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 16721.9,
+   "clock": "4:38:42",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q23": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 17223.5,
+   "clock": "4:47:03",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  },
+  "Q24": {
+   "video": "https://www.youtube.com/live/sDwerHJt-Xg",
+   "end": 17679.9,
+   "clock": "4:54:40",
+   "frame_offset": 5.0,
+   "note": "Stream is mirrored: grab frames with --hflip."
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "event": "USORIRM1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 203.1,
+   "clock": "0:03:23",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 948.9,
+   "clock": "0:15:49",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 1557.1,
+   "clock": "0:25:57",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 2185.0,
+   "clock": "0:36:25",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 2798.1,
+   "clock": "0:46:38",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 3333.9,
+   "clock": "0:55:34",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 7512.0,
+   "clock": "2:05:12",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 8194.5,
+   "clock": "2:16:35",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 8726.2,
+   "clock": "2:25:26",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 9285.0,
+   "clock": "2:34:45",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 9966.9,
+   "clock": "2:46:07",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 11221.7,
+   "clock": "3:07:02",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 11736.9,
+   "clock": "3:15:37",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 12146.7,
+   "clock": "3:22:27",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/cd-pefUjCpc",
+   "end": 12549.7,
+   "clock": "3:29:10",
+   "frame_offset": 5.0
+  }
+ }
+}

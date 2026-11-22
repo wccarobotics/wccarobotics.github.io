@@ -1,0 +1,245 @@
+{
+ "event": "USMIKEQ",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 13868.6,
+   "clock": "3:51:09",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 14176.8,
+   "clock": "3:56:17",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 15096.2,
+   "clock": "4:11:36",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 15376.0,
+   "clock": "4:16:16",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 15652.4,
+   "clock": "4:20:52",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 15954.3,
+   "clock": "4:25:54",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 16318.5,
+   "clock": "4:31:58",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 16590.4,
+   "clock": "4:36:30",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 17425.6,
+   "clock": "4:50:26",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 17699.4,
+   "clock": "4:54:59",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 18021.1,
+   "clock": "5:00:21",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 18426.4,
+   "clock": "5:07:06",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 18690.0,
+   "clock": "5:11:30",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 21928.9,
+   "clock": "6:05:29",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 22245.8,
+   "clock": "6:10:46",
+   "frame_offset": 5.0
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 23337.6,
+   "clock": "6:28:58",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 23637.2,
+   "clock": "6:33:57",
+   "frame_offset": 5.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 23912.9,
+   "clock": "6:38:33",
+   "frame_offset": 5.0
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 24182.2,
+   "clock": "6:43:02",
+   "frame_offset": 5.0
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 24443.9,
+   "clock": "6:47:24",
+   "frame_offset": 5.0
+  },
+  "Q21": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 24967.0,
+   "clock": "6:56:07",
+   "frame_offset": 5.0
+  },
+  "Q22": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 25306.1,
+   "clock": "7:01:46",
+   "frame_offset": 5.0
+  },
+  "Q23": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 25570.3,
+   "clock": "7:06:10",
+   "frame_offset": 5.0
+  },
+  "Q24": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 26033.8,
+   "clock": "7:13:54",
+   "frame_offset": 5.0
+  },
+  "Q25": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 26318.4,
+   "clock": "7:18:38",
+   "frame_offset": 5.0
+  },
+  "Q26": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 26766.0,
+   "clock": "7:26:06",
+   "frame_offset": 5.0
+  },
+  "Q27": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 27062.4,
+   "clock": "7:31:02",
+   "frame_offset": 5.0
+  },
+  "Q28": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 27480.8,
+   "clock": "7:38:01",
+   "frame_offset": 5.0
+  },
+  "Q29": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 27758.6,
+   "clock": "7:42:39",
+   "frame_offset": 5.0
+  },
+  "Q30": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 28043.3,
+   "clock": "7:47:23",
+   "frame_offset": 5.0
+  },
+  "Q31": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 28324.6,
+   "clock": "7:52:05",
+   "frame_offset": 5.0
+  },
+  "Q32": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 28656.4,
+   "clock": "7:57:36",
+   "frame_offset": 5.0
+  },
+  "Q33": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 28955.1,
+   "clock": "8:02:35",
+   "frame_offset": 5.0
+  },
+  "Q34": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 29348.4,
+   "clock": "8:09:08",
+   "frame_offset": 5.0
+  },
+  "Q35": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 30156.7,
+   "clock": "8:22:37",
+   "frame_offset": 5.0
+  },
+  "Q36": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 30426.4,
+   "clock": "8:27:06",
+   "frame_offset": 5.0
+  },
+  "Q37": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 30778.7,
+   "clock": "8:32:59",
+   "frame_offset": 5.0
+  },
+  "Q38": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 31042.6,
+   "clock": "8:37:23",
+   "frame_offset": 5.0
+  },
+  "Q39": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 31341.9,
+   "clock": "8:42:22",
+   "frame_offset": 5.0
+  },
+  "Q40": {
+   "video": "https://www.youtube.com/live/_1CwAGHePmw",
+   "end": 31618.7,
+   "clock": "8:46:59",
+   "frame_offset": 5.0
+  }
+ }
+}

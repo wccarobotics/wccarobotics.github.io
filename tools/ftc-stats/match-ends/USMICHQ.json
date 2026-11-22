@@ -1,0 +1,278 @@
+{
+ "event": "USMICHQ",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 12992.6,
+   "clock": "3:36:33",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 13380.2,
+   "clock": "3:43:00",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 13937.0,
+   "clock": "3:52:17",
+   "frame_offset": 20.0,
+   "note": "The stream showed the idle field through the match; it cuts to Q3's field at about +20 s."
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 14088.7,
+   "clock": "3:54:49",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 14494.8,
+   "clock": "4:01:35",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 14854.2,
+   "clock": "4:07:34",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 15178.8,
+   "clock": "4:12:59",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 15495.7,
+   "clock": "4:18:16",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 16020.9,
+   "clock": "4:27:01",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 16442.4,
+   "clock": "4:34:02",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 16997.3,
+   "clock": "4:43:17",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 17493.0,
+   "clock": "4:51:33",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 17960.9,
+   "clock": "4:59:21",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 18375.0,
+   "clock": "5:06:15",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 18700.6,
+   "clock": "5:11:41",
+   "frame_offset": 1.0,
+   "note": "Stream picture is shrunk into a black frame from at least 10 s before the end to 8 s after; hives are small but whole. Frame offset 1 (1920x1080), cropped 320,255,1280,645."
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 19018.1,
+   "clock": "5:16:58",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 19770.5,
+   "clock": "5:29:30",
+   "frame_offset": 5.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 20139.0,
+   "clock": "5:35:39",
+   "frame_offset": 5.0
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 20569.6,
+   "clock": "5:42:50",
+   "frame_offset": 5.0
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 20906.8,
+   "clock": "5:48:27",
+   "frame_offset": 5.0
+  },
+  "Q21": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 21632.6,
+   "clock": "6:00:33",
+   "frame_offset": 5.0
+  },
+  "Q22": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 21943.2,
+   "clock": "6:05:43",
+   "frame_offset": 5.0
+  },
+  "Q23": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 22627.6,
+   "clock": "6:17:08",
+   "frame_offset": 5.0
+  },
+  "Q24": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 22992.3,
+   "clock": "6:23:12",
+   "frame_offset": 5.0
+  },
+  "Q25": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 23493.7,
+   "clock": "6:31:34",
+   "frame_offset": 5.0
+  },
+  "Q26": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 24032.8,
+   "clock": "6:40:33",
+   "frame_offset": 5.0
+  },
+  "Q27": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 25100.4,
+   "clock": "6:58:20",
+   "frame_offset": 5.0
+  },
+  "Q28": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 25520.4,
+   "clock": "7:05:20",
+   "frame_offset": 5.0
+  },
+  "Q29": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 25893.6,
+   "clock": "7:11:34",
+   "frame_offset": 10.0,
+   "note": "The stream showed the idle field through the match; it cuts to Q29's field at about +10 s."
+  },
+  "Q30": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 26220.7,
+   "clock": "7:17:01",
+   "frame_offset": 5.0
+  },
+  "Q31": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 26540.9,
+   "clock": "7:22:21",
+   "frame_offset": 5.0
+  },
+  "Q32": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 26866.5,
+   "clock": "7:27:47",
+   "frame_offset": 5.0
+  },
+  "Q33": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 27136.9,
+   "clock": "7:32:17",
+   "frame_offset": 5.0
+  },
+  "Q34": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 27537.9,
+   "clock": "7:38:58",
+   "frame_offset": 5.0
+  },
+  "Q35": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 27854.2,
+   "clock": "7:44:14",
+   "frame_offset": 5.0
+  },
+  "Q36": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 28118.0,
+   "clock": "7:48:38",
+   "frame_offset": 5.0
+  },
+  "Q37": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 28430.5,
+   "clock": "7:53:51",
+   "frame_offset": 5.0
+  },
+  "Q38": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 29311.4,
+   "clock": "8:08:31",
+   "frame_offset": 5.0
+  },
+  "Q39": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 29651.0,
+   "clock": "8:14:11",
+   "frame_offset": 5.0
+  },
+  "Q40": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 29943.6,
+   "clock": "8:19:04",
+   "frame_offset": 5.0
+  },
+  "Q41": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 30532.4,
+   "clock": "8:28:52",
+   "frame_offset": 5.0
+  },
+  "Q42": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 30831.9,
+   "clock": "8:33:52",
+   "frame_offset": 5.0
+  },
+  "Q43": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 31174.9,
+   "clock": "8:39:35",
+   "frame_offset": 5.0
+  },
+  "Q44": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 31483.1,
+   "clock": "8:44:43",
+   "frame_offset": 5.0
+  },
+  "Q45": {
+   "video": "https://www.youtube.com/live/oTZDHLbmV1E",
+   "end": 31833.6,
+   "clock": "8:50:34",
+   "frame_offset": 5.0
+  }
+ }
+}

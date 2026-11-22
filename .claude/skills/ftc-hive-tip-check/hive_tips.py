@@ -26,6 +26,7 @@ Run from the repo root (tips needs ftc-api-credentials.json).
 """
 import argparse
 import base64
+import http.client
 import json
 import statistics
 import struct
@@ -85,20 +86,26 @@ def to_seconds(text):
     return seconds
 
 
+VIDEO_FORMAT = ("bv*[height<=1080][protocol=https][vcodec^=avc1]"
+                "/bv*[height<=1080][protocol*=m3u8][vcodec^=avc1]"
+                "/bv*[height<=1080][protocol^=http][protocol!*=m3u8]")
+
+
 def stream_url(video):
+    """Return the video's URL and its live status (such as was_live, or post_live while YouTube is
+    still processing a finished stream)."""
     # A direct H.264 MP4 first, whose index lets Stream fetch one fragment per frame. Otherwise H.264
     # HLS, or any direct format, which ffmpeg can seek in. Never let yt-dlp pick VP9 HLS (such as
     # format 617), its favorite on some streams: ffmpeg can't seek in it and reads the whole video
     # from the start, logging "Cannot reuse HTTP connection".
     result = subprocess.run(
         [sys.executable, "-m", "yt_dlp", "--no-warnings", "--js-runtimes", "node",
-         "--remote-components", "ejs:github", "-g",
-         "-f", "bv*[height<=1080][protocol=https][vcodec^=avc1]"
-               "/bv*[height<=1080][protocol*=m3u8][vcodec^=avc1]"
-               "/bv*[height<=1080][protocol^=http][protocol!*=m3u8]", video],
+         "--remote-components", "ejs:github", "--print", "live_status", "--print", "urls",
+         "-f", VIDEO_FORMAT, video],
         capture_output=True, text=True, check=True, timeout=LOOKUP_TIMEOUT,
     )
-    return result.stdout.strip().splitlines()[0]
+    lines = result.stdout.strip().splitlines()
+    return lines[1], lines[0]
 
 
 def fetch(url, first=None, last=None):
@@ -152,11 +159,14 @@ class Stream:
         self.load()
 
     def load(self):
-        self.url = stream_url(self.video)
+        self.url, self.live_status = stream_url(self.video)
+        self.header, self.fragments = None, []
+        if self.live_status == "post_live":
+            return  # Still being processed: no index, and ffmpeg only finds the end. See grab_segment.
         try:
             self.header, self.fragments = read_fragment_index(self.url)
-        except (struct.error, IndexError, OSError):
-            self.header, self.fragments = None, []  # HLS or an unusual MP4: ffmpeg seeks instead.
+        except (struct.error, IndexError, OSError, http.client.HTTPException):
+            pass  # HLS or an unusual MP4: ffmpeg seeks instead.
 
     def fragment_for(self, seconds):
         for fragment in self.fragments:
@@ -166,11 +176,75 @@ class Stream:
 
 
 def ffmpeg_frame(source, seconds, path):
+    # -strict unofficial: some streams are limited-range YUV, which the PNG/JPEG encoders otherwise
+    # refuse ("Non full-range YUV is non-standard").
     return subprocess.run(
         ["ffmpeg", "-hide_banner", "-loglevel", "error", "-ss", f"{seconds:.2f}",
-         "-i", source, "-frames:v", "1", "-y", str(path)],
+         "-i", source, "-frames:v", "1", "-strict", "unofficial", "-y", str(path)],
         capture_output=True, text=True, timeout=FRAME_TIMEOUT,
     )
+
+
+def segment_start(data):
+    """Start time of a live DASH segment, from its tfdt box (YouTube live video uses a 90 kHz clock)."""
+    i = data.find(b"tfdt")
+    if i < 0:
+        raise ValueError("no tfdt box")
+    if data[i + 4] == 1:
+        return struct.unpack(">Q", data[i + 8:i + 16])[0] / 90000
+    return struct.unpack(">I", data[i + 8:i + 12])[0] / 90000
+
+
+def grab_segment(stream, seconds, path):
+    """Grab a frame from a post_live video. Until YouTube finishes processing a stream, its URL is a
+    live DASH stream that only seeks by segment number (&sq=N), each a few seconds long."""
+    sq, length = int(seconds // 5), 5.0
+    try:
+        for _ in range(8):
+            data = fetch(f"{stream.url}&sq={sq}")
+            start = segment_start(data)
+            if start <= seconds < start + length + 0.05:
+                break
+            if sq > 0 and start > 0:
+                length = start / sq  # Segments are evenly spaced, so jump straight to the right one.
+            sq = max(0, sq + (round((seconds - start) / length) or (1 if seconds > start else -1)))
+        else:
+            return "FAILED: no segment holds that time"
+        part = path.with_name(path.name + ".part.mp4")
+        part.write_bytes(data)
+        path.unlink(missing_ok=True)
+        try:
+            result = ffmpeg_frame(str(part), seconds - start, path)
+        finally:
+            part.unlink(missing_ok=True)
+        return "ok" if result.returncode == 0 and path.exists() else "FAILED " + result.stderr[:200]
+    except (OSError, ValueError, struct.error, http.client.HTTPException, subprocess.TimeoutExpired) as e:
+        return f"FAILED {e}"
+
+
+def grab_clip(stream, seconds, path):
+    """Grab a frame by having yt-dlp download a few seconds around it. Slower, but it works when
+    YouTube answers direct requests for part of a stream with 403 Forbidden."""
+    first = max(0, int(seconds) - 2)
+    clip = path.with_name(path.name + ".clip")
+    try:
+        subprocess.run(
+            [sys.executable, "-m", "yt_dlp", "--no-warnings", "--js-runtimes", "node",
+             "--remote-components", "ejs:github", "-f", VIDEO_FORMAT, "--force-overwrites",
+             "--download-sections", f"*{first}-{first + 4}", "-o", f"{clip}.%(ext)s", stream.video],
+            capture_output=True, text=True, timeout=LOOKUP_TIMEOUT * 3,
+        )
+        files = list(path.parent.glob(clip.name + ".*"))
+        if not files:
+            return "FAILED: yt-dlp clip"
+        path.unlink(missing_ok=True)
+        result = ffmpeg_frame(str(files[0]), seconds - first, path)
+        return "ok" if result.returncode == 0 and path.exists() else "FAILED " + result.stderr[:200]
+    except subprocess.TimeoutExpired:
+        return "FAILED: yt-dlp clip timed out"
+    finally:
+        for file in path.parent.glob(clip.name + ".*"):
+            file.unlink(missing_ok=True)
 
 
 def save_masked(path, masked_path, masks, keep, hflip=False):
@@ -197,10 +271,16 @@ def grab_frame(stream, seconds, path):
         stream.refreshed = True
         stream.load()
         status = grab_frame_once(stream, seconds, path)
+    if status != "ok" and stream.live_status != "post_live":
+        # Some streams answer every direct request for part of the video with 403 (USORWIN's first
+        # half hour), but yt-dlp can still download it.
+        status = grab_clip(stream, seconds, path)
     return status
 
 
 def grab_frame_once(stream, seconds, path):
+    if stream.live_status == "post_live":
+        return grab_segment(stream, seconds, path)
     fragment = stream.fragment_for(seconds)
     if fragment:
         start, _duration, offset, length = fragment

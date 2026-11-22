@@ -1,0 +1,82 @@
+{
+ "event": "BRGOAMI1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 7148.0,
+   "clock": "1:59:08",
+   "frame_offset": 0.0,
+   "note": "The stream cuts to a BIOBUZZ slate soon after 0:00 (before +0.3 s), so the frame is taken at 0 s; it shows the field with the overlay at 0:00."
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 7807.0,
+   "clock": "2:10:07",
+   "frame_offset": -0.4,
+   "note": "The stream cuts to a BIOBUZZ slate right at 0:00 (the slate is up by +5 s and already at about -0.3 s for some matches), so the frame offset is -0.4 s; it shows the match's own field with the overlay at 0:00. Matches could be tipping at the cut, so treat results as checked only up to the cut."
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 8596.0,
+   "clock": "2:23:16",
+   "frame_offset": -0.6,
+   "note": "The stream cuts to a BIOBUZZ slate right at 0:00 (the slate is up by +5 s and already at about -0.5 s for some matches), so the frame offset is -0.6 s; it shows the match's own field with the overlay at 0:00. Matches could be tipping at the cut, so treat results as checked only up to the cut."
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 9197.0,
+   "clock": "2:33:17",
+   "frame_offset": -0.3,
+   "note": "The stream cuts to a BIOBUZZ slate right at 0:00 (the slate is up by +5 s and already at about -0.2 s for some matches), so the frame offset is -0.3 s; it shows the match's own field with the overlay at 0:00. Matches could be tipping at the cut, so treat results as checked only up to the cut."
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 13534.0,
+   "clock": "3:45:34",
+   "frame_offset": -0.7,
+   "note": "The stream cuts to a BIOBUZZ slate right at 0:00 (the slate is up by +5 s and already at about -0.6 s for some matches), so the frame offset is -0.7 s; it shows the match's own field with the overlay at 0:00. Matches could be tipping at the cut, so treat results as checked only up to the cut."
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 14085.0,
+   "clock": "3:54:45",
+   "frame_offset": 0.0,
+   "note": "The stream cuts to a BIOBUZZ slate soon after 0:00 (before +0.3 s), so the frame is taken at 0 s; it shows the field with the overlay at 0:00."
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 15402.0,
+   "clock": "4:16:42",
+   "frame_offset": 0.0,
+   "note": "The stream cuts to a BIOBUZZ slate soon after 0:00 (before +0.3 s), so the frame is taken at 0 s; it shows the field with the overlay at 0:00."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 16116.0,
+   "clock": "4:28:36",
+   "frame_offset": -0.3,
+   "note": "The stream cuts to a BIOBUZZ slate right at 0:00 (the slate is up by +5 s and already at about -0.2 s for some matches), so the frame offset is -0.3 s; it shows the match's own field with the overlay at 0:00. Matches could be tipping at the cut, so treat results as checked only up to the cut."
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 16853.0,
+   "clock": "4:40:53",
+   "frame_offset": -0.3,
+   "note": "The stream cuts to a BIOBUZZ slate right at 0:00 (the slate is up by +5 s and already at about -0.2 s for some matches), so the frame offset is -0.3 s; it shows the match's own field with the overlay at 0:00. Matches could be tipping at the cut, so treat results as checked only up to the cut."
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 17813.0,
+   "clock": "4:56:53",
+   "frame_offset": -0.35,
+   "note": "The stream cuts to a BIOBUZZ slate right at 0:00 (the slate is up by +5 s and already at about -0.25 s for some matches), so the frame offset is -0.35 s; it shows the match's own field with the overlay at 0:00. Matches could be tipping at the cut, so treat results as checked only up to the cut."
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/mDmLDCKXviQ",
+   "end": 18444.0,
+   "clock": "5:07:24",
+   "frame_offset": -0.6,
+   "note": "The stream cuts to a BIOBUZZ slate right at 0:00 (the slate is up by +5 s and already at about -0.5 s for some matches), so the frame offset is -0.6 s; it shows the match's own field with the overlay at 0:00. Matches could be tipping at the cut, so treat results as checked only up to the cut."
+  }
+ }
+}

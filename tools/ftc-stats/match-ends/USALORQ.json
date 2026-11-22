@@ -1,0 +1,125 @@
+{
+  "event": "USALORQ",
+  "matches": {
+    "Q1": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 977.0,
+      "clock": "0:16:17",
+      "frame_offset": 5.0
+    },
+    "Q2": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 1833.4,
+      "clock": "0:30:33",
+      "frame_offset": 5.0
+    },
+    "Q3": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 2294.2,
+      "clock": "0:38:14",
+      "frame_offset": 5.0
+    },
+    "Q4": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 2748.0,
+      "clock": "0:45:48",
+      "frame_offset": 5.0
+    },
+    "Q5": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 3197.1,
+      "clock": "0:53:17",
+      "frame_offset": 5.0
+    },
+    "Q6": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 3557.5,
+      "clock": "0:59:18",
+      "note": "Field video froze at 0:12 and the stream then cut to the rankings layout; final seconds never shown. No frame."
+    },
+    "Q7": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 4197.7,
+      "clock": "1:09:58",
+      "note": "Field video froze at 0:29, a black gap followed, then a wide camera shot with the hives hidden. No frame."
+    },
+    "Q8": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 8134.1,
+      "clock": "2:15:34",
+      "frame_offset": 1.0
+    },
+    "Q9": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 8602.5,
+      "clock": "2:23:23",
+      "frame_offset": 1.0
+    },
+    "Q10": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 9012.7,
+      "clock": "2:30:13",
+      "frame_offset": 1.0
+    },
+    "Q11": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 9579.0,
+      "clock": "2:39:39",
+      "frame_offset": 1.0
+    },
+    "Q12": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 10184.6,
+      "clock": "2:49:45",
+      "frame_offset": 5.0
+    },
+    "Q13": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 10623.1,
+      "clock": "2:57:03",
+      "note": "Field video froze for about 70 s, then caught up as a wide camera shot with the hives hidden by people. No frame."
+    },
+    "Q14": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 11061.7,
+      "clock": "3:04:22",
+      "frame_offset": 1.0
+    },
+    "Q15": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 11592.5,
+      "clock": "3:13:12",
+      "frame_offset": 5.0
+    },
+    "Q16": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 12118.5,
+      "clock": "3:21:59",
+      "frame_offset": 5.0
+    },
+    "Q17": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 12654.1,
+      "clock": "3:30:54",
+      "frame_offset": 5.0
+    },
+    "Q18": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 13074.7,
+      "clock": "3:37:55",
+      "note": "Wide camera shot all match, hives hidden by people. No frame."
+    },
+    "Q19": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 13601.2,
+      "clock": "3:46:41",
+      "note": "Wide camera shot all match, hives hidden by people. No frame."
+    },
+    "Q20": {
+      "video": "https://www.youtube.com/live/6Lz5gPC7G_k",
+      "end": 14028.5,
+      "clock": "3:53:49",
+      "note": "Wide camera shot all match, hives hidden by people. No frame."
+    }
+  }
+}

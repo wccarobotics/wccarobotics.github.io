@@ -1,0 +1,89 @@
+{
+ "event": "USALATQ",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 522.9,
+   "clock": "0:08:43",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 1060.7,
+   "clock": "0:17:41",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 1797.8,
+   "clock": "0:29:58",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 2444.1,
+   "clock": "0:40:44",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 2937.5,
+   "clock": "0:48:58",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 4438.9,
+   "clock": "1:13:59",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 4995.2,
+   "clock": "1:23:15",
+   "frame_offset": 3.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 5427.4,
+   "clock": "1:30:27",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 9342.9,
+   "clock": "2:35:43",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 10117.2,
+   "clock": "2:48:37",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 10769.1,
+   "clock": "2:59:29",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 11218.1,
+   "clock": "3:06:58",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 11844.0,
+   "clock": "3:17:24",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/4tScR8RexiA",
+   "end": 12937.8,
+   "clock": "3:35:38",
+   "frame_offset": 5.0
+  }
+ }
+}

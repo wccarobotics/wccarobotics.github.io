@@ -1,0 +1,114 @@
+{
+ "event": "USCALALCS4",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 2167.5,
+   "clock": "0:36:07",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 2879.2,
+   "clock": "0:47:59",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 3306.0,
+   "clock": "0:55:06",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 3676.0,
+   "clock": "1:01:16",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 4022.0,
+   "clock": "1:07:02",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 4358.0,
+   "clock": "1:12:38",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 4855.5,
+   "clock": "1:20:56",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 5229.0,
+   "clock": "1:27:09",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 5601.0,
+   "clock": "1:33:21",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 6768.2,
+   "clock": "1:52:48",
+   "frame_offset": 0.0,
+   "note": "Stream cuts to the BIOBUZZ card 0.3 s after 0:00, so frame_offset 0 (still shows 0:00 and the field)."
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 7221.0,
+   "clock": "2:00:21",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 7604.0,
+   "clock": "2:06:44",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 8148.5,
+   "clock": "2:15:48",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 8589.0,
+   "clock": "2:23:09",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 8957.0,
+   "clock": "2:29:17",
+   "frame_offset": 5.0
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 9340.0,
+   "clock": "2:35:40",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 9796.0,
+   "clock": "2:43:16",
+   "frame_offset": 5.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/V6rC_sohB74",
+   "end": 10163.0,
+   "clock": "2:49:23",
+   "frame_offset": 5.0
+  }
+ }
+}

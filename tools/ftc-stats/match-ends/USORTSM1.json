@@ -1,0 +1,126 @@
+{
+ "event": "USORTSM1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 4555.9,
+   "clock": "1:15:56",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 5113.1,
+   "clock": "1:25:13",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 5456.4,
+   "clock": "1:30:56",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 6013.1,
+   "clock": "1:40:13",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 6448.4,
+   "clock": "1:47:28",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 6829.5,
+   "clock": "1:53:50",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 7265.9,
+   "clock": "2:01:06",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 7572.7,
+   "clock": "2:06:13",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 8084.7,
+   "clock": "2:14:45",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 8511.2,
+   "clock": "2:21:51",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 9160.6,
+   "clock": "2:32:41",
+   "frame_offset": 5.0,
+   "note": "Not shown: the camera stays on this field, idle with Q12's robots set up, through Q11's timer. Q11 was probably played on a second field."
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 9565.6,
+   "clock": "2:39:26",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 11735.6,
+   "clock": "3:15:36",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 12119.0,
+   "clock": "3:21:59",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 12470.4,
+   "clock": "3:27:50",
+   "frame_offset": 5.0
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 12906.0,
+   "clock": "3:35:06",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 13364.6,
+   "clock": "3:42:45",
+   "frame_offset": 5.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 13755.6,
+   "clock": "3:49:16",
+   "frame_offset": 5.0
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 14195.7,
+   "clock": "3:56:36",
+   "frame_offset": 5.0
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/UYGoSJNSt4A",
+   "end": 14696.1,
+   "clock": "4:04:56",
+   "frame_offset": 5.0
+  }
+ }
+}

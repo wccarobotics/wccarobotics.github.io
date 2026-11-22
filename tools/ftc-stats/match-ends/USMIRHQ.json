@@ -1,0 +1,276 @@
+{
+ "event": "USMIRHQ",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 3869.0,
+   "clock": "1:04:29",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 4277.3,
+   "clock": "1:11:17",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 4595.9,
+   "clock": "1:16:36",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 4867.0,
+   "clock": "1:21:07",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 5140.3,
+   "clock": "1:25:40",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 5481.5,
+   "clock": "1:31:21",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 5759.7,
+   "clock": "1:36:00",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 6036.4,
+   "clock": "1:40:36",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 6318.2,
+   "clock": "1:45:18",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 6588.4,
+   "clock": "1:49:48",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 7040.0,
+   "clock": "1:57:20",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 7443.0,
+   "clock": "2:04:03",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 7714.0,
+   "clock": "2:08:34",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 10562.5,
+   "clock": "2:56:02",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 10878.5,
+   "clock": "3:01:18",
+   "frame_offset": 5.0
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 11162.3,
+   "clock": "3:06:02",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 11409.2,
+   "clock": "3:10:09",
+   "frame_offset": 5.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 11667.7,
+   "clock": "3:14:28",
+   "frame_offset": 5.0
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 12044.0,
+   "clock": "3:20:44",
+   "frame_offset": 5.0
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 23075.3,
+   "clock": "6:24:35",
+   "frame_offset": 5.0,
+   "note": "Shown at 6:2x, after Q45, so it appears to have been replayed; the stream also may show an earlier attempt around 3:28 that was not examined."
+  },
+  "Q21": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 13080.5,
+   "clock": "3:38:00",
+   "frame_offset": 5.0
+  },
+  "Q22": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 13396.3,
+   "clock": "3:43:16",
+   "frame_offset": 5.0
+  },
+  "Q23": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 14211.2,
+   "clock": "3:56:51",
+   "frame_offset": 5.0
+  },
+  "Q24": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 14805.4,
+   "clock": "4:06:45",
+   "frame_offset": 5.0
+  },
+  "Q25": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 15203.4,
+   "clock": "4:13:23",
+   "frame_offset": 3.0
+  },
+  "Q26": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 15507.6,
+   "clock": "4:18:28",
+   "frame_offset": 3.0
+  },
+  "Q27": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 15857.0,
+   "clock": "4:24:17",
+   "frame_offset": 5.0
+  },
+  "Q28": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 16367.8,
+   "clock": "4:32:48",
+   "frame_offset": 3.0
+  },
+  "Q29": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 16691.7,
+   "clock": "4:38:12",
+   "frame_offset": 5.0
+  },
+  "Q30": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 17225.3,
+   "clock": "4:47:05",
+   "frame_offset": 5.0
+  },
+  "Q31": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 17533.1,
+   "clock": "4:52:13",
+   "frame_offset": 3.0
+  },
+  "Q32": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 17792.5,
+   "clock": "4:56:33",
+   "frame_offset": 5.0
+  },
+  "Q33": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 18177.7,
+   "clock": "5:02:58",
+   "frame_offset": 5.0
+  },
+  "Q34": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 18421.1,
+   "clock": "5:07:01",
+   "note": "No usable final frame: from 0:04 on the camera pans off the field to the audience, so the hives are never shown at the end. Not checked."
+  },
+  "Q35": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 18732.9,
+   "clock": "5:12:13",
+   "frame_offset": 3.0
+  },
+  "Q36": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 19405.1,
+   "clock": "5:23:25",
+   "frame_offset": 5.0
+  },
+  "Q37": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 19712.1,
+   "clock": "5:28:32",
+   "frame_offset": 5.0
+  },
+  "Q38": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 20088.5,
+   "clock": "5:34:49",
+   "frame_offset": 5.0
+  },
+  "Q39": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 20475.6,
+   "clock": "5:41:16",
+   "frame_offset": 5.0
+  },
+  "Q40": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 20762.4,
+   "clock": "5:46:02",
+   "frame_offset": 5.0
+  },
+  "Q41": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 21124.8,
+   "clock": "5:52:05",
+   "frame_offset": 5.0
+  },
+  "Q42": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 21464.1,
+   "clock": "5:57:44",
+   "frame_offset": 5.0
+  },
+  "Q43": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 21726.1,
+   "clock": "6:02:06",
+   "frame_offset": 5.0
+  },
+  "Q44": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 21984.0,
+   "clock": "6:06:24",
+   "frame_offset": 5.0
+  },
+  "Q45": {
+   "video": "https://www.youtube.com/live/t23l4aDCnec",
+   "end": 22316.5,
+   "clock": "6:11:56",
+   "frame_offset": 5.0
+  }
+ }
+}

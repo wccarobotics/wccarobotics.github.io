@@ -1,0 +1,89 @@
+{
+ "event": "USMOKSKCMM1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 411.2,
+   "clock": "0:06:51",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 839.1,
+   "clock": "0:13:59",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 1402.4,
+   "clock": "0:23:22",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 1881.7,
+   "clock": "0:31:22",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 2680.7,
+   "clock": "0:44:41",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 3132.9,
+   "clock": "0:52:13",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 3515.4,
+   "clock": "0:58:35",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 3957.0,
+   "clock": "1:05:57",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 4342.8,
+   "clock": "1:12:23",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 4880.0,
+   "clock": "1:21:20",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 5416.7,
+   "clock": "1:30:17",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 5912.0,
+   "clock": "1:38:32",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 6464.7,
+   "clock": "1:47:45",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/watch?v=bR556QnpUdM",
+   "end": 6886.5,
+   "clock": "1:54:46",
+   "frame_offset": 5.0
+  }
+ }
+}

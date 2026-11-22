@@ -1,0 +1,145 @@
+{
+ "event": "USTXSOEDQ",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 431.1,
+   "clock": "0:07:11",
+   "frame_offset": 5.0,
+   "note": "End read from the on-screen field timer screen (no overlay timer): 0:21 at 6:50, 0:10 and 0:00 frames confirmed."
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 871.0,
+   "clock": "0:14:31",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 1504.7,
+   "clock": "0:25:05",
+   "frame_offset": 5.0,
+   "note": "End read from the on-screen field timer screen (no overlay timer): 1:21 at 80 s before the schedule-based prediction, confirmed 0:10 and 0:00."
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 2001.6,
+   "clock": "0:33:22",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 2674.6,
+   "clock": "0:44:35",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 3139.9,
+   "clock": "0:52:20",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 3599.8,
+   "clock": "1:00:00",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 4032.3,
+   "clock": "1:07:12",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 4456.3,
+   "clock": "1:14:16",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 4917.7,
+   "clock": "1:21:58",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 9999.0,
+   "clock": "2:46:39",
+   "frame_offset": 5.0,
+   "note": "End read from the on-screen field timer screen (no overlay timer): 1:21 at 80 s before the schedule-based prediction, confirmed 0:10 and 0:00."
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 10450.1,
+   "clock": "2:54:10",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 10717.6,
+   "clock": "2:58:38",
+   "frame_offset": 5.0,
+   "note": "End read from the on-screen field timer screen (no overlay timer): 1:21 at 80 s before the schedule-based prediction, confirmed 0:10 and 0:00."
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 11058.3,
+   "clock": "3:04:18",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 11716.6,
+   "clock": "3:15:17",
+   "frame_offset": 5.0,
+   "note": "End read from the on-screen field timer screen (no overlay timer): 1:21 at 80 s before the schedule-based prediction, confirmed 0:10 and 0:00."
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 12019.8,
+   "clock": "3:20:20",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 12322.0,
+   "clock": "3:25:22",
+   "frame_offset": 5.0,
+   "note": "End read from the on-screen field timer screen (no overlay timer): 1:21 at 80 s before the schedule-based prediction, confirmed 0:10 and 0:00."
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 12878.1,
+   "clock": "3:34:38",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 13246.4,
+   "clock": "3:40:46",
+   "frame_offset": 5.0,
+   "note": "End read from the on-screen field timer screen (no overlay timer): 1:21 at 80 s before the schedule-based prediction, confirmed 0:10 and 0:00."
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/zOpiE4Gut1Q",
+   "end": 13798.3,
+   "clock": "3:49:58",
+   "frame_offset": 5.0,
+   "note": "No timer visible from this camera (no overlay). End inferred from the API schedule order with the +1.0 s shift read off the timer screens of Q1, Q3 and Q11-Q19; robots confirmed still in play at -10 s and match's teams on the field."
+  }
+ }
+}

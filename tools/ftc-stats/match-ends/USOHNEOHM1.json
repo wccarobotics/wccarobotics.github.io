@@ -1,0 +1,89 @@
+{
+ "event": "USOHNEOHM1",
+ "matches": {
+  "Q4": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 698.0,
+   "clock": "0:11:38",
+   "frame_offset": 5.0,
+   "note": "Stream mirrored in this match: grab frames with --hflip."
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 1227.1,
+   "clock": "0:20:27",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 1547.1,
+   "clock": "0:25:47",
+   "frame_offset": 5.0,
+   "note": "Stream mirrored in this match: grab frames with --hflip."
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 1902.0,
+   "clock": "0:31:42",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 2261.0,
+   "clock": "0:37:41",
+   "frame_offset": 5.0,
+   "note": "Stream mirrored in this match: grab frames with --hflip."
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 2621.7,
+   "clock": "0:43:42",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 3082.2,
+   "clock": "0:51:22",
+   "frame_offset": 5.0,
+   "note": "Stream mirrored in this match: grab frames with --hflip."
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 3451.4,
+   "clock": "0:57:31",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 3901.3,
+   "clock": "1:05:01",
+   "frame_offset": 5.0,
+   "note": "Stream mirrored in this match: grab frames with --hflip."
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 4179.5,
+   "clock": "1:09:40",
+   "frame_offset": 5.0
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 4768.0,
+   "clock": "1:19:28",
+   "frame_offset": 5.0
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 5161.0,
+   "clock": "1:26:01",
+   "frame_offset": 5.0,
+   "note": "Stream mirrored in this match: grab frames with --hflip."
+  },
+  "Q19": {
+   "video": "https://www.youtube.com/live/lk0EPybG0QA",
+   "end": 5452.0,
+   "clock": "1:30:52",
+   "frame_offset": 5.0
+  }
+ }
+}

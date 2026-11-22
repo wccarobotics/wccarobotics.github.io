@@ -1,0 +1,53 @@
+{
+ "event": "USMOKSSTLNM7",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/watch?v=ZA2fs5PDEsk",
+   "end": 3194.0,
+   "clock": "0:53:14",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/watch?v=ZA2fs5PDEsk",
+   "end": 3930.3,
+   "clock": "1:05:30",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/watch?v=ZA2fs5PDEsk",
+   "end": 4754.4,
+   "clock": "1:19:14",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/watch?v=ZA2fs5PDEsk",
+   "end": 5627.8,
+   "clock": "1:33:48",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/watch?v=ZA2fs5PDEsk",
+   "end": 6785.1,
+   "clock": "1:53:05",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/watch?v=ZA2fs5PDEsk",
+   "end": 7522.4,
+   "clock": "2:05:22",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/watch?v=ZA2fs5PDEsk",
+   "end": 8195.1,
+   "clock": "2:16:35",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/watch?v=ZA2fs5PDEsk",
+   "end": 9241.0,
+   "clock": "2:34:01",
+   "frame_offset": 5.0
+  }
+ }
+}

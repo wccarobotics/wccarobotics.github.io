@@ -1,0 +1,83 @@
+{
+ "event": "USUTSAS1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 430.0,
+   "clock": "0:07:10",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 967.0,
+   "clock": "0:16:07",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 1917.0,
+   "clock": "0:31:57",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 2526.0,
+   "clock": "0:42:06",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 3074.0,
+   "clock": "0:51:14",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 3733.0,
+   "clock": "1:02:13",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 4168.0,
+   "clock": "1:09:28",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 7378.0,
+   "clock": "2:02:58",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 8033.0,
+   "clock": "2:13:53",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 8530.0,
+   "clock": "2:22:10",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 9123.0,
+   "clock": "2:32:03",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 9577.0,
+   "clock": "2:39:37",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/E53OUghEmlg",
+   "end": 10229.0,
+   "clock": "2:50:29",
+   "frame_offset": 5.0
+  }
+ }
+}

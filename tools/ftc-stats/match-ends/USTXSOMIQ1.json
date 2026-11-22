@@ -1,0 +1,200 @@
+{
+ "event": "USTXSOMIQ1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 171.3,
+   "clock": "0:02:51",
+   "note": "End from the full-screen scoreboard overlay (0:10 at end-10, 0:00 at the end). The stream shows that overlay, not the field, for the last 10+ s, so no final frame of the hives exists."
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 628.7,
+   "clock": "0:10:29",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 964.7,
+   "clock": "0:16:05",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 1573.3,
+   "clock": "0:26:13",
+   "frame_offset": 3.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 2068.7,
+   "clock": "0:34:29",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 2346.6,
+   "clock": "0:39:07",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 2877.7,
+   "clock": "0:47:58",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 3162.5,
+   "clock": "0:52:43",
+   "frame_offset": 5.0,
+   "note": "End from the full-screen scoreboard overlay (title and teleop timer), then confirmed at 0:10 and 0:00 on the field's timer monitor."
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 3530.4,
+   "clock": "0:58:50",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 3901.7,
+   "clock": "1:05:02",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 4223.3,
+   "clock": "1:10:23",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 4570.1,
+   "clock": "1:16:10",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 4947.9,
+   "clock": "1:22:28",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 5365.1,
+   "clock": "1:29:25",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 5746.3,
+   "clock": "1:35:46",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q16": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 6126.6,
+   "clock": "1:42:07",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q17": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 6407.8,
+   "clock": "1:46:48",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q18": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 12297.0,
+   "clock": "3:24:57",
+   "frame_offset": 5.0,
+   "note": "End from the full-screen scoreboard overlay shown at the start of the match (2:26 auto timer at 3:22:23) plus the 8 s transition. The field's timer monitor was showing score bars or was hidden, so no teleop timer or 0:10 check was possible; a stream gap later in the match would not show."
+  },
+  "Q20": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 13028.0,
+   "clock": "3:37:08",
+   "frame_offset": 5.0,
+   "note": "End from the full-screen scoreboard overlay shown at the start of the match (2:30 auto timer at 3:34:30) plus the 8 s transition. The field's timer monitor was showing score bars or was hidden, so no teleop timer or 0:10 check was possible; a stream gap later in the match would not show."
+  },
+  "Q21": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 13356.0,
+   "clock": "3:42:36",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q22": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 13739.8,
+   "clock": "3:49:00",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q23": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 14110.0,
+   "clock": "3:55:10",
+   "frame_offset": 3.0,
+   "note": "End from the full-screen scoreboard overlay shown at the start of the match (2:29 auto timer at 3:52:33) plus the 8 s transition. The field's timer monitor was showing score bars or was hidden, so no teleop timer or 0:10 check was possible; a stream gap later in the match would not show."
+  },
+  "Q24": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 14433.2,
+   "clock": "4:00:33",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q25": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 14820.0,
+   "clock": "4:07:00",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q26": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 15305.7,
+   "clock": "4:15:06",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q27": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 15839.0,
+   "clock": "4:23:59",
+   "frame_offset": 5.0,
+   "note": "End from the full-screen scoreboard overlay (0:40 at 4:23:19), confirmed 0:10 at end-10. Otherwise the stream has no overlay timer."
+  },
+  "Q28": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 16148.8,
+   "clock": "4:29:09",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  },
+  "Q29": {
+   "video": "https://www.youtube.com/live/YyOtNzSvGGc",
+   "end": 16544.3,
+   "clock": "4:35:44",
+   "frame_offset": 5.0,
+   "note": "No overlay timer during matches. End from the field's timer monitor beside the scoring table: read 1:20 about 80 s before the end, 0:10 about 10 s before it (confirmed), 0:00 at the end."
+  }
+ }
+}

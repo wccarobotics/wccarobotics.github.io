@@ -1,0 +1,95 @@
+{
+ "event": "USMOKSKCWM1",
+ "matches": {
+  "Q1": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 588.4,
+   "clock": "0:09:48",
+   "frame_offset": 5.0
+  },
+  "Q2": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 1053.6,
+   "clock": "0:17:34",
+   "frame_offset": 5.0
+  },
+  "Q3": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 1575.3,
+   "clock": "0:26:15",
+   "frame_offset": 5.0
+  },
+  "Q4": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 1960.2,
+   "clock": "0:32:40",
+   "frame_offset": 5.0
+  },
+  "Q5": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 2463.0,
+   "clock": "0:41:03",
+   "frame_offset": 5.0
+  },
+  "Q6": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 3051.5,
+   "clock": "0:50:51",
+   "frame_offset": 5.0
+  },
+  "Q7": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 3491.0,
+   "clock": "0:58:11",
+   "frame_offset": 5.0
+  },
+  "Q8": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 3950.8,
+   "clock": "1:05:51",
+   "frame_offset": 5.0
+  },
+  "Q9": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 4534.9,
+   "clock": "1:15:35",
+   "frame_offset": 5.0
+  },
+  "Q10": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 5205.0,
+   "clock": "1:26:45",
+   "frame_offset": 5.0
+  },
+  "Q11": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 5732.4,
+   "clock": "1:35:32",
+   "frame_offset": 5.0
+  },
+  "Q12": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 6076.5,
+   "clock": "1:41:17",
+   "frame_offset": 5.0
+  },
+  "Q13": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 6618.6,
+   "clock": "1:50:19",
+   "frame_offset": 5.0
+  },
+  "Q14": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 7157.6,
+   "clock": "1:59:18",
+   "frame_offset": 5.0
+  },
+  "Q15": {
+   "video": "https://www.youtube.com/watch?v=oBRIzLgPBPY",
+   "end": 7553.7,
+   "clock": "2:05:54",
+   "frame_offset": 5.0
+  }
+ }
+}
