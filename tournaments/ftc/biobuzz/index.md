@@ -11,14 +11,124 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 
 | Date | Event | Location | Teams | Quals | Avg OPR | Top OPR | High score | Winners | Video |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
-| Nov 15 | [Spencer League Meet 2](./USWASPM2) | Issaquah, WA | 14 | 18 | 41.9 | 116.8 | 199 | — | [Livestream](https://www.youtube.com/live/X9Ar5MeRRCg) |
+| Nov 29 | [China Hangzhou #2 Qualifier](./CNHAQ2) | Hangzhou, China | 24 | 36 | 69.0 | 118.4 | 258 | — | — |
+| Nov 29 | [Sydney North Macquarie Park Qualifier (Sunday)](./AUMPQ2) | Macquarie Park, Australia | 16 | 24 | 39.1 | 101.1 | 190 | 18359 / 11143 | [Livestream](https://www.youtube.com/live/VTyHme_-GYo) |
+| Nov 28 | [P1-7  Northern League Meet](./USNJNOM2) | Berkeley Heights, NJ | 20 | 30 | 28.4 | 57.6 | 140 | — | — |
+| Nov 28 | [Sunflower Diagonal](./USIASUNM2) | Diagonal, IA | 9 | 14 | 40.0 | 117.2 | 166 | — | [Livestream](https://www.youtube.com/live/xOeGBe2h2N4) |
+| Nov 28 | [Hawaii League #6 @ Mililani High School](./USHIUSHIM6) | Mililani, HI | 16 | 20 | 38.6 | 90.8 | 163 | — | — |
+| Nov 28 | [Zilele Roboticii #5](./ROPLM1) | Ploiești, Romania | 19 | 29 | 48.8 | 120.9 | 224 | — | [Livestream](https://www.youtube.com/live/vVq3A1rOWok) |
+| Nov 28 | [Qualifier The Hague](./NLTHQ) | The Hague, Netherlands | 9 | 14 | 33.2 | 99.3 | 148 | 24090 / 12475 | [Livestream](https://www.youtube.com/live/Ot50brKeQhU) |
+| Nov 28–29 | [Almaty Palantyr FIRST Regional](./KZALQ2) | Almaty, Kazakhstan | 49 | 72 | 30.2 | 79.4 | 167 | — | — |
+| Nov 28 | [China Hangzhou #1 Qualifier](./CNHAQ1) | Hangzhou, China | 23 | 35 | 72.8 | 126.8 | 261 | 19859 / 19600 | — |
+| Nov 28 | [Central Scarborough Qualifier](./CAONTOQ1) | Toronto, ON | 24 | 30 | 28.2 | 90.1 | 150 | 32027 / 25049 | [Livestream](https://www.youtube.com/live/7Ff4Lqrxl6o) |
+| Nov 28 | [Sudbury Qualifier](./CAONSUQ) | Sudbury, ON | 14 | 21 | 26.9 | 48.4 | 101 | 16424 / 18809 | [Livestream](https://www.youtube.com/live/AwKMHkEE0w8) |
+| Nov 28 | [Bear Meet 2](./CAABBEM2) | Calgary, AB | 12 | 18 | 29.8 | 48.1 | 108 | — | — |
+| Nov 28 | [Sydney North Macquarie Park Qualifier (Saturday)](./AUMPQ1) | Macquarie Park, Australia | 15 | 23 | 30.1 | 64.7 | 108 | 23636 / 11148 | [Livestream](https://www.youtube.com/live/VtYecVi59fs) |
+| Nov 27 | [Black Friday Scrimmage](./USOKTUN) | Tulsa, OK | 14 | 18 | 55.8 | 134.4 | 256 | 14906 / 26949 | [Livestream](https://www.youtube.com/live/EhVrHhs5sEM) |
+| Nov 27–28 | [Regional CDMX — Tec de Monterrey](./MXTLQ) | Tlalpan, Mexico | 28 | 41 | 23.0 | 49.0 | 101 | 23660 / 23758 | — |
+| Nov 27–28 | [Regional Nuevo León — San Pedro](./MXMOQ) | Monterrey, Mexico | 30 | 45 | 32.5 | 107.5 | 156 | 21802 / 23619 | — |
+| Nov 27–29 | [Festival SESI de Educação  Ceará](./BRFOQ) | Fortaleza, Brazil | 9 | 14 | 31.2 | 57.2 | 104 | — | — |
+| Nov 27–28 | [Festival SESI de Robótica - Regional Minas Gerais](./BRBHQ) | Belo Horizonte, Brazil | 9 | 14 | 42.5 | 62.9 | 126 | 16055 / 17729 | [Day 1 livestream](https://www.youtube.com/live/QdeNFFc3jjo) · [Day 2 livestream](https://www.youtube.com/live/dmPYTiYy6S0) |
+| Nov 23 | [Laingsburg - Nectar](./USMICPM10) | Laingsburg, MI | 16 | 20 | 28.9 | 64.1 | 142 | — | — |
+| Nov 22 | [Turing League Meet 2](./USWATUM2) | Bellevue, WA | 13 | 20 | 41.9 | 118.1 | 210 | — | [Livestream](https://www.youtube.com/live/dZFoU0z7dzk) |
+| Nov 22 | [CTX CARL League Meet 1](./USTXCECAM1) | Austin, TX | 15 | 19 | 35.0 | 184.2 | 225 | — | [Livestream](https://www.youtube.com/live/SBdDiMB-QHU) |
+| Nov 22 | [P2-4 Central League Meet](./USNJCENM3) | Somerset, NJ | 13 | 17 | 19.5 | 44.4 | 73 | — | — |
+| Nov 22 | [Prior Lake Sunday](./USMNSAQ2) | Savage, MN | 24 | 36 | 33.3 | 114.5 | 180 | 12649 / 9415 | — |
+| Nov 22 | [Hawaii League #5 @ Island School](./USHIUSHIM5) | Lihue, HI | 23 | 29 | 34.1 | 77.7 | 136 | — | — |
+| Nov 22 | [SDFTC Xylocopa Week 1](./USCASDSDMLM6) | San Diego, CA | 14 | 21 | 25.5 | 41.5 | 107 | — | — |
+| Nov 22 | [SDFTC Osmia Week 1](./USCASDSDMLM4) | San Diego, CA | 15 | 23 | 27.8 | 89.8 | 149 | — | — |
+| Nov 22 | [SDFTC Stenotritus Week 1](./USCASDSDMLM3) | San Diego, CA | 14 | 21 | 32.7 | 63.0 | 176 | — | — |
+| Nov 22 | [NorCal TC Meet 1](./USCANOTCM1) | Fremont, CA | 14 | 18 | 26.3 | 68.4 | 103 | — | — |
+| Nov 22 | [LAUSD Scrimmage 2](./USCALSWHN) | West Hills, CA | 7 | 11 | 22.6 | 62.5 | 110 | — | — |
+| Nov 22 | [SoCal - D - Scrimmage 1](./USCALASOS2) | Sherman Oaks, CA | 11 | 14 | 32.9 | 88.8 | 151 | — | [Livestream](https://www.youtube.com/live/OQWAFgm5yco) |
+| Nov 22 | [Elk Meet 1](./CAABEKM1) | Edmonton, AB | 12 | 18 | 29.4 | 58.5 | 107 | — | — |
+| Nov 21 | [Showdown in Sheboygan](./USWISHQ) | Sheboygan, WI | 26 | 33 | 32.7 | 126.2 | 171 | 23802 / 10100 | [Livestream](https://www.youtube.com/live/-FNJbKZhOrs) |
+| Nov 21 | [Lovelace League Meet 2](./USWALOM2) | Olympia, WA | 20 | 30 | 27.4 | 84.5 | 140 | — | [Livestream](https://www.youtube.com/live/E1mWlqKyAA0) |
+| Nov 21 | [Lamarr League Meet 2](./USWALAM2) | Woodinville, WA | 15 | 23 | 30.8 | 94.3 | 145 | — | [Livestream](https://www.youtube.com/live/Ga-jeXiW2SM) |
+| Nov 21 | [Hopper League Meet 2](./USWAHOM2) | Spokane, WA | 8 | 12 | 33.5 | 66.7 | 130 | — | — |
+| Nov 21 | [Giblett League Meet 2](./USWAGIM2) | Battle Ground, WA | 9 | 14 | 24.4 | 35.8 | 72 | — | — |
+| Nov 21 | [Bardeen League Meet 2](./USWABAM2) | Duvall, WA | 16 | 24 | 44.6 | 153.4 | 253 | — | [Livestream](https://www.youtube.com/live/DiCj1ak2Lvw) |
+| Nov 21 | [Agnesi League Meet 2](./USWAAGM2) | Kennewick, WA | 15 | 23 | 29.8 | 90.1 | 171 | — | [Livestream](https://www.youtube.com/live/YhJlISBYhHU) |
+| Nov 21 | [NTX "ACP Metrocon" Scrimmage](./USTXNOPTN1) | Plano, Texas, TX | 13 | 20 | 37.2 | 119.4 | 214 | — | — |
+| Nov 21 | [NTX U-League Meet #1 PM Session](./USTXNONUPMM1) | Dallas, Texas, TX | 20 | 25 | 25.9 | 104.6 | 146 | — | [Livestream](https://www.youtube.com/live/sd3K_nUVHug) |
+| Nov 21 | [NTX U-League Meet #1 AM Session](./USTXNONUAMM1) | Dallas, Texas, TX | 19 | 24 | 19.7 | 81.0 | 107 | — | [Livestream](https://www.youtube.com/live/sd3K_nUVHug) |
+| Nov 21 | [NTX Fall Qualifier #3](./USTXNOMTQ1) | McKinney, Texas, TX | 23 | 29 | 26.7 | 91.5 | 134 | 15083 / 31830 | [Livestream](https://www.youtube.com/live/Uq63W5L5XAE) |
+| Nov 21 | [NTX "Marcus Mayhem" Scrimmage #2](./USTXNOFMN2) | Flower Mound, TX | 14 | 21 | 24.9 | 39.3 | 91 | — | — |
+| Nov 21 | [Johnson Meet 1](./USTXHOJM1) | Houston, TX | 18 | 23 | 15.8 | 59.8 | 91 | — | — |
+| Nov 21 | [Holiday Battle Scrimmage](./USRINKS) | North Kingstown, RI | 16 | 20 | 20.1 | 57.2 | 90 | 30393 / 252 | [Livestream](https://www.youtube.com/live/ki9Nud5FGJk) |
+| Nov 21 | [May League Meet 2](./USOKOKMAM2) | Tulsa, OK | 11 | 17 | 26.6 | 59.2 | 106 | — | [Livestream](https://www.youtube.com/live/5_bsZw5sJXM) |
+| Nov 21 | [NEOH League Meet 2](./USOHNEOHM2) | Chagrin Falls, OH | 15 | 19 | 27.4 | 65.0 | 122 | — | [Livestream](https://www.youtube.com/live/FJ8S3p316nA) |
+| Nov 21 | [P2-3 Northern League Meet](./USNJNOM3) | Parsippany, NJ | 19 | 24 | 20.9 | 46.9 | 75 | — | — |
+| Nov 21 | [Norfolk Scrimmage](./USNENON2) | Norfolk, NE | 17 | 26 | 27.4 | 90.5 | 195 | — | [Livestream](https://www.youtube.com/live/w5zRSTTfarY) |
+| Nov 21 | [Hillcrest Meet @10 AM](./USMOKSSWM2) | Springfield, MO | 7 | 11 | 17.4 | 37.2 | 57 | — | [Livestream](https://www.youtube.com/live/qM3qo5rrmyc) |
+| Nov 21 | [Francis Howell North Meet #1 @ 8 AM](./USMOKSSTLNM1) | St. Charles, MO | 10 | 15 | 22.4 | 78.9 | 103 | — | [Livestream](https://www.youtube.com/live/V0j8qe9Y-j4) |
+| Nov 21 | [Lafayette Meet @8 AM](./USMOKSSTLMM3) | Wildwood, MO | 12 | 18 | 28.1 | 58.7 | 128 | — | [Livestream](https://www.youtube.com/live/W7EECxeLNmw) |
+| Nov 21 | [Lafayette Meet @1 PM](./USMOKSSTLMM2) | Wildwood, MO | 9 | 14 | 29.1 | 61.4 | 118 | — | [Livestream](https://www.youtube.com/live/CzBjh8KgADY) |
+| Nov 21 | [Schlagle Meet @ 1 PM](./USMOKSKCWM3) | Kansas City, KS | 12 | 18 | 25.2 | 56.2 | 89 | — | [Video](https://www.youtube.com/watch?v=giOYSJBBOIw) |
+| Nov 21 | [Schlagle Meet @ 8 AM](./USMOKSKCWM2) | Kansas City, KS | 11 | 17 | 34.5 | 113.6 | 165 | — | [Video](https://www.youtube.com/watch?v=SasB1f8IdZQ) |
+| Nov 21 | [Schlagle Meet @ 10:30 AM](./USMOKSKCMM3) | Kansas City, KS | 12 | 18 | 29.7 | 55.2 | 96 | — | [Video](https://www.youtube.com/watch?v=a0sd0MFf-LA) |
+| Nov 21 | [Prior Lake Saturday](./USMNSAQ1) | Savage, MN | 25 | 38 | 26.5 | 93.4 | 166 | 37032 / 22072 | — |
+| Nov 21 | [West Michigan Meet 9](./USMIWMM9) | Grand Rapids, MI | 12 | 15 | 33.7 | 57.1 | 111 | — | [Livestream](https://www.youtube.com/live/IDFmHhFVQnc) |
+| Nov 21 | [West Michigan Meet 8](./USMIWMM8) | Grand Rapids, MI | 13 | 17 | 45.7 | 85.6 | 143 | — | [Livestream](https://www.youtube.com/live/xYrfKT6aRWY) |
+| Nov 21 | [Print A Path Scrimmage](./USMANBN) | New Bedford, MA | 6 | 4 | 21.7\* | 43.0\* | 57 | — | — |
+| Nov 21 | [SouthWest Meet 1](./USILSWM1) | Marion, IL | 13 | 17 | 36.6 | 77.5 | 136 | — | — |
+| Nov 21 | [SouthEast Meet 1](./USILSEM1) | Marion, IL | 10 | 13 | 28.4 | 45.9 | 91 | — | — |
+| Nov 21 | [Zinnia West Branch](./USIAZINM3) | West Branch, IA | 18 | 27 | 19.3 | 31.0 | 60 | — | — |
+| Nov 21 | [Winterberry Denver](./USIAWINBM2) | Denver, IA | 16 | 24 | 21.7 | 45.7 | 91 | — | [Livestream](https://www.youtube.com/live/hTGdjQKqQaY) |
+| Nov 21 | [Sunflower Shenandoah November](./USIASUNM1) | Shenandoah, IA | 13 | 17 | 26.8 | 89.0 | 146 | — | [Livestream](https://www.youtube.com/live/449If-2_WJA) |
+| Nov 21 | [Milkweed Dubuque #1](./USIAMILKM1) | Dubuque, IA | 17 | 26 | 29.3 | 59.6 | 132 | — | [Livestream](https://www.youtube.com/live/GzrqtLTsT_0) |
+| Nov 21 | [Lavender Center Point](./USIALAVM8) | Center Point, IA | 18 | 23 | 31.5 | 78.7 | 142 | — | [Livestream](https://www.youtube.com/live/l5c27_gBzSI) |
+| Nov 21 | [Daisy Newton](./USIADAIM2) | Newton, IA | 25 | 38 | 38.1 | 110.2 | 166 | — | [Livestream](https://www.youtube.com/live/zbhXHiPiv1o) |
+| Nov 21 | [Coneflower Orange City](./USIACONEM6) | Orange City, IA | 12 | 18 | 44.7 | 67.1 | 146 | — | [Livestream](https://www.youtube.com/live/fdkdw4ujMGQ) |
+| Nov 21 | [Atlanta-Marist Meet #3](./USGAATLM3) | Atlanta, GA | 17 | 22 | 33.0 | 73.0 | 139 | — | — |
+| Nov 21 | [Northeast Florida Meet 2](./USFLNEM2) | Jacksonville, FL | 26 | 33 | 30.1 | 84.5 | 146 | — | [Livestream](https://www.youtube.com/live/erqPE2cQ-0E) |
+| Nov 21 | [Winging It Scrimmage](./USDECLS) | Claymont, DE | 13 | 20 | 19.2 | 61.2 | 96 | — | — |
+| Nov 21 | [The MITEE Gobble Squabble Scrimmage](./USCOMOS) | Monument, CO | 8 | 10 | 15.7 | 23.9 | 51 | — | — |
+| Nov 21 | [SDFTC Megachile Week 1](./USCASDSDMLM5) | San Diego, CA | 17 | 26 | 20.3 | 57.5 | 100 | — | — |
+| Nov 21 | [SDFTC Bombus Week 1](./USCASDSDMLM2) | San Diego, CA | 17 | 26 | 27.7 | 46.5 | 127 | — | — |
+| Nov 21 | [SDFTC Apis Week 1](./USCASDSDMLM1) | San Diego, CA | 17 | 26 | 20.1 | 39.0 | 97 | — | — |
+| Nov 21 | [NorCal San Jose #1 QT](./USCANOSJQ) | San Jose, CA | 20 | 25 | 34.3 | 67.1 | 133 | 12635 / 9614 | — |
+| Nov 21 | [SoCal - P - Scrimmage 2](./USCALALAS7) | Lancaster, CA | 9 | 12 | 23.0 | 49.6 | 90 | — | — |
+| Nov 21 | [SoCal - H - Scrimmage 2](./USCALAESS3) | El Segundo, CA | 14 | 18 | 33.7 | 82.5 | 148 | — | [Livestream](https://www.youtube.com/live/JR7JK-JRkAo) |
+| Nov 21 | [SoCal - G - Scrimmage 2](./USCALACAS4) | Carson, CA | 12 | 15 | 32.2 | 71.6 | 175 | — | [Livestream](https://www.youtube.com/live/I37xD3uAGak) |
+| Nov 21 | [Bentonville Bash](./USARBEQ) | Bentonville, AR | 14 | 21 | 32.1 | 97.2 | 142 | 9879 / 31047 | [Livestream](https://www.youtube.com/live/4gaqU705Eyo) |
+| Nov 21 | [Nikola Tesla Qualifier](./PYSLQ) | San Lorenzo, Paraguay | 11 | 14 | 15.8 | 27.8 | 82 | — | — |
+| Nov 21 | [Scrimmage Breda](./NLBRN) | Breda, Netherlands | 11 | 17 | 19.9 | 29.3 | 71 | 32722 / 39049 | [Livestream](https://www.youtube.com/live/H_K5HtaMU4g) |
+| Nov 21–22 | [Astana FIRST Regional](./KZASQ1) | Astana, Kazakhstan | 34 | 51 | 41.3 | 105.9 | 213 | 34350 / 37721 | — |
+| Nov 21 | [North York Qualifier](./CAONNYQ) | North York, ON | 19 | 24 | 23.7 | 56.7 | 151 | 35858 / 19446 | [Livestream](https://www.youtube.com/live/yOgeBUF11Ac) |
+| Nov 21 | [Mississauga Qualifier](./CAONMIQ) | Mississauga, ON | 30 | 38 | 21.8 | 68.6 | 140 | 16417 / 19498 | [Livestream](https://www.youtube.com/live/zVaFd0EHG8I) |
+| Nov 21 | [Wolverine Meet 1](./CAABWVM1) | Calgary, AB | 11 | 17 | 18.9 | 33.3 | 63 | — | — |
+| Nov 21 | [Rattlesnake Meet 1](./CAABRSM1) | Magrath, AB | 10 | 15 | 29.9 | 51.1 | 114 | — | — |
+| Nov 21 | [Bison Meet 1](./CAABBIM1) | Edmonton, AB | 12 | 18 | 21.7 | 43.2 | 83 | — | — |
+| Nov 21–22 | [Sydney North Pymble Qualifier](./AUPYQ) | Pymble, Australia | 30 | 45 | 31.8 | 99.0 | 150 | 18359 / 11146 | [Day 1 livestream](https://www.youtube.com/live/Xvz00r0kV38) · [Day 2 livestream](https://www.youtube.com/live/rqa2P2rYWvk) |
+| Nov 21 | [South Bank Qualifier](./AUBRQ3) | Brisbane, Australia | 16 | 20 | 34.9 | 82.2 | 157 | 31784 / 36450 | [Livestream part 1 (BotBuilders)](https://www.youtube.com/live/3H-Dxvt3qtY) · [Livestream part 2 (BotBuilders)](https://www.youtube.com/live/rfWad05UGbI) |
+| Nov 20–21 | [Montana Qualifier - Butte MT-Tech](./USMTBUQ) | Butte, MT | 31 | 39 | 28.0 | 65.2 | 120 | 724 / 10662 | [Livestream](https://www.youtube.com/live/5Ib3mJHy2Q0) |
+| Nov 20 | [West Michigan Meet 7](./USMIWMM7) | Grand Rapids, MI | 16 | 20 | 27.0 | 53.8 | 91 | — | [Livestream](https://www.youtube.com/live/nf0rSZ4mtd4) |
+| Nov 20–21 | [Bedford Qualifier](./USMITEQ) | Temperance, MI | 36 | 45 | 48.1 | 125.8 | 194 | 13684 / 10016 | [Livestream](https://www.youtube.com/live/GxOIYTw7dpc) |
+| Nov 20–21 | [Novi Qualifier](./USMINOQ) | Novi, MI | 36 | 45 | 36.5 | 102.9 | 159 | 10137 / 11129 | [Livestream](https://www.youtube.com/live/O_tqi3z2pgU) |
+| Nov 20–21 | [Midland Qualifier](./USMIMIQ2) | Midland, MI | 36 | 45 | 42.2 | 140.7 | 206 | 10653 / 21672 | [Livestream](https://www.youtube.com/live/JuY3LaTPy1g) |
+| Nov 20–21 | [Madison Hts Qualifier](./USMIMHQ) | Madison Hts, MI | 24 | 30 | 29.0 | 65.3 | 137 | 15078 / 17993 | [Livestream](https://www.youtube.com/live/VGDE3YH6c7I) |
+| Nov 20–21 | [Houghton (UP) FTC Qualifier](./USMIHOQ2) | Houghton, MI | 20 | 25 | 29.9 | 57.4 | 109 | 15357 / 5663 | [Livestream](https://www.youtube.com/live/vVkET3oTSz0) |
+| Nov 20–21 | [Fruitport Qualifier](./USMIFRQ2) | Fruitport, MI | 36 | 45 | 37.1 | 132.3 | 185 | 10255 / 20245 | [Livestream](https://www.youtube.com/live/wW1FrvaVe4E) |
+| Nov 20 | [Beaver Meet 1](./CAABBVM1) | Calgary, AB | 12 | 18 | 19.7 | 39.3 | 86 | — | — |
+| Nov 19 | [CTX HoT League Meet 2](./USTXCEWAM2) | Waco, TX | 18 | 27 | 23.1 | 46.5 | 102 | — | — |
+| Nov 19 | [Utica League Meet 4](./USMIUTM4) | Utica, MI | 14 | 18 | 21.1 | 46.3 | 105 | — | [Livestream](https://www.youtube.com/live/dIkzSe5Fz3w) |
+| Nov 19 | [OCCRA6](./USMIOCM6) | Troy, MI | 16 | 20 | 41.9 | 85.9 | 132 | — | — |
+| Nov 19 | [Metro Detroit League Meet Orange](./USMIMDM6) | Belleville, MI | 14 | 18 | 37.8 | 108.4 | 192 | — | — |
+| Nov 19 | [Northwest-Nectar](./USMICPM9) | Jackson, MI | 12 | 15 | 23.1 | 39.8 | 114 | — | — |
+| Nov 18 | [Cass Lake League Meet 1](./USMNCLM1) | Columbia Heights, MN | 7 | 9 | 13.9 | 22.3 | 50 | — | — |
+| Nov 18 | [Utica League Meet 3](./USMIUTM3) | Utica, MI | 15 | 19 | 15.9 | 23.6 | 57 | — | [Livestream](https://www.youtube.com/live/aGV9bX1xBuk) |
+| Nov 18 | [Leslie - Nectar](./USMICPM8) | Leslie, MI | 13 | 17 | 23.5 | 40.7 | 86 | — | — |
+| Nov 18 | [CLCKY Hazard @ HCTC Meet](./USKYEASTM2) | Hazard, KY | 10 | 13 | 30.5 | 71.1 | 101 | — | — |
+| Nov 17 | [MSCRL Saline Meet 2](./USMISCM2) | Saline, MI | 15 | 19 | 39.9 | 108.7 | 168 | — | [Livestream](https://www.youtube.com/live/zcJ84lCo5kQ) |
+| Nov 15 | [Spencer League Meet 2](./USWASPM2) | Issaquah, WA | 14 | 21 | 40.8 | 121.2 | 199 | — | [Livestream](https://www.youtube.com/live/X9Ar5MeRRCg) |
 | Nov 15 | [Maxwell League Meet 2](./USWAMAM2) | Snoqualmie, WA | 12 | 18 | 28.2 | 60.5 | 122 | — | — |
-| Nov 15 | [Loveland Scrimmage](./USOHLON) | Loveland, OH | 16 | 16 | 18.1 | 42.3 | 70 | — | — |
+| Nov 15 | [Loveland Scrimmage](./USOHLON) | Loveland, OH | 16 | 16 | 18.2 | 47.1 | 70 | — | — |
 | Nov 15 | [P2-2 Southern League Meet](./USNJSOM3) | Williamstown, NJ | 21 | 27 | 19.0 | 35.5 | 65 | — | — |
-| Nov 15 | [Pepin League Meet 2](./USMNPPM2) | Owatonna, MN | 13 | 15 | 26.3 | 47.5 | 93 | — | — |
+| Nov 15 | [Pepin League Meet 2](./USMNPPM2) | Owatonna, MN | 13 | 15 | 26.3 | 47.5 | 93 | — | [Livestream](https://www.youtube.com/live/IxSHdUSRXrE) |
 | Nov 15 | [LSU Scrimmage](./USLABRN) | Baton Rouge, LA | 12 | 18 | 22.0 | 62.5 | 92 | 30727 / 16553 | — |
 | Nov 15 | [Husky Scrimmage](./USCTSTN) | Storrs, CT | 24 | 36 | 26.4 | 55.2 | 90 | 30391 / 130 | — |
-| Nov 15 | [NorCal Fremont #1 QT](./USCANOFRQ) | Fremont, CA | 13 | 16 | 45.0 | 111.6 | 164 | — | — |
+| Nov 15 | [NorCal Fremont #1 QT](./USCANOFRQ) | Fremont, CA | 13 | 17 | 45.3 | 125.8 | 164 | 22297 / 8404 | — |
 | Nov 15 | [Scrimmage Roermond](./NLRON) | Roermond, Netherlands | 14 | 21 | 22.4 | 68.3 | 114 | 23417 / 24090 | [Livestream](https://www.youtube.com/live/y5KLf90KoRU) |
 | Nov 15 | [China Shanghai #2 Qualifier](./CNSHQ2) | Shanghai, China | 23 | 35 | 75.6 | 192.1 | 286 | 19666 / 19641 | — |
 | Nov 15 | [Sydney North Wahroonga Qualifier](./AUWAQ2) | Wahroonga, Australia | 16 | 20 | 27.0 | 57.4 | 121 | 18363 / 18359 | — |
@@ -52,7 +162,7 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 | Nov 14 | [Iron Mountain League Meet 1](./USORIRM1) | Wilsonville, OR | 12 | 15 | 25.5 | 49.9 | 96 | — | [Livestream](https://www.youtube.com/live/cd-pefUjCpc) |
 | Nov 14 | [Herrington League Meet 2](./USOKOKHGM2) | Tulsa, OK | 9 | 14 | 30.8 | 101.7 | 173 | — | [Livestream](https://www.youtube.com/live/uyFlwM256FE) |
 | Nov 14 | [DaVinci League Meet 2](./USOKOKDVM2) | TBD, OK | 9 | 14 | 30.0 | 69.5 | 121 | — | [Livestream](https://www.youtube.com/live/6Qh-uraABRw) |
-| Nov 14 | [Carver League Meet 2](./USOKOKCRM2) | Mustang, OK | 17 | 26 | 29.4 | 98.4 | 175 | — | — |
+| Nov 14 | [Carver League Meet 2](./USOKOKCRM2) | Mustang, OK | 17 | 26 | 29.4 | 98.4 | 175 | — | [Livestream](https://www.youtube.com/live/zYyG-eMjKlQ) |
 | Nov 14 | [NEOH League Meet 1](./USOHNEOHM1) | Gates Mills, OH | 15 | 19 | 23.6 | 54.7 | 88 | — | [Livestream](https://www.youtube.com/live/lk0EPybG0QA) |
 | Nov 14 | [Central Ohio League Meet 2](./USOHCOHM2) | Columbus, OH | 13 | 20 | 31.4 | 129.1 | 187 | — | [Livestream](https://www.youtube.com/live/SdSJCkPP3OY) |
 | Nov 14 | [P2-1 Northeast League Meet](./USNJNEM4) | Dumont, NJ | 18 | 23 | 21.8 | 38.2 | 86 | — | — |
@@ -62,21 +172,21 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 | Nov 14 | [Battle Meet @ 10 AM](./USMOKSSTLNM7) | Columbia, MO | 5 | 8 | 23.5 | 43.9 | 87 | — | [Video](https://www.youtube.com/watch?v=ZA2fs5PDEsk) |
 | Nov 14 | [Rolla Meet @ 10 AM](./USMOKSSTLMM1) | Rolla, MO | 5 | 8 | 14.8 | 21.7 | 53 | — | [Livestream](https://www.youtube.com/live/TOUW4KHaYNw) |
 | Nov 14 | [Jackson Meet @ 10 AM](./USMOKSSEM2) | Jackson, MO | 9 | 14 | 19.1 | 40.9 | 65 | — | [Livestream](https://www.youtube.com/live/nR5wKpHZA8g) |
-| Nov 14 | [Piper Meet @ 1 PM](./USMOKSKCWM7) | Kansas City, KS | 12 | 18 | 35.2 | 99.8 | 144 | — | — |
-| Nov 14 | [Piper Meet @ 8 AM](./USMOKSKCWM6) | Kansas City, KS | 12 | 18 | 30.3 | 98.3 | 150 | — | — |
-| Nov 14 | [Piper Meet @ 10:30 AM](./USMOKSKCMM6) | Kansas City, KS | 12 | 18 | 19.1 | 38.2 | 67 | — | — |
+| Nov 14 | [Piper Meet @ 1 PM](./USMOKSKCWM7) | Kansas City, KS | 12 | 18 | 35.2 | 99.8 | 144 | — | [Video](https://www.youtube.com/watch?v=hcTmfdHpmnY) |
+| Nov 14 | [Piper Meet @ 8 AM](./USMOKSKCWM6) | Kansas City, KS | 12 | 18 | 30.3 | 98.3 | 150 | — | [Video](https://www.youtube.com/watch?v=icxx5j0InOw) |
+| Nov 14 | [Piper Meet @ 10:30 AM](./USMOKSKCMM6) | Kansas City, KS | 12 | 18 | 19.1 | 38.2 | 67 | — | [Video](https://www.youtube.com/watch?v=pRatXhMJJgg) |
 | Nov 14 | [Mille Lacs League Meet 2](./USMNMLM2) | Victoria, MN | 18 | 23 | 24.2 | 50.7 | 100 | — | — |
 | Nov 14 | [West Michigan Meet 6](./USMIWMM6) | Grand Rapids, MI | 10 | 13 | 22.0 | 28.7 | 59 | — | [Livestream](https://www.youtube.com/live/_DrkMn2tDg4) |
 | Nov 14 | [West Michigan Meet 5](./USMIWMM5) | Grand Rapids, MI | 12 | 15 | 39.2 | 87.1 | 166 | — | [Livestream](https://www.youtube.com/live/6lcZz9UrOdE) |
 | Nov 14–15 | [Lakeview Qualifier](./USMIBCQ) | Battle Creek, MI | 35 | 44 | 31.7 | 102.7 | 155 | 15104 / 10538 | [Livestream](https://www.youtube.com/live/chAXSUKrWOA) |
 | Nov 14 | [UK League Meet](./USKYCENTM3) | Lexington, KY | 8 | 10 | 45.3 | 111.9 | 187 | — | — |
-| Nov 14 | [Fox Valley South Meet 1](./USILFSM1) | West Chicago, IL | 15 | 19 | 26.9 | 80.1 | 117 | — | — |
+| Nov 14 | [Fox Valley South Meet 1](./USILFSM1) | West Chicago, IL | 15 | 19 | 26.9 | 80.1 | 117 | — | [Livestream](https://www.youtube.com/live/UKv0k0MWWZQ) |
 | Nov 14 | [Central Meet 1 - Urbana](./USILCIM7) | Urbana, IL | 15 | 19 | 29.7 | 59.2 | 116 | — | [Livestream](https://www.youtube.com/live/OxFucNpuVKg) |
 | Nov 14 | [Chicago Meet 1 - Northside](./USILCCM1) | Chicago, IL | 20 | 25 | 18.3 | 41.9 | 84 | — | [Livestream](https://www.youtube.com/live/9xmamsl18gg) |
 | Nov 14 | [Zinnia Iowa City West](./USIAZINM2) | Iowa City, IA | 21 | 32 | 20.3 | 39.0 | 65 | — | — |
 | Nov 14 | [Winterberry Waverly](./USIAWINBM1) | Waverly, IA | 15 | 23 | 20.3 | 28.9 | 65 | — | [Livestream](https://www.youtube.com/live/iHoIzQa1nzo) |
 | Nov 14 | [Sunflower Lenox](./USIASUNM6) | Lenox, IA | 5 | 8 | 20.1 | 31.5 | 73 | — | — |
-| Nov 14 | [Iris Parkersburg](./USIAIRISM4) | Parkersburg, IA | 21 | 32 | 25.0 | 106.6 | 145 | — | — |
+| Nov 14 | [Iris Parkersburg](./USIAIRISM4) | Parkersburg, IA | 21 | 32 | 25.0 | 106.6 | 145 | — | [Livestream](https://www.youtube.com/live/cciCeMfONdU) |
 | Nov 14 | [Coneflower Sioux City](./USIACONEM2) | Sioux City, IA | 14 | 21 | 29.9 | 67.4 | 126 | — | — |
 | Nov 14 | [Hawaii League #4 @ Punahou School](./USHIUSHIM4) | Honolulu, HI | 24 | 30 | 24.1 | 57.2 | 99 | — | — |
 | Nov 14 | [Paulding-Dallas Meet #3](./USGAPDM3) | Dallas, GA | 11 | 14 | 20.9 | 38.3 | 81 | — | — |
@@ -130,7 +240,7 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 | Nov 11 | [Metro Detroit League Meet Purple](./USMIMDM5) | Belleville, MI | 9 | 12 | 26.7 | 45.5 | 106 | — | — |
 | Nov 11 | [Leslie - Pollen](./USMICPM6) | Leslie, MI | 12 | 15 | 17.6 | 53.1 | 79 | — | — |
 | Nov 10 | [MSCRL Saline Meet 1](./USMISCM3) | Saline, MI | 15 | 19 | 37.1 | 110.0 | 169 | — | — |
-| Nov 10–11 | [Festival Regional SESI de Robótica - Rio Grande do Sul](./BRPAQ) | Porto Alegre, Brazil | 12 | 18 | 31.5 | 76.1 | 138 | 16041 / 16786 | — |
+| Nov 10–11 | [Festival Regional SESI de Robótica - Rio Grande do Sul](./BRPAQ) | Porto Alegre, Brazil | 12 | 18 | 31.5 | 76.1 | 138 | 16041 / 16786 | [Livestream](https://www.youtube.com/live/XhLI6fBKdmk) |
 | Nov 8 | [Ritchie League Meet 2](./USWARIM2) | Edmonds, WA | 14 | 21 | 30.1 | 58.3 | 107 | — | [Livestream](https://www.youtube.com/live/3BVN2x1HPK0) |
 | Nov 8 | [P1-6 Southern League Meet](./USNJSOM2) | Egg Harbor Twp, NJ | 20 | 30 | 22.7 | 53.6 | 99 | — | — |
 | Nov 7 | [Lovelace League Meet 1](./USWALOM1) | Olympia, WA | 20 | 30 | 19.9 | 39.0 | 101 | — | [Livestream](https://www.youtube.com/live/WkNPx3frKlg) |
@@ -329,4 +439,4 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 
 † Unofficial event that isn't on FTC Events; its results were read from the livestream.
 
-<small>Updated November 15, 2026. Event and match data provided by the [FIRST Tech Challenge Events API](https://ftc-events.firstinspires.org/services/API).</small>
+<small>Updated November 29, 2026. Event and match data provided by the [FIRST Tech Challenge Events API](https://ftc-events.firstinspires.org/services/API).</small>

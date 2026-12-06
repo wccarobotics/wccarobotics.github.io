@@ -27,7 +27,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualificati
 | 3 | 37362 Vortex Masterminds | 4-1-0 | 3.20 | 49.2 | 80% | 0% | 0% |
 | 4 | 31616 404 Not Found | 4-1-0 | 3.00 | 62.6 | 60% | 0% | 0% |
 | 5 | 24123 Hoot and Compute | 4-1-0 | 2.80 | 47.2 | 40% | 0% | 0% |
-| 6 | 25725 Raptor Force Engineerin… | 3-2-0 | 2.60 | 42.0 | 80% | 0% | 0% |
+| 6 | 25725 Raptor Force Engineering | 3-2-0 | 2.60 | 42.0 | 80% | 0% | 0% |
 | 7 | 31022 Cyber Strix | 3-2-0 | 2.40 | 38.0 | 60% | 0% | 0% |
 | 8 | 38539 Artemis | 3-2-0 | 2.20 | 29.0 | 40% | 0% | 0% |
 | 9 | 8367 ACME Robotics | 3-2-0 | 1.80 | 39.2 | 0% | 0% | 0% |
@@ -50,7 +50,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 3 | 21776 TechnoCali | 4-1-0 | 31.5 | 31.3 | 20.9 | -3.5 | 28.0 | 50.6 | 3.7 | +0.3 |
 | 4 | 37362 Vortex Masterminds | 4-1-0 | 26.9 | 26.9 | 10.3 | 0.5 | 27.4 | 49.2 | 4.3 | -0.3 |
 | 5 | 21964 The Reavers | 2-3-0 | 25.7 | 24.7 | 6.2 | -5.1 | 20.6 | 38.6 | 2.0 | 0.0 |
-| 6 | 25725 Raptor Force Engineerin… | 3-2-0 | 23.3 | 23.5 | 21.0 | 7.1 | 30.3 | 42.0 | 3.0 | 0.0 |
+| 6 | 25725 Raptor Force Engineering | 3-2-0 | 23.3 | 23.5 | 21.0 | 7.1 | 30.3 | 42.0 | 3.0 | 0.0 |
 | 7 | 24123 Hoot and Compute | 4-1-0 | 21.5 | 21.4 | 9.1 | -0.1 | 21.4 | 47.2 | 3.9 | +0.1 |
 | 8 | 30772 Ursa Major | 1-4-0 | 15.3 | 15.5 | 5.7 | 1.0 | 16.4 | 25.2 | 0.9 | +0.1 |
 | 9 | 31022 Cyber Strix | 3-2-0 | 15.3 | 15.8 | 6.5 | -0.1 | 15.2 | 38.0 | 3.0 | 0.0 |
@@ -77,7 +77,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 7 | 6949 Einstein Eagles | 19.3 | 38.7 | 50% |
 | 8 | 21776 TechnoCali | 19.1 | 38.1 | 52% |
 | 9 | 31031 Eggs and Bacon | 20.0 | 35.0 | 54% |
-| 10 | 25725 Raptor Force Engineerin… | 18.7 | 36.5 | 58% |
+| 10 | 25725 Raptor Force Engineering | 18.7 | 36.5 | 58% |
 | 11 | 38539 Artemis | 20.5 | 37.1 | 59% |
 | 12 | 31022 Cyber Strix | 22.7 | 34.1 | 60% |
 | 13 | 31616 404 Not Found | 16.9 | 33.8 | 65% |

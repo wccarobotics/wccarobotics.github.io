@@ -42,7 +42,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 39 qualificati
 | 18 | 24242 CFMS Hyperdrive Byte Cr… | 2-3-1 | 2.00 | 30.7 | 83% | 0% | 0% |
 | 19 | 506 Pandara | 2-4-0 | 1.83 | 34.5 | 83% | 0% | 0% |
 | 20 | 27519 Pinnacle | 2-4-0 | 1.50 | 30.3 | 50% | 0% | 0% |
-| 21 | 38607 Royal Kracken | 2-4-0 | 1.33 | 24.8 | 33% | 0% | 0% |
+| 21 | 38607 SailFuture Academy | 2-4-0 | 1.33 | 24.8 | 33% | 0% | 0% |
 | 22 | 22690 Quantum Bots | 1-5-0 | 1.00 | 31.8 | 50% | 0% | 0% |
 | 23 | 27426 Big-G | 1-4-1 | 1.00 | 18.3 | 33% | 0% | 0% |
 | 24 | 31925 SPCHS Celesteels | 0-6-0 | 0.33 | 30.8 | 33% | 0% | 0% |
@@ -77,7 +77,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 20 | 27591 Code of the Black Knigh… | 4-2-0 | 12.3 | 12.4 | 4.9 | 5.6 | 17.9 | 35.2 | 3.2 | +0.8 |
 | 21 | 37356 OverCurrent | 3-2-1 | 11.7 | 11.9 | 6.1 | -0.1 | 11.6 | 35.5 | 3.4 | +0.1 |
 | 22 | 15858 Terra Bytes | 2-3-1 | 11.6 | 11.6 | 7.2 | 0.8 | 12.4 | 44.2 | 3.2 | -0.7 |
-| 23 | 38607 Royal Kracken | 2-4-0 | 8.7 | 9.0 | 2.3 | -5.5 | 3.2 | 24.8 | 1.5 | +0.5 |
+| 23 | 38607 SailFuture Academy | 2-4-0 | 8.7 | 9.0 | 2.3 | -5.5 | 3.2 | 24.8 | 1.5 | +0.5 |
 | 24 | 3101 Boom Bots | 0-6-0 | 8.3 | 8.2 | 0.7 | 0.8 | 9.1 | 21.3 | 1.4 | -1.4 |
 | 25 | 27095 SPCHS Iron Vulcan | 0-6-0 | 7.8 | 8.0 | 2.6 | -4.6 | 3.3 | 22.3 | 1.3 | -1.3 |
 | 26 | 27426 Big-G | 1-4-1 | 4.5 | 4.6 | -1.5 | 3.2 | 7.7 | 18.3 | 1.3 | +0.2 |
@@ -91,7 +91,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 1 | 27519 Pinnacle | 15.2 | 50.7 | 35% |
 | 2 | 24242 CFMS Hyperdrive Byte Cr… | 15.5 | 55.2 | 37% |
 | 3 | 516 Gears of Fire | 13.9 | 50.1 | 38% |
-| 4 | 38607 Royal Kracken | 16.1 | 52.9 | 38% |
+| 4 | 38607 SailFuture Academy | 16.1 | 52.9 | 38% |
 | 5 | 22690 Quantum Bots | 15.5 | 51.1 | 39% |
 | 6 | 31925 SPCHS Celesteels | 16.7 | 53.0 | 41% |
 | 7 | 3101 Boom Bots | 13.1 | 39.9 | 41% |

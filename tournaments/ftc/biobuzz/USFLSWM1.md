@@ -37,7 +37,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 33 qualificati
 | 13 | 38832 Apex Voltage | 3-3-0 | 2.00 | 68.7 | 33% | 17% | 0% |
 | 14 | 23571 jEdison Knights | 3-2-1 | 1.83 | 52.0 | 17% | 0% | 0% |
 | 15 | 38396 CODE PADMAP | 3-2-1 | 1.83 | 51.8 | 17% | 0% | 0% |
-| 16 | 31188 Code of Knights | 2-3-1 | 1.83 | 44.0 | 67% | 0% | 0% |
+| 16 | 31188 Knightro | 2-3-1 | 1.83 | 44.0 | 67% | 0% | 0% |
 | 17 | 37483 CAD Bane | 2-4-0 | 1.67 | 42.7 | 67% | 0% | 0% |
 | 18 | 37208 Bots2theFuture | 1-4-1 | 1.33 | 42.0 | 67% | 0% | 0% |
 | 19 | 33594 Streamliners | 1-5-0 | 0.83 | 39.5 | 33% | 0% | 0% |
@@ -68,7 +68,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 15 | 29690 VISION | 4-2-0 | 18.9 | 18.6 | 2.5 | 5.8 | 24.7 | 48.3 | 3.3 | +0.7 |
 | 16 | 38396 CODE PADMAP | 3-2-1 | 18.8 | 18.2 | 1.7 | 1.9 | 20.7 | 51.8 | 2.8 | +0.7 |
 | 17 | 23571 jEdison Knights | 3-2-1 | 17.6 | 14.1 | 8.1 | -2.3 | 15.2 | 55.3 | 3.4 | +0.1 |
-| 18 | 31188 Code of Knights | 2-3-1 | 16.0 | 16.4 | 5.1 | 5.0 | 21.0 | 44.8 | 2.5 | 0.0 |
+| 18 | 31188 Knightro | 2-3-1 | 16.0 | 16.4 | 5.1 | 5.0 | 21.0 | 44.8 | 2.5 | 0.0 |
 | 19 | 33594 Streamliners | 1-5-0 | 9.0 | 10.4 | -0.0 | 4.0 | 13.0 | 39.5 | 1.9 | -0.9 |
 | 20 | 27103 Lady Tarpons | 1-5-0 | 8.3 | 8.6 | 0.3 | -2.5 | 5.8 | 34.2 | 1.3 | -0.3 |
 | 21 | 17015 KING TARP | 0-6-0 | 6.6 | 6.1 | -1.3 | 5.9 | 12.4 | 35.8 | 0.9 | -0.9 |
@@ -93,7 +93,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 11 | 33594 Streamliners | 30.5 | 52.7 | 52% |
 | 12 | 30694 Bots4Life | 26.2 | 55.6 | 53% |
 | 13 | 13093 Golden Fish | 30.2 | 57.2 | 53% |
-| 14 | 31188 Code of Knights | 28.8 | 53.3 | 56% |
+| 14 | 31188 Knightro | 28.8 | 53.3 | 56% |
 | 15 | 32385 MIGHTY MOJO | 27.2 | 53.2 | 57% |
 | 16 | 39089 HexaBots | 31.8 | 55.4 | 57% |
 | 17 | 38396 CODE PADMAP | 33.0 | 53.6 | 59% |

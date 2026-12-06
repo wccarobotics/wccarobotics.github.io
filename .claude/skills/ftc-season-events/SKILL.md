@@ -50,6 +50,10 @@ python tools/ftc-stats/build_season_pages.py
 It prints one line per event (qual matches, teams, videos). Compare with `git status` /
 `git diff --stat tournaments/ftc/biobuzz/` to see which events are new or changed.
 
+It takes under a minute: events run 8 at a time, and the API data of events that ended more than
+a week ago is cached in `.scratch/ftc-api-cache/` (marked "(cached)" in the output). If an old
+event's results were corrected, run it with `--refresh` to fetch everything again (about 2 minutes).
+
 ### 2. Find videos for events without one
 
 ```bash
@@ -119,8 +123,18 @@ the audio even when the browser panel is hidden.
 Get the details:
 
 ```bash
-python -m yt_dlp --no-warnings --skip-download --js-runtimes node --remote-components ejs:github --print "%(title)s | %(channel)s | %(upload_date)s | %(duration_string)s | %(was_live)s | %(description).300s" "https://www.youtube.com/watch?v=VIDEO_ID"
+python -m yt_dlp --no-warnings --skip-download --ignore-no-formats-error --js-runtimes node --remote-components ejs:github --print "%(title)s | %(channel)s | %(upload_date)s | %(duration_string)s | %(was_live)s | %(description).300s" "https://www.youtube.com/watch?v=VIDEO_ID"
 ```
+
+`--ignore-no-formats-error` matters: when yt-dlp can't solve YouTube's playback challenge, it gets
+no video formats and reports every video as "This video is not available", although the title,
+date and duration are there. With the flag it prints them. A video that's really gone says so
+specifically ("removed by the uploader", "blocked due to the claimed content").
+
+When that happens, look for the fix in yt-dlp's issues and release notes; it's often a setting the
+installed version already has. In Nov 2026 (yt-dlp issue 18123, fixed in 2026.11.23), versions
+before the fix worked again with `--extractor-args "youtube:player_js_variant=tv"`, which the fix
+made the default; add it to frame grabs too.
 
 Keep it only if all of these hold:
 

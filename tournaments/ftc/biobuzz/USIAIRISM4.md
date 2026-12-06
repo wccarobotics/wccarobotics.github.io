@@ -13,7 +13,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 32 qualificati
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
-[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USIAIRISM4)
+[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USIAIRISM4) · [Livestream](https://www.youtube.com/live/cciCeMfONdU)
 
 - Qualification matches played: 32 of 32
 - Teams: 21 · Playoff alliances: 6 · Average OPR: 25.0 · Match margin σ: 16.5

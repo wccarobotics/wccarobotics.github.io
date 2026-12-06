@@ -32,6 +32,9 @@ using System.Text.Json;
 using System.Text.Json.Nodes;
 
 CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
+// The output uses non-ASCII characters (—, ·, σ); write UTF-8 even when redirected to a file or
+// pipe, where a compiled build would otherwise use the Windows code page.
+Console.OutputEncoding = Encoding.UTF8;
 
 var opts = Options.Parse(args);
 if (opts is null)

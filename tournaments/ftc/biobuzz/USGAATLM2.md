@@ -37,7 +37,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 23 qualificati
 | 13 | 16345 Robo Dragons | 2-3-0 | 2.00 | 49.2 | 80% | 0% | 0% |
 | 14 | 34622 Magic Smoke Robotics & … | 2-3-0 | 1.80 | 40.0 | 60% | 0% | 0% |
 | 15 | 26367 Spider Bytes | 2-3-0 | 1.80 | 38.4 | 60% | 0% | 0% |
-| 16 | 14470 Marist 14470 | 1-4-0 | 1.60 | 47.8 | 100% | 0% | 0% |
+| 16 | 14470 AimBotz | 1-4-0 | 1.60 | 47.8 | 100% | 0% | 0% |
 | 17 | 14943 Weber RamBots | 1-4-0 | 1.00 | 43.0 | 40% | 0% | 0% |
 | 18 | 12689 Marist 12689 | 0-5-0 | 0.60 | 43.0 | 60% | 0% | 0% |
 
@@ -60,7 +60,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 11 | 16345 Robo Dragons | 2-3-0 | 22.1 | 23.7 | 5.0 | 1.1 | 23.2 | 49.2 | 1.8 | +0.2 |
 | 12 | 15156 Marist 15156 | 4-1-0 | 21.1 | 23.6 | -1.3 | -4.2 | 16.9 | 62.4 | 3.3 | +0.7 |
 | 13 | 14943 Weber RamBots | 1-4-0 | 18.0 | 18.3 | 4.8 | -1.3 | 16.7 | 43.0 | 1.3 | -0.3 |
-| 14 | 14470 Marist 14470 | 1-4-0 | 13.9 | 14.8 | 5.2 | -10.6 | 3.3 | 47.8 | 2.4 | -1.4 |
+| 14 | 14470 AimBotz | 1-4-0 | 13.9 | 14.8 | 5.2 | -10.6 | 3.3 | 47.8 | 2.4 | -1.4 |
 | 15 | 26367 Spider Bytes | 2-3-0 | 13.1 | 13.0 | 8.7 | 1.7 | 14.8 | 38.4 | 1.6 | +0.4 |
 | 16 | 12689 Marist 12689 | 0-5-0 | 12.1 | 12.5 | 5.1 | 3.9 | 16.0 | 43.0 | 1.3 | -1.3 |
 | 17 | 14100 The Smooth Operators | 3-2-0 | 8.6 | 10.7 | 2.3 | 4.2 | 12.8 | 39.0 | 2.2 | +0.8 |
@@ -84,7 +84,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 10 | 12689 Marist 12689 | 30.9 | 59.7 | 52% |
 | 11 | 34622 Magic Smoke Robotics & … | 28.6 | 55.0 | 54% |
 | 12 | 14468 [Undefined] | 28.4 | 55.5 | 56% |
-| 13 | 14470 Marist 14470 | 33.9 | 51.5 | 57% |
+| 13 | 14470 AimBotz | 33.9 | 51.5 | 57% |
 | 14 | 16282 Bot Bytes the Rust | 31.4 | 54.3 | 60% |
 | 15 | 26367 Spider Bytes | 25.3 | 48.2 | 60% |
 | 16 | 10219 Batteries Not Included … | 27.8 | 46.2 | 66% |

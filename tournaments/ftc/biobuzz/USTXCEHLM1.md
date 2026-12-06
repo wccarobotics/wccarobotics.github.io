@@ -34,7 +34,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 29 qualificati
 | 10 | 26754 Rowdy Robo Lobos | 3-3-0 | 2.17 | 34.8 | 67% | 0% | 0% |
 | 11 | 36819 RoboTigers | 2-4-0 | 1.67 | 33.7 | 67% | 0% | 0% |
 | 12 | 22718 Armored Titans | 2-4-0 | 1.67 | 31.7 | 67% | 0% | 0% |
-| 13 | 37654 Dwight Bobcats | 3-3-0 | 1.67 | 26.3 | 17% | 0% | 0% |
+| 13 | 37654 Dwight Robo-Cats | 3-3-0 | 1.67 | 26.3 | 17% | 0% | 0% |
 | 14 | 38854 Strikers | 2-4-0 | 1.50 | 24.7 | 50% | 0% | 0% |
 | 15 | 5059 Team Error 404 Team Nam… | 2-4-0 | 1.33 | 37.2 | 33% | 0% | 0% |
 | 16 | 38088 Major Makers | 2-4-0 | 1.33 | 25.0 | 33% | 0% | 0% |
@@ -64,7 +64,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 14 | 38091 Iron Pulse | 2-4-0 | 10.1 | 3.4 | 0.3 | 9.1 | 19.3 | 23.8 | 2.3 | -0.3 |
 | 15 | 38854 Strikers | 2-4-0 | 9.0 | 9.0 | 5.5 | 4.5 | 13.5 | 24.7 | 1.8 | +0.2 |
 | 16 | 13893 Team Nuclear Nerds | 4-2-0 | 5.9 | 8.0 | -0.1 | 1.9 | 7.8 | 36.5 | 4.0 | 0.0 |
-| 17 | 37654 Dwight Bobcats | 3-3-0 | 5.8 | 6.8 | -0.3 | -9.4 | -3.7 | 26.3 | 2.1 | +0.9 |
+| 17 | 37654 Dwight Robo-Cats | 3-3-0 | 5.8 | 6.8 | -0.3 | -9.4 | -3.7 | 26.3 | 2.1 | +0.9 |
 | 18 | 24455 Somerset Robo-Minions | 0-6-0 | 0.7 | 1.3 | -2.1 | 11.8 | 12.5 | 18.0 | 0.5 | -0.5 |
 | 19 | 38090 Ctrl Alt Defeat | 1-5-0 | -0.4 | 0.8 | -2.7 | -6.0 | -6.4 | 18.0 | 1.3 | -0.3 |
 
@@ -84,7 +84,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 8 | 3033 Techno Riderz | 15.8 | 36.1 | 46% |
 | 9 | 38091 Iron Pulse | 13.7 | 39.2 | 47% |
 | 10 | 38088 Major Makers | 13.1 | 33.7 | 48% |
-| 11 | 37654 Dwight Bobcats | 20.6 | 38.3 | 51% |
+| 11 | 37654 Dwight Robo-Cats | 20.6 | 38.3 | 51% |
 | 12 | 27172 TacocaT | 18.5 | 34.6 | 53% |
 | 13 | 36819 RoboTigers | 23.0 | 38.5 | 53% |
 | 14 | 23781 Demo Riderz | 19.0 | 34.7 | 54% |

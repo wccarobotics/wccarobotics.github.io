@@ -37,7 +37,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 23 qualificati
 | 13 | 31978 Delta T | 2-2-1 | 1.80 | 45.8 | 40% | 0% | 0% |
 | 14 | 16282 Bot Bytes the Rust | 1-3-1 | 1.60 | 38.2 | 80% | 0% | 0% |
 | 15 | 16346 The Notorious B.O.T. | 1-4-0 | 1.60 | 35.2 | 100% | 0% | 0% |
-| 16 | 14470 Marist 14470 | 1-4-0 | 1.40 | 49.6 | 80% | 0% | 0% |
+| 16 | 14470 AimBotz | 1-4-0 | 1.40 | 49.6 | 80% | 0% | 0% |
 | 17 | 34622 Magic Smoke Robotics & … | 1-3-1 | 1.20 | 38.4 | 40% | 0% | 0% |
 | 18 | 36113 CHRIST Culture Robotics | 1-4-0 | 1.20 | 36.6 | 60% | 0% | 0% |
 
@@ -51,7 +51,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 2 | 10219 Batteries Not Included … | 4-1-0 | 45.5 | 41.6 | 15.7 | 5.5 | 51.0 | 66.4 | 3.9 | +0.1 |
 | 3 | 15156 Marist 15156 | 3-1-1 | 29.0 | 27.3 | 7.1 | 2.9 | 31.9 | 54.2 | 3.0 | +0.5 |
 | 4 | 12689 Marist 12689 | 2-3-0 | 26.1 | 25.6 | 5.0 | 2.4 | 28.5 | 44.8 | 2.0 | 0.0 |
-| 5 | 14470 Marist 14470 | 1-4-0 | 25.5 | 25.4 | 9.0 | -8.8 | 16.7 | 50.6 | 2.3 | -1.3 |
+| 5 | 14470 AimBotz | 1-4-0 | 25.5 | 25.4 | 9.0 | -8.8 | 16.7 | 50.6 | 2.3 | -1.3 |
 | 6 | 31978 Delta T | 2-2-1 | 24.6 | 24.7 | 11.1 | -2.5 | 22.1 | 46.8 | 2.5 | 0.0 |
 | 7 | 12687 The Sharks | 3-2-0 | 24.1 | 24.3 | 2.3 | 8.3 | 32.4 | 52.0 | 3.7 | -0.7 |
 | 8 | 112 RoboKnights Team 112 | 3-2-0 | 23.9 | 25.6 | 14.4 | 1.4 | 25.3 | 46.6 | 2.6 | +0.4 |
@@ -83,7 +83,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 9 | 14468 [Undefined] | 19.9 | 49.0 | 48% |
 | 10 | 15156 Marist 15156 | 25.2 | 47.2 | 50% |
 | 11 | 10219 Batteries Not Included … | 20.9 | 49.4 | 50% |
-| 12 | 14470 Marist 14470 | 27.1 | 48.2 | 51% |
+| 12 | 14470 AimBotz | 27.1 | 48.2 | 51% |
 | 13 | 112 RoboKnights Team 112 | 22.7 | 48.0 | 52% |
 | 14 | 14943 Weber RamBots | 30.4 | 42.1 | 67% |
 | 15 | 12687 The Sharks | 27.9 | 38.5 | 72% |

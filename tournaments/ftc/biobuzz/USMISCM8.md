@@ -26,7 +26,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 15 qualificati
 | 2 | 34672 Snack Time | 3-2-0 | 3.40 | 105.0 | 100% | 60% | 0% |
 | 3 | 14015 MC Hammers | 4-1-0 | 3.20 | 49.0 | 80% | 0% | 0% |
 | 4 | 9458 Wild Wires | 3-2-0 | 2.80 | 51.6 | 80% | 20% | 0% |
-| 5 | 26293 Chelsea Surge | 3-2-0 | 2.80 | 37.8 | 100% | 0% | 0% |
+| 5 | 26293 Surge | 3-2-0 | 2.80 | 37.8 | 100% | 0% | 0% |
 | 6 | 10735 JaXon Falcon Works - Go… | 3-2-0 | 2.60 | 44.4 | 80% | 0% | 0% |
 | 7 | 27155 Warrior Bots | 2-3-0 | 2.20 | 38.4 | 100% | 0% | 0% |
 | 8 | 7360 Gears and Spears | 2-3-0 | 2.00 | 30.6 | 80% | 0% | 0% |
@@ -45,7 +45,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 2 | 34672 Snack Time | 3-2-0 | 67.5 | 67.5 | 13.3 | 10.3 | 77.8 | 105.0 | 3.3 | -0.3 |
 | 3 | 19770 JaXon Falcon Works - Ma… | 1-4-0 | 30.3 | 30.3 | 6.8 | -17.7 | 12.6 | 54.4 | 2.2 | -1.2 |
 | 4 | 27155 Warrior Bots | 2-3-0 | 23.2 | 23.2 | 4.7 | -7.8 | 15.4 | 38.4 | 2.6 | -0.6 |
-| 5 | 26293 Chelsea Surge | 3-2-0 | 20.7 | 20.7 | 6.4 | 8.9 | 29.7 | 37.8 | 2.1 | +0.9 |
+| 5 | 26293 Surge | 3-2-0 | 20.7 | 20.7 | 6.4 | 8.9 | 29.7 | 37.8 | 2.1 | +0.9 |
 | 6 | 10735 JaXon Falcon Works - Go… | 3-2-0 | 20.2 | 20.2 | 11.1 | -1.6 | 18.6 | 44.4 | 1.4 | +1.6 |
 | 7 | 8656 The Radioactive Jackets | 1-4-0 | 19.5 | 19.5 | 12.1 | 4.9 | 24.4 | 50.6 | 2.6 | -1.6 |
 | 8 | 6811 Hardcore Hard Drives | 2-3-0 | 14.6 | 14.6 | 0.8 | -14.2 | 0.5 | 56.0 | 2.5 | -0.5 |
@@ -65,7 +65,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 3 | 7360 Gears and Spears | 20.9 | 60.9 | 43% |
 | 4 | 34672 Snack Time | 37.5 | 68.7 | 47% |
 | 5 | 11193 The Flying Dutchbots | 23.8 | 57.4 | 47% |
-| 6 | 26293 Chelsea Surge | 17.1 | 62.2 | 52% |
+| 6 | 26293 Surge | 17.1 | 62.2 | 52% |
 | 7 | 27155 Warrior Bots | 15.2 | 48.1 | 58% |
 | 8 | 8656 The Radioactive Jackets | 31.1 | 65.7 | 60% |
 | 9 | 6811 Hardcore Hard Drives | 41.4 | 61.7 | 63% |

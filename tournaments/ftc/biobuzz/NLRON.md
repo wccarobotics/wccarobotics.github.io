@@ -29,7 +29,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 21 qualificati
 | 5 | 16402 Panic Attack | 4-2-0 | 2.50 | 36.0 | 50% | 0% | 0% |
 | 6 | 32855 Zipties | 4-2-0 | 2.33 | 21.3 | 33% | 0% | 0% |
 | 7 | 26134 Screw Looose Scientists | 3-3-0 | 1.67 | 45.0 | 17% | 0% | 0% |
-| 8 | 23252 FTC NEOBOTS 23252 | 2-4-0 | 1.67 | 44.8 | 50% | 17% | 0% |
+| 8 | 23252 FTC NEOBOTS | 2-4-0 | 1.67 | 44.8 | 50% | 17% | 0% |
 | 9 | 22173 Red Monkeys | 2-4-0 | 1.50 | 35.7 | 50% | 0% | 0% |
 | 10 | 3977 Stanislas Tech Team | 2-4-0 | 1.33 | 28.3 | 33% | 0% | 0% |
 | 11 | 16409 Team Orange | 2-4-0 | 1.17 | 38.5 | 17% | 0% | 0% |
@@ -50,7 +50,7 @@ Computed rankings match the official rankings.
 | 5 | 16409 Team Orange | 2-4-0 | 25.2 | 23.4 | 0.3 | 2.3 | 27.5 | 38.5 | 2.8 | -0.8 |
 | 6 | 26134 Screw Looose Scientists | 3-3-0 | 22.2 | 20.1 | 3.0 | -4.9 | 17.3 | 48.3 | 2.6 | +0.4 |
 | 7 | 32855 Zipties | 4-2-0 | 20.6 | 5.5 | -1.1 | -0.5 | 20.1 | 36.3 | 2.3 | +1.7 |
-| 8 | 23252 FTC NEOBOTS 23252 | 2-4-0 | 18.0 | 17.3 | 1.5 | -12.7 | 5.3 | 44.8 | 2.6 | -0.6 |
+| 8 | 23252 FTC NEOBOTS | 2-4-0 | 18.0 | 17.3 | 1.5 | -12.7 | 5.3 | 44.8 | 2.6 | -0.6 |
 | 9 | 22173 Red Monkeys | 2-4-0 | 15.4 | 18.6 | 4.4 | 13.5 | 29.0 | 35.7 | 2.3 | -0.3 |
 | 10 | 16402 Panic Attack | 4-2-0 | 10.4 | 13.8 | 4.9 | 10.6 | 21.0 | 36.0 | 2.6 | +1.4 |
 | 11 | 13953 Stanislas Tech Academy | 1-5-0 | 9.0 | 7.6 | 3.1 | -10.8 | -1.9 | 29.3 | 1.8 | -0.8 |
@@ -70,7 +70,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 4 | 13953 Stanislas Tech Academy | 20.4 | 47.3 | 46% |
 | 5 | 22173 Red Monkeys | 20.2 | 45.9 | 48% |
 | 6 | 39049 FTC Veldhoven | 18.9 | 45.1 | 48% |
-| 7 | 23252 FTC NEOBOTS 23252 | 26.8 | 47.8 | 49% |
+| 7 | 23252 FTC NEOBOTS | 26.8 | 47.8 | 49% |
 | 8 | 23452 TieWraps | 25.1 | 47.8 | 49% |
 | 9 | 16785 ProBotiX | 22.0 | 43.8 | 53% |
 | 10 | 16402 Panic Attack | 25.6 | 46.3 | 54% |

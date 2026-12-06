@@ -25,7 +25,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 10 qualificati
 | 1 | 9458 Wild Wires | 4-1-0 | 2.80 | 21.4 | 40% | 0% | 0% |
 | 2 | 14015 MC Hammers | 4-1-0 | 2.40 | 20.8 | 0% | 0% | 0% |
 | 3 | 19770 JaXon Falcon Works - Ma… | 3-2-0 | 2.20 | 21.6 | 40% | 0% | 0% |
-| 4 | 26293 Chelsea Surge | 3-2-0 | 2.00 | 19.8 | 20% | 0% | 0% |
+| 4 | 26293 Surge | 3-2-0 | 2.00 | 19.8 | 20% | 0% | 0% |
 | 5 | 6811 Hardcore Hard Drives | 2-3-0 | 1.40 | 17.4 | 20% | 0% | 0% |
 | 6 | 8656 The Radioactive Jackets | 2-3-0 | 1.20 | 17.2 | 0% | 0% | 0% |
 | 7 | 10552 Mechanic Jacket | 1-4-0 | 0.60 | 17.4 | 0% | 0% | 0% |
@@ -40,7 +40,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 1 | 9458 Wild Wires | 4-1-0 | 13.5 | 13.5 | 6.4 | 1.7 | 15.2 | 21.4 | 3.3 | +0.7 |
 | 2 | 14015 MC Hammers | 4-1-0 | 12.3 | 12.3 | 6.2 | 1.0 | 13.3 | 20.8 | 2.9 | +1.1 |
 | 3 | 19770 JaXon Falcon Works - Ma… | 3-2-0 | 11.5 | 11.5 | 1.7 | -2.8 | 8.7 | 21.6 | 3.2 | -0.2 |
-| 4 | 26293 Chelsea Surge | 3-2-0 | 11.0 | 11.0 | 2.7 | -1.2 | 9.8 | 19.8 | 3.1 | -0.1 |
+| 4 | 26293 Surge | 3-2-0 | 11.0 | 11.0 | 2.7 | -1.2 | 9.8 | 19.8 | 3.1 | -0.1 |
 | 5 | 10735 JaXon Falcon Works - Go… | 1-4-0 | 7.8 | 7.8 | 1.7 | -1.5 | 6.2 | 16.8 | 1.9 | -0.9 |
 | 6 | 6811 Hardcore Hard Drives | 2-3-0 | 7.1 | 7.1 | -0.5 | 2.3 | 9.3 | 17.4 | 2.1 | -0.1 |
 | 7 | 10552 Mechanic Jacket | 1-4-0 | 7.1 | 7.1 | 1.5 | 0.8 | 7.8 | 17.4 | 1.6 | -0.6 |
@@ -58,7 +58,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 4 | 9458 Wild Wires | 7.9 | 17.6 | 49% |
 | 5 | 8656 The Radioactive Jackets | 11.2 | 20.4 | 53% |
 | 6 | 6811 Hardcore Hard Drives | 10.3 | 19.0 | 55% |
-| 7 | 26293 Chelsea Surge | 8.8 | 17.2 | 55% |
+| 7 | 26293 Surge | 8.8 | 17.2 | 55% |
 | 8 | 19770 JaXon Falcon Works - Ma… | 10.1 | 18.4 | 56% |
 
 ## Glossary

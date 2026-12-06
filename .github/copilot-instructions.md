@@ -59,7 +59,9 @@ does not.
 - `tools/ftc-stats/build_season_pages.py` — regenerates `tournaments/ftc/biobuzz/`: an index of
   season events with posted results (most recent first, with video links) and a stats page per
   event from `FtcStats.cs`. Livestream links come from the API; add videos found on YouTube to
-  `tools/ftc-stats/season-videos.json`. Rerun it to update the pages as the season goes on.
+  `tools/ftc-stats/season-videos.json`. Rerun it to update the pages as the season goes on. It runs
+  8 events at a time and caches the API data of events that ended over a week ago in
+  `.scratch/ftc-api-cache/` (a run takes under a minute); `--refresh` refetches everything.
   Events that aren't on FTC Events (unofficial scrimmages) can be added to
   `tools/ftc-stats/unofficial-events.json` with results read off their livestream.
 - `tools/ftc-stats/match-ends/` — stream times when each qual ended, per event, confirmed from the

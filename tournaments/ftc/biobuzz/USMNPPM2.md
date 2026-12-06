@@ -13,7 +13,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 15 qualificati
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
-[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USMNPPM2)
+[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USMNPPM2) · [Livestream](https://www.youtube.com/live/IxSHdUSRXrE)
 
 - Qualification matches played: 15 of 15
 - Teams: 12 · Playoff alliances: 4 · Average OPR: 26.3 · Match margin σ: 14.1

@@ -52,7 +52,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 45 qualificati
 | 28 | 16523 Automated Eagles | 1-4-0 | 1.60 | 58.2 | 80% | 20% | 0% |
 | 29 | 11617 Chelsea Glitch | 1-3-1 | 1.60 | 56.4 | 60% | 20% | 0% |
 | 30 | 19383 Ragnorok | 1-4-0 | 1.60 | 50.8 | 100% | 0% | 0% |
-| 31 | 26293 Chelsea Surge | 1-3-1 | 1.60 | 43.4 | 80% | 0% | 0% |
+| 31 | 26293 Surge | 1-3-1 | 1.60 | 43.4 | 80% | 0% | 0% |
 | 32 | 21340 Crimson Claws | 1-4-0 | 1.60 | 43.4 | 100% | 0% | 0% |
 | 33 | 32002 Phoenix Fire | 1-3-1 | 1.40 | 45.8 | 60% | 0% | 0% |
 | 34 | 17039 THOR | 1-4-0 | 1.40 | 44.2 | 80% | 0% | 0% |
@@ -89,7 +89,7 @@ Computed rankings match the official rankings.
 | 22 | 15301 Valkyries | 2-3-0 | 27.2 | 28.1 | 7.7 | 23.1 | 50.3 | 52.0 | 1.5 | +0.5 |
 | 23 | 11617 Chelsea Glitch | 1-3-1 | 25.6 | 25.6 | 5.9 | -12.7 | 13.0 | 56.4 | 2.1 | -0.6 |
 | 24 | 10721 Fenrir | 2-3-0 | 23.8 | 23.3 | 7.2 | 6.7 | 30.5 | 61.4 | 1.6 | +0.4 |
-| 25 | 26293 Chelsea Surge | 1-3-1 | 22.2 | 22.8 | 11.7 | 7.7 | 29.8 | 44.4 | 1.8 | -0.3 |
+| 25 | 26293 Surge | 1-3-1 | 22.2 | 22.8 | 11.7 | 7.7 | 29.8 | 44.4 | 1.8 | -0.3 |
 | 26 | 23416 Techno Toasters Red | 2-3-0 | 20.0 | 19.5 | 17.5 | 4.9 | 24.9 | 61.8 | 2.9 | -0.9 |
 | 27 | 11618 Chelsea Gremlins | 3-2-0 | 19.1 | 14.3 | 3.9 | 15.2 | 34.3 | 63.2 | 1.7 | +1.3 |
 | 28 | 22738 The Mad Botters | 3-2-0 | 18.4 | 19.1 | 10.7 | 3.9 | 22.3 | 57.8 | 2.3 | +0.7 |
@@ -128,7 +128,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 18 | 17181 Vibranium Vikings | 26.7 | 73.3 | 51% |
 | 19 | 10164 Techno Toasters Blue | 30.7 | 68.0 | 52% |
 | 20 | 11617 Chelsea Glitch | 30.8 | 69.6 | 53% |
-| 21 | 26293 Chelsea Surge | 22.2 | 52.8 | 53% |
+| 21 | 26293 Surge | 22.2 | 52.8 | 53% |
 | 22 | 11618 Chelsea Gremlins | 44.1 | 78.9 | 54% |
 | 23 | 8646 Team KAOS | 32.7 | 61.4 | 56% |
 | 24 | 21860 The Bulldog Bots | 40.0 | 76.0 | 57% |

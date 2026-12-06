@@ -28,7 +28,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 19 qualificati
 | 4 | 24689 Acabots | 4-1-0 | 2.80 | 55.8 | 40% | 0% | 0% |
 | 5 | 21419 Circuit Breakers | 3-2-0 | 2.60 | 37.0 | 80% | 0% | 0% |
 | 6 | 3470 The Patriots | 3-2-0 | 2.40 | 51.4 | 60% | 0% | 0% |
-| 7 | 37261 FTC NewTeam  Ewing | 3-2-0 | 2.40 | 47.4 | 60% | 0% | 0% |
+| 7 | 37261 We Brake For Kevin | 3-2-0 | 2.40 | 47.4 | 60% | 0% | 0% |
 | 8 | 22047 The Tell-Tale Parts | 4-1-0 | 2.40 | 33.4 | 60% | 0% | 0% |
 | 9 | 37266 37266 - The Hive Minds | 2-3-0 | 2.20 | 45.0 | 100% | 0% | 0% |
 | 10 | 37263 Steel Soldiers | 2-3-0 | 1.80 | 38.4 | 60% | 0% | 0% |
@@ -47,7 +47,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 1 | 16278 Error 404 - Team Not Fo… | 3-2-0 | 49.2 | 54.4 | 10.8 | -3.6 | 45.5 | 75.2 | 4.0 | -1.0 |
 | 2 | 18134 Short Circuits | 4-1-0 | 47.0 | 47.9 | 22.5 | 9.5 | 56.5 | 57.2 | 3.7 | +0.3 |
 | 3 | 24689 Acabots | 4-1-0 | 37.7 | 34.3 | 3.0 | -0.7 | 37.0 | 59.8 | 3.3 | +0.7 |
-| 4 | 37261 FTC NewTeam  Ewing | 3-2-0 | 30.9 | 30.1 | 16.0 | 7.1 | 38.0 | 51.4 | 2.2 | +0.8 |
+| 4 | 37261 We Brake For Kevin | 3-2-0 | 30.9 | 30.1 | 16.0 | 7.1 | 38.0 | 51.4 | 2.2 | +0.8 |
 | 5 | 37259 Bacon. | 1-4-0 | 30.3 | 14.5 | 7.3 | -13.5 | 16.8 | 55.2 | 2.9 | -1.9 |
 | 6 | 37264 Ctrl-Alt-Defeat! (FTC) | 5-0-0 | 28.4 | 23.5 | 8.9 | 4.4 | 32.8 | 64.8 | 3.9 | +1.1 |
 | 7 | 37263 Steel Soldiers | 2-3-0 | 27.2 | 20.8 | 5.8 | 7.5 | 34.8 | 50.4 | 2.1 | -0.1 |
@@ -66,7 +66,7 @@ Def: differences between teams are consistent with random match-to-match variati
 
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
-| 1 | 37261 FTC NewTeam  Ewing | 20.5 | 54.4 | 36% |
+| 1 | 37261 We Brake For Kevin | 20.5 | 54.4 | 36% |
 | 2 | 18134 Short Circuits | 18.3 | 51.0 | 37% |
 | 3 | 4998 SPQR - Senātus Populusq… | 17.3 | 48.0 | 39% |
 | 4 | 37263 Steel Soldiers | 23.2 | 56.2 | 40% |

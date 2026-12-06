@@ -28,7 +28,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 34 qualificati
 | 4 | 9476 Advanced Skilltronics | 4-1-0 | 3.40 | 50.8 | 100% | 0% | 0% |
 | 5 | 22368 Powerful Pumas | 4-1-0 | 3.20 | 48.6 | 80% | 0% | 0% |
 | 6 | 31969 Techno Trojans - Gray | 4-1-0 | 3.20 | 46.2 | 80% | 0% | 0% |
-| 7 | 18092 Techno Trojans - Blue | 3-2-0 | 3.00 | 63.0 | 100% | 20% | 0% |
+| 7 | 18092 Techno Trojans - Blue -… | 3-2-0 | 3.00 | 63.0 | 100% | 20% | 0% |
 | 8 | 17283 Red Storm Robotics-Gray | 3-2-0 | 2.80 | 56.8 | 100% | 0% | 0% |
 | 9 | 18975 RoboSquires | 3-2-0 | 2.80 | 56.6 | 100% | 0% | 0% |
 | 10 | 8733 RoboVikings | 3-2-0 | 2.80 | 41.4 | 100% | 0% | 0% |
@@ -66,7 +66,7 @@ Computed rankings match the official rankings.
 | 8 | 18975 RoboSquires | 3-2-0 | 27.7 | 27.0 | 9.0 | -2.4 | 25.3 | 56.6 | 3.1 | -0.1 |
 | 9 | 5980 Titanium Tech Vikes | 3-2-0 | 25.4 | 24.5 | 5.3 | 3.5 | 28.9 | 41.8 | 3.7 | -0.7 |
 | 10 | 37680 TC Titans - Orion | 2-3-0 | 23.8 | 24.8 | 4.6 | -4.7 | 19.2 | 50.2 | 2.7 | -0.7 |
-| 11 | 18092 Techno Trojans - Blue | 3-2-0 | 22.6 | 25.2 | 9.9 | -4.3 | 18.3 | 63.0 | 3.3 | -0.3 |
+| 11 | 18092 Techno Trojans - Blue -… | 3-2-0 | 22.6 | 25.2 | 9.9 | -4.3 | 18.3 | 63.0 | 3.3 | -0.3 |
 | 12 | 16464 This OTHER Team | 3-2-0 | 20.7 | 22.7 | 8.6 | 2.1 | 22.8 | 41.2 | 2.7 | +0.3 |
 | 13 | 23411 TC Titans - Artemis | 1-4-0 | 19.6 | 19.9 | 6.1 | 6.5 | 26.2 | 33.6 | 1.0 | 0.0 |
 | 14 | 32190 More Mini Mobots | 3-2-0 | 18.8 | 17.5 | 5.8 | -1.5 | 17.3 | 35.2 | 2.0 | +1.0 |
@@ -112,7 +112,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 20 | 10104 That OTHER Team | 17.6 | 40.6 | 60% |
 | 21 | 16464 This OTHER Team | 21.3 | 41.7 | 61% |
 | 22 | 17283 Red Storm Robotics-Gray | 32.6 | 41.9 | 65% |
-| 23 | 18092 Techno Trojans - Blue | 40.4 | 41.6 | 67% |
+| 23 | 18092 Techno Trojans - Blue -… | 40.4 | 41.6 | 67% |
 | 24 | 20245 Ultraviolet | 27.3 | 38.1 | 69% |
 | 25 | 5980 Titanium Tech Vikes | 16.4 | 31.4 | 71% |
 | 26 | 37377 The OTHER Team | 31.6 | 46.8 | 72% |
@@ -128,7 +128,7 @@ Def: differences between teams are consistent with random match-to-match variati
 |---:|---|---|---:|---|
 | 1 | 20245 Ultraviolet | 10104 That OTHER Team | 3-0 | Winner |
 | 2 | 5292 Red Storm Robotics-White | 19429 Infrared | 2-2 | Finalist |
-| 3 | 9476 Advanced Skilltronics | 18092 Techno Trojans - Blue | 1-2 | Out in Lower Bracket Round 3 |
+| 3 | 9476 Advanced Skilltronics | 18092 Techno Trojans - Blue -… | 1-2 | Out in Lower Bracket Round 3 |
 | 4 | 22368 Powerful Pumas | 31969 Techno Trojans - Gray | 3-2 | Out in Lower Bracket Round 5 |
 | 5 | 17283 Red Storm Robotics-Gray | 18975 RoboSquires | 1-2 | Out in Lower Bracket Round 4 |
 | 6 | 8733 RoboVikings | 5980 Titanium Tech Vikes | 0-2 | Out in Lower Bracket Round 3 |
@@ -170,7 +170,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Control Award | 10104 That OTHER Team |
 | Reach Award | 37377 The OTHER Team |
 | Reach Award 2nd Place | 5980 Titanium Tech Vikes |
-| Design Award | 18092 Techno Trojans - Blue |
+| Design Award | 18092 Techno Trojans - Blue -… |
 | Design Award 2nd Place | 18975 RoboSquires |
 | Judges' Choice Award | 20863 BIG Eagle Robotics |
 

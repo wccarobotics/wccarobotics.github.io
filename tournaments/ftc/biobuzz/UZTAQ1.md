@@ -23,7 +23,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 17 qualificati
 | Rank | Team | W-L-T | RP | Tiebreak | Swarm% | Pollinator1% | Pollinator2% |
 |---:|---|---:|---:|---:|---:|---:|---:|
 | 1 | 19163 MLP | 6-0-0 | 4.00 | 97.2 | 50% | 50% | 0% |
-| 2 | 38120 Olimjon | 4-2-0 | 2.67 | 54.2 | 50% | 17% | 0% |
+| 2 | 38120 VERTEX | 4-2-0 | 2.67 | 54.2 | 50% | 17% | 0% |
 | 3 | 38244 JSM - John Soap MacTavi… | 4-2-0 | 2.67 | 50.8 | 50% | 17% | 0% |
 | 4 | 35406 ANDIJAN TEAM | 3-3-0 | 2.00 | 39.8 | 50% | 0% | 0% |
 | 5 | 39503 Buzz lighter | 3-3-0 | 2.00 | 34.8 | 50% | 0% | 0% |
@@ -43,7 +43,7 @@ Computed rankings match the official rankings.
 | 1 | 19163 MLP | 6-0-0 | 93.0 | 83.1 | 26.9 | 1.0 | 94.0 | 113.8 | 5.5 | +0.5 |
 | 2 | 38244 JSM - John Soap MacTavi… | 4-2-0 | 49.6 | 26.4 | 12.7 | -3.9 | 45.7 | 70.8 | 3.6 | +0.4 |
 | 3 | 34750 VECTOR - TSTU | 3-3-0 | 36.9 | 19.2 | 2.8 | 19.9 | 56.8 | 57.0 | 2.5 | +0.5 |
-| 4 | 38120 Olimjon | 4-2-0 | 36.2 | 25.5 | 10.5 | -3.8 | 32.3 | 69.2 | 3.6 | +0.4 |
+| 4 | 38120 VERTEX | 4-2-0 | 36.2 | 25.5 | 10.5 | -3.8 | 32.3 | 69.2 | 3.6 | +0.4 |
 | 5 | 35580 Jizzakh | 3-3-0 | 33.1 | 24.6 | 9.2 | 0.0 | 33.1 | 82.2 | 3.2 | -0.2 |
 | 6 | 33030 Nyancat. | 2-4-0 | 31.2 | 28.5 | 4.8 | 3.7 | 34.9 | 69.0 | 3.0 | -1.0 |
 | 7 | 35577 GSR - Ghost Simon Riley… | 2-4-0 | 26.4 | 30.0 | 11.5 | -26.2 | 0.3 | 45.2 | 2.6 | -0.6 |
@@ -68,7 +68,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 8 | 33030 Nyancat. | 41.8 | 72.5 | 53% |
 | 9 | 35580 Jizzakh | 41.0 | 70.5 | 54% |
 | 10 | 19163 MLP | 26.4 | 55.8 | 54% |
-| 11 | 38120 Olimjon | 39.6 | 64.8 | 57% |
+| 11 | 38120 VERTEX | 39.6 | 64.8 | 57% |
 
 ## Playoffs
 
@@ -79,7 +79,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Alliance | Captain | 1st pick | Record | Result |
 |---:|---|---|---:|---|
 | 1 | 19163 MLP | 33030 Nyancat. | 3-0 | Winner |
-| 2 | 38120 Olimjon | 35407 ASTRYX | 0-2 | Out in Lower Bracket Round 2 |
+| 2 | 38120 VERTEX | 35407 ASTRYX | 0-2 | Out in Lower Bracket Round 2 |
 | 3 | 38244 JSM - John Soap MacTavi… | 35577 GSR - Ghost Simon Riley… | 2-2 | Finalist |
 | 4 | 35406 ANDIJAN TEAM | 39503 Buzz lighter | 1-2 | Out in Lower Bracket Round 3 |
 
@@ -99,7 +99,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Award | Recipient |
 |---|---|
 | Inspire Award | 34750 VECTOR - TSTU |
-| Inspire Award 2nd Place | 38120 Olimjon |
+| Inspire Award 2nd Place | 38120 VERTEX |
 | Winning Alliance - Captain | 19163 MLP |
 | Winning Alliance - 1st Team Selected | 33030 Nyancat. |
 | Finalist Alliance - Captain | 38244 JSM - John Soap MacTavi… |

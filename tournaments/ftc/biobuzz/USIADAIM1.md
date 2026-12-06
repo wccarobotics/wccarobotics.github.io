@@ -41,7 +41,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 35 qualificati
 | 17 | 21718 Cyberhawk Overdrive | 2-4-0 | 1.67 | 51.7 | 67% | 0% | 0% |
 | 18 | 32050 Unlucky Rubb3r Duckies | 2-4-0 | 1.67 | 46.5 | 67% | 0% | 0% |
 | 19 | 22189 CHRONOS | 2-4-0 | 1.50 | 46.5 | 50% | 0% | 0% |
-| 20 | 39304 B | 1-5-0 | 1.33 | 45.7 | 83% | 0% | 0% |
+| 20 | 39304 Orbitron | 1-5-0 | 1.33 | 45.7 | 83% | 0% | 0% |
 | 21 | 36920 THE PROBOTS | 1-5-0 | 1.33 | 43.7 | 83% | 0% | 0% |
 | 22 | 33528 Pancake Annihilators | 1-5-0 | 1.00 | 35.7 | 50% | 0% | 0% |
 | 23 | 14568 Norwalk RoboWarriors Go… | 0-6-0 | 0.83 | 39.2 | 83% | 0% | 0% |
@@ -67,7 +67,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 13 | 4443 Sock Monkeys | 2-4-0 | 23.3 | 23.3 | 9.4 | 0.2 | 23.5 | 54.8 | 2.3 | -0.3 |
 | 14 | 21718 Cyberhawk Overdrive | 2-4-0 | 22.5 | 22.5 | 8.7 | 1.0 | 23.5 | 51.7 | 2.2 | -0.2 |
 | 15 | 6147 Newbotics | 2-4-0 | 22.2 | 22.2 | 8.3 | -8.6 | 13.7 | 51.8 | 2.4 | -0.4 |
-| 16 | 39304 B | 1-5-0 | 21.8 | 21.8 | 5.2 | -1.0 | 20.8 | 45.7 | 1.5 | -0.5 |
+| 16 | 39304 Orbitron | 1-5-0 | 21.8 | 21.8 | 5.2 | -1.0 | 20.8 | 45.7 | 1.5 | -0.5 |
 | 17 | 22189 CHRONOS | 2-4-0 | 21.7 | 21.7 | 3.0 | -0.4 | 21.3 | 46.5 | 2.0 | 0.0 |
 | 18 | 14568 Norwalk RoboWarriors Go… | 0-6-0 | 21.6 | 21.6 | 5.9 | -0.5 | 21.1 | 39.2 | 0.8 | -0.8 |
 | 19 | 13085 Bionic Dutch | 3-3-0 | 18.8 | 18.8 | 5.7 | -5.6 | 13.2 | 47.7 | 2.6 | +0.4 |
@@ -85,7 +85,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 1 | 14568 Norwalk RoboWarriors Go… | 17.5 | 79.9 | 25% |
 | 2 | 18527 PCM Alchemists | 26.1 | 80.6 | 32% |
 | 3 | 8938 Octobots | 20.7 | 77.8 | 33% |
-| 4 | 39304 B | 23.9 | 75.2 | 37% |
+| 4 | 39304 Orbitron | 23.9 | 75.2 | 37% |
 | 5 | 33528 Pancake Annihilators | 30.1 | 77.8 | 41% |
 | 6 | 22189 CHRONOS | 24.8 | 67.3 | 42% |
 | 7 | 4443 Sock Monkeys | 31.5 | 63.5 | 45% |

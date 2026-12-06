@@ -13,7 +13,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 18 qualificati
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
-[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USMOKSKCMM6)
+[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USMOKSKCMM6) · [Video](https://www.youtube.com/watch?v=pRatXhMJJgg)
 
 - Qualification matches played: 18 of 18
 - Teams: 12 · Playoff alliances: 4 · Average OPR: 19.1 · Match margin σ: 10.5
