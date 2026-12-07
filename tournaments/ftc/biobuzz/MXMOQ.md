@@ -13,7 +13,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 45 qualificati
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
-[Results on FTC Events](https://ftc-events.firstinspires.org/2026/MXMOQ)
+[Results on FTC Events](https://ftc-events.firstinspires.org/2026/MXMOQ) · [Video](https://www.youtube.com/watch?v=iBvPGJmLDfk)
 
 - Qualification matches played: 45 of 45
 - Teams: 30 · Playoff alliances: 6 · Average OPR: 32.5 · Match margin σ: 25.6

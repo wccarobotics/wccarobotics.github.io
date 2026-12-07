@@ -13,7 +13,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 14 qualificati
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
-[Results on FTC Events](https://ftc-events.firstinspires.org/2026/BRFOQ)
+[Results on FTC Events](https://ftc-events.firstinspires.org/2026/BRFOQ) · [Livestream](https://www.youtube.com/live/429Dj7sNKZs)
 
 - Qualification matches played: 14 of 14
 - Teams: 9 · Playoff alliances: 2 · Average OPR: 31.2 · Match margin σ: 18.5
@@ -63,6 +63,37 @@ Def: differences between teams are consistent with random match-to-match variati
 | 7 | 32576 ALL MIGHT TEENS | 28.4 | 58.6 | 50% |
 | 8 | 19192 SPARTAN | 36.5 | 60.7 | 53% |
 | 9 | 32578 MECATIGER | 32.0 | 57.9 | 56% |
+
+## Playoffs
+
+**Winning alliance:** Alliance 1 — 36863 Avengers FTC, 32576 ALL MIGHT TEENS
+
+### Alliances
+
+| Alliance | Captain | 1st pick | Record | Result |
+|---:|---|---|---:|---|
+| 1 | 36863 Avengers FTC | 32576 ALL MIGHT TEENS | 2-0 | Winner |
+| 2 | 32577 Zenkai | 16053 Clusters | 0-2 | Finalist |
+
+### Playoff matches
+
+| Match | Red | Red score | Blue score | Blue |
+|---|---|---:|---:|---|
+| Finals 1 | 36863 / 32576 (A1) | **130** | 87 | 32577 / 16053 (A2) |
+| Finals 2 | 36863 / 32576 (A1) | **133** | 115 | 32577 / 16053 (A2) |
+
+## Awards
+
+| Award | Recipient |
+|---|---|
+| Inspire Award | 36863 Avengers FTC |
+| Winning Alliance - Captain | 36863 Avengers FTC |
+| Winning Alliance - 1st Team Selected | 32576 ALL MIGHT TEENS |
+| Finalist Alliance - Captain | 32577 Zenkai |
+| Finalist Alliance - 1st Team Selected | 16053 Clusters |
+| Think Award | 26956 IRONHIDE |
+| Reach Award | 16053 Clusters |
+| Design Award | 32576 ALL MIGHT TEENS |
 
 ## Glossary
 

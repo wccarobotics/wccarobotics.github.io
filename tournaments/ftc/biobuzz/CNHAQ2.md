@@ -111,15 +111,16 @@ Def: differences between teams are consistent with random match-to-match variati
 
 ## Playoffs
 
+**Winning alliance:** Alliance 1 — 24306 Pioneer, 36101 ORITECH
 
 ### Alliances
 
 | Alliance | Captain | 1st pick | Record | Result |
 |---:|---|---|---:|---|
-| 1 | 24306 Pioneer | 36101 ORITECH | 2-0 |  |
+| 1 | 24306 Pioneer | 36101 ORITECH | 3-0 | Winner |
 | 2 | 19682 Imagineers | 19606 Riser | 0-2 | Out in Lower Bracket Round 3 |
 | 3 | 24068 B.R.M | 25787 TechBY | 1-2 | Out in Lower Bracket Round 4 |
-| 4 | 24599 HTS | 32669 BNTA | 3-1 |  |
+| 4 | 24599 HTS | 32669 BNTA | 3-2 | Finalist |
 | 5 | 29186 BETA | 23687 I.P.T | 1-2 | Out in Lower Bracket Round 3 |
 | 6 | 19419 star | 23845 ElephantNova | 2-2 | Out in Lower Bracket Round 5 |
 
@@ -136,6 +137,34 @@ Def: differences between teams are consistent with random match-to-match variati
 | Upper Bracket Round 4 Match 7 | 24306 / 36101 (A1) | **202** | 143 | 19419 / 23845 (A6) |
 | Lower Bracket Round 4 Match 8 | 24599 / 32669 (A4) | **200** | 0 | 24068 / 25787 (A3) |
 | Lower Bracket Round 5 Match 9 | 19419 / 23845 (A6) | 191 | **229** | 24599 / 32669 (A4) |
+| Final Bracket Round 6 Match 10 | 24306 / 36101 (A1) | **233** | 231 | 24599 / 32669 (A4) |
+
+## Awards
+
+| Award | Recipient |
+|---|---|
+| Inspire Award | 25787 TechBY |
+| Inspire Award 2nd Place | 19682 Imagineers |
+| Inspire Award 3rd Place | 24068 B.R.M |
+| Winning Alliance - Captain | 24306 Pioneer |
+| Winning Alliance - 1st Team Selected | 36101 ORITECH |
+| Finalist Alliance - Captain | 24599 HTS |
+| Finalist Alliance - 1st Team Selected | 32669 BNTA |
+| Think Award | 32238 nanoForce |
+| Think Award 2nd Place | 19797 Ad Astra |
+| Connect Award | 23267 Go My Deer |
+| Connect Award 2nd Place | 23687 I.P.T |
+| Sustain Award | 19656 Absolute Zero |
+| Sustain Award 2nd Place | 32669 BNTA |
+| Innovate Award sponsored by RTX | 24393 X Team |
+| Innovate Award sponsored by RTX 2nd Place | 24599 HTS |
+| Control Award | 19606 Riser |
+| Control Award 2nd Place | 23845 ElephantNova |
+| Reach Award | 36694 RoboCloud |
+| Reach Award 2nd Place | 19913 WanHu |
+| Design Award | 24306 Pioneer |
+| Design Award 2nd Place | 19419 star |
+| Judges' Choice Award | 19730 Talos |
 
 ## Glossary
 
