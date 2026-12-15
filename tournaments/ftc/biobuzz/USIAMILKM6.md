@@ -9,32 +9,31 @@ title: "Milkweed Pleasant Valley — Event Stats"
 
 [← All BIOBUZZ events](./)
 
-Rankings, OPR, schedule difficulty, and more, calculated from the 2 qualification matches played by 8 teams, followed by the playoffs and awards when the event had them. The glossary at the bottom of the page explains each column.
+Rankings, OPR, schedule difficulty, and more, calculated from the 18 qualification matches played by 12 teams, followed by the playoffs and awards when the event had them. The glossary at the bottom of the page explains each column.
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
 [Results on FTC Events](https://ftc-events.firstinspires.org/2026/USIAMILKM6) · [Livestream](https://www.youtube.com/live/a4HhqflW08c)
 
-- Qualification matches played: 2 of 2
-- Teams: 12 · Playoff alliances: 4 · Average OPR: 34.4 · Match margin σ: 34.4
-- 16 scheduled qualification matches have no posted results and are left out.
+- Qualification matches played: 18 of 18
+- Teams: 12 · Playoff alliances: 4 · Average OPR: 38.7 · Match margin σ: 16.7
 
 ## Rankings
 
 | Rank | Team | W-L-T | RP | Tiebreak | Swarm% | Pollinator1% | Pollinator2% |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | 6603 Guild of Gears | 1-0-0 | 5.00 | 102.0 | 100% | 100% | 0% |
-| 2 | 31541 Handle with Care | 1-0-0 | 5.00 | 102.0 | 100% | 100% | 0% |
-| 3 | 7196 Everything That's Radic… | 1-0-0 | 4.00 | 56.0 | 100% | 0% | 0% |
-| 4 | 24296 TopBot | 1-0-0 | 4.00 | 56.0 | 100% | 0% | 0% |
-| 5 | 6093 Deviation From The Norm | 0-1-0 | 1.00 | 67.0 | 100% | 0% | 0% |
-| 6 | 38350 Prime Suspects | 0-1-0 | 1.00 | 67.0 | 100% | 0% | 0% |
-| 7 | 8672 UBett | 0-1-0 | 1.00 | 50.0 | 100% | 0% | 0% |
-| 8 | 10082 Mechanicats | 0-1-0 | 1.00 | 50.0 | 100% | 0% | 0% |
-| 9 | 6545 Assumption Knights | 0-0-0 | 0.00 | 0.0 | — | — | — |
-| 10 | 10139 Glitch Mob | 0-0-0 | 0.00 | 0.0 | — | — | — |
-| 11 | 25656 Pioneer Robotics | 0-0-0 | 0.00 | 0.0 | — | — | — |
-| 12 | 36461 πranhas | 0-0-0 | 0.00 | 0.0 | — | — | — |
+| 1 | 25656 Pioneer Robotics | 6-0-0 | 5.00 | 142.2 | 83% | 100% | 17% |
+| 2 | 6093 Deviation From The Norm | 4-2-0 | 3.17 | 92.3 | 83% | 17% | 17% |
+| 3 | 6603 Guild of Gears | 4-2-0 | 3.17 | 90.8 | 83% | 33% | 0% |
+| 4 | 7196 Everything That's Radic… | 4-2-0 | 3.00 | 70.0 | 100% | 0% | 0% |
+| 5 | 6545 Assumption Knights | 3-3-0 | 2.67 | 72.5 | 83% | 33% | 0% |
+| 6 | 8672 UBett | 3-3-0 | 2.67 | 68.7 | 100% | 17% | 0% |
+| 7 | 31541 Handle with Care | 3-3-0 | 2.67 | 68.2 | 100% | 17% | 0% |
+| 8 | 10082 Mechanicats | 2-4-0 | 2.17 | 72.7 | 100% | 17% | 0% |
+| 9 | 36461 πranhas | 2-4-0 | 2.17 | 66.2 | 100% | 17% | 0% |
+| 10 | 10139 Glitch Mob | 2-4-0 | 1.83 | 75.7 | 67% | 17% | 0% |
+| 11 | 24296 TopBot | 2-4-0 | 1.67 | 51.3 | 67% | 0% | 0% |
+| 12 | 38350 Prime Suspects | 1-5-0 | 1.50 | 58.2 | 100% | 0% | 0% |
 
 These rankings cover this meet only; the official rankings are league rankings that combine matches from every league meet.
 
@@ -42,37 +41,37 @@ These rankings cover this meet only; the official rankings are league rankings t
 
 | # | Team | W-L-T | OPR | npOPR | Auto | Def | Margin | Avg Score | xW | Luck |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 31541 Handle with Care | 1-0-0 | 51.0 | 51.0 | 15.5 | 0.0 | 51.0 | 102.0 | 0.8 | +0.2 |
-| 2 | 6603 Guild of Gears | 1-0-0 | 51.0 | 51.0 | 15.5 | 0.0 | 51.0 | 102.0 | 0.8 | +0.2 |
-| 3 | 6545 Assumption Knights | 0-0-0 | 34.4 | 34.4 | 13.0 | 0.0 | 34.4 | — | 0.0 | 0.0 |
-| 4 | 10139 Glitch Mob | 0-0-0 | 34.4 | 34.4 | 13.0 | 0.0 | 34.4 | — | 0.0 | 0.0 |
-| 5 | 25656 Pioneer Robotics | 0-0-0 | 34.4 | 34.4 | 13.0 | 0.0 | 34.4 | — | 0.0 | 0.0 |
-| 6 | 36461 πranhas | 0-0-0 | 34.4 | 34.4 | 13.0 | 0.0 | 34.4 | — | 0.0 | 0.0 |
-| 7 | 38350 Prime Suspects | 0-1-0 | 33.5 | 33.5 | 18.0 | -0.0 | 33.5 | 67.0 | 0.2 | -0.2 |
-| 8 | 6093 Deviation From The Norm | 0-1-0 | 33.5 | 33.5 | 18.0 | -0.0 | 33.5 | 67.0 | 0.2 | -0.2 |
-| 9 | 24296 TopBot | 1-0-0 | 28.0 | 28.0 | 3.0 | 0.0 | 28.0 | 56.0 | 0.6 | +0.4 |
-| 10 | 7196 Everything That's Radic… | 1-0-0 | 28.0 | 28.0 | 3.0 | 0.0 | 28.0 | 56.0 | 0.6 | +0.4 |
-| 11 | 10082 Mechanicats | 0-1-0 | 25.0 | 25.0 | 15.5 | 0.0 | 25.0 | 50.0 | 0.4 | -0.4 |
-| 12 | 8672 UBett | 0-1-0 | 25.0 | 25.0 | 15.5 | 0.0 | 25.0 | 50.0 | 0.4 | -0.4 |
+| 1 | 25656 Pioneer Robotics | 6-0-0 | 114.2 | 114.2 | 36.3 | 1.5 | 115.7 | 142.2 | 6.0 | 0.0 |
+| 2 | 6603 Guild of Gears | 4-2-0 | 70.2 | 70.2 | 31.5 | 2.6 | 72.8 | 90.8 | 3.7 | +0.3 |
+| 3 | 6093 Deviation From The Norm | 4-2-0 | 54.7 | 54.7 | 22.9 | -6.7 | 48.0 | 92.3 | 4.1 | -0.1 |
+| 4 | 7196 Everything That's Radic… | 4-2-0 | 48.6 | 48.6 | 16.5 | -1.1 | 47.5 | 70.0 | 3.7 | +0.3 |
+| 5 | 8672 UBett | 3-3-0 | 27.5 | 27.5 | 18.1 | 8.1 | 35.6 | 68.7 | 3.1 | -0.1 |
+| 6 | 31541 Handle with Care | 3-3-0 | 27.0 | 27.0 | 9.0 | -3.9 | 23.1 | 68.2 | 3.0 | 0.0 |
+| 7 | 10139 Glitch Mob | 2-4-0 | 25.9 | 25.9 | 5.7 | 3.3 | 29.2 | 75.7 | 2.0 | 0.0 |
+| 8 | 38350 Prime Suspects | 1-5-0 | 25.3 | 25.3 | 11.3 | 2.4 | 27.8 | 58.2 | 1.2 | -0.2 |
+| 9 | 6545 Assumption Knights | 3-3-0 | 22.2 | 22.2 | 11.8 | -5.7 | 16.6 | 72.5 | 3.1 | -0.1 |
+| 10 | 10082 Mechanicats | 2-4-0 | 20.4 | 20.4 | 6.8 | -5.2 | 15.2 | 72.7 | 2.1 | -0.1 |
+| 11 | 36461 πranhas | 2-4-0 | 16.9 | 16.9 | 21.6 | 1.6 | 18.5 | 66.2 | 2.2 | -0.2 |
+| 12 | 24296 TopBot | 2-4-0 | 11.3 | 11.3 | -0.7 | 3.0 | 14.3 | 51.3 | 1.7 | +0.3 |
 
-Def: with this schedule, defense can't be told apart from offense (e.g. every match includes every team), so treat it as noise.
+Def: differences between teams are consistent with random match-to-match variation (p = 0.54); treat them as noise.
 
 ## Schedule difficulty (hardest first)
 
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
-| 1 | 6545 Assumption Knights | 0.0 | 0.0 | 0% |
-| 2 | 10139 Glitch Mob | 0.0 | 0.0 | 0% |
-| 3 | 25656 Pioneer Robotics | 0.0 | 0.0 | 0% |
-| 4 | 36461 πranhas | 0.0 | 0.0 | 0% |
-| 5 | 38350 Prime Suspects | 33.5 | 102.0 | 16% |
-| 6 | 6093 Deviation From The Norm | 33.5 | 102.0 | 16% |
-| 7 | 10082 Mechanicats | 25.0 | 56.0 | 54% |
-| 8 | 8672 UBett | 25.0 | 56.0 | 54% |
-| 9 | 24296 TopBot | 28.0 | 50.0 | 64% |
-| 10 | 7196 Everything That's Radic… | 28.0 | 50.0 | 64% |
-| 11 | 31541 Handle with Care | 51.0 | 67.0 | 70% |
-| 12 | 6603 Guild of Gears | 51.0 | 67.0 | 70% |
+| 1 | 6603 Guild of Gears | 20.6 | 91.6 | 31% |
+| 2 | 38350 Prime Suspects | 32.8 | 82.1 | 34% |
+| 3 | 10139 Glitch Mob | 49.8 | 91.5 | 36% |
+| 4 | 25656 Pioneer Robotics | 27.9 | 71.5 | 43% |
+| 5 | 10082 Mechanicats | 52.2 | 85.9 | 46% |
+| 6 | 24296 TopBot | 40.0 | 77.5 | 49% |
+| 7 | 7196 Everything That's Radic… | 21.4 | 67.2 | 52% |
+| 8 | 36461 πranhas | 49.3 | 67.4 | 53% |
+| 9 | 31541 Handle with Care | 41.1 | 76.3 | 56% |
+| 10 | 8672 UBett | 41.2 | 74.7 | 58% |
+| 11 | 6545 Assumption Knights | 50.3 | 69.0 | 60% |
+| 12 | 6093 Deviation From The Norm | 37.7 | 73.8 | 63% |
 
 ## Glossary
 

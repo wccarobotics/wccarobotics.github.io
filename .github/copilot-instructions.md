@@ -63,7 +63,9 @@ does not.
   8 events at a time and caches the API data of events that ended over a week ago in
   `.scratch/ftc-api-cache/` (a run takes under a minute); `--refresh` refetches everything.
   Events that aren't on FTC Events (unofficial scrimmages) can be added to
-  `tools/ftc-stats/unofficial-events.json` with results read off their livestream.
+  `tools/ftc-stats/unofficial-events.json` with results read off their livestream. An entry
+  marked `"official": true` does the same for an event on FTC Events whose qualification results
+  aren't in the API.
 - `tools/ftc-stats/match-ends/` — stream times when each qual ended, per event, confirmed from the
   on-screen timer and saved by the `ftc-hive-tip-check` skill so they don't have to be found again.
 - FTC API gotchas: in `matches`, `score{Color}Foul` is foul points that alliance *committed*

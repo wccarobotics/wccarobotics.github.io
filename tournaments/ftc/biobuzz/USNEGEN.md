@@ -24,7 +24,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 26 qualificati
 |---:|---|---:|---:|---:|---:|---:|---:|
 | 1 | 16010 Astra Machina | 6-0-0 | 5.67 | 168.8 | 100% | 83% | 83% |
 | 2 | 20077 The Indubitables | 5-1-0 | 3.33 | 92.7 | 17% | 67% | 0% |
-| 3 | 39350 Butler County 4-H | 4-2-0 | 3.00 | 55.5 | 83% | 17% | 0% |
+| 3 | 39350 Accidentally Brilliant | 4-2-0 | 3.00 | 55.5 | 83% | 17% | 0% |
 | 4 | 26842 NUCOR BOMB SQUAD | 4-2-0 | 3.00 | 49.0 | 83% | 17% | 0% |
 | 5 | 23814 NUCOR CHANNEL CATS | 3-3-0 | 2.83 | 74.8 | 100% | 17% | 17% |
 | 6 | 33889 Homeschool Homies Quant… | 3-3-0 | 2.67 | 74.3 | 67% | 33% | 17% |
@@ -48,7 +48,7 @@ Computed rankings match the official rankings.
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | 16010 Astra Machina | 6-0-0 | 147.3 | 143.5 | 41.6 | -12.5 | 134.8 | 173.0 | 6.0 | 0.0 |
 | 2 | 20077 The Indubitables | 5-1-0 | 69.6 | 71.2 | 18.0 | -9.3 | 60.3 | 92.7 | 4.7 | +0.3 |
-| 3 | 39350 Butler County 4-H | 4-2-0 | 31.5 | 28.3 | 8.3 | 3.1 | 34.6 | 58.8 | 3.0 | +1.0 |
+| 3 | 39350 Accidentally Brilliant | 4-2-0 | 31.5 | 28.3 | 8.3 | 3.1 | 34.6 | 58.8 | 3.0 | +1.0 |
 | 4 | 32464 Homeschool Homies Horne… | 3-3-0 | 31.5 | 31.9 | 10.7 | -10.5 | 21.0 | 76.8 | 3.8 | -0.8 |
 | 5 | 17111 Untitled Robotics Team | 3-3-0 | 31.3 | 27.6 | 2.4 | -11.8 | 19.5 | 55.5 | 2.8 | +0.2 |
 | 6 | 33889 Homeschool Homies Quant… | 3-3-0 | 30.6 | 26.9 | 4.9 | 10.9 | 41.4 | 77.7 | 3.6 | -0.6 |
@@ -76,7 +76,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 4 | 17111 Untitled Robotics Team | 24.2 | 69.6 | 48% |
 | 5 | 37371 The Autonomous Cupcakes | 21.3 | 69.9 | 48% |
 | 6 | 12959 Electrogator Robotics | 20.6 | 67.5 | 49% |
-| 7 | 39350 Butler County 4-H | 27.3 | 74.3 | 50% |
+| 7 | 39350 Accidentally Brilliant | 27.3 | 74.3 | 50% |
 | 8 | 8824 N-Bots RoboStorm | 44.7 | 73.7 | 50% |
 | 9 | 37320 Fillmore County 4H STEA… | 25.1 | 65.9 | 52% |
 | 10 | 16010 Astra Machina | 20.3 | 48.2 | 52% |

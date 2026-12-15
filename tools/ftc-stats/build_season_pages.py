@@ -13,6 +13,8 @@ elsewhere (e.g. by searching YouTube) to season-videos.json next to this script.
 
 Unofficial events that aren't on FTC Events (scrimmages whose results were read off a livestream)
 go in unofficial-events.json; they're converted to API-format JSON and run through FtcStats.cs too.
+An entry marked "official" is an event that is on FTC Events but whose qualification results the API
+doesn't have; it replaces the API's row until the API posts qualification results of its own.
 """
 
 import argparse
@@ -165,11 +167,14 @@ def stats_page(season, event, played, teams, videos, season_year, unofficial=Non
 
     name = event["name"].strip()
     if unofficial:
-        links = []
+        official = unofficial.get("official")
+        links = [f"[Results on FTC Events](https://ftc-events.firstinspires.org/{season}/{event['code']})"] if official else []
         notes = "".join(f"{n}\n\n" for n in unofficial.get("notes", []))
         stats = stats.replace(
             "<small>Match data provided by the [FIRST Tech Challenge Events API](https://ftc-events.firstinspires.org/services/API).</small>",
-            "<small>Match data read from the event livestream.</small>")
+            "<small>Qualification results read from the event livestream; playoff results provided by the "
+            "[FIRST Tech Challenge Events API](https://ftc-events.firstinspires.org/services/API).</small>"
+            if official else "<small>Match data read from the event livestream.</small>")
     else:
         links = [f"[Results on FTC Events](https://ftc-events.firstinspires.org/{season}/{event['code']})"]
         notes = ""
@@ -255,8 +260,8 @@ def write_unofficial_api_files(season, code, ev):
     playoffs = [result(m, n, "PLAYOFF", m["description"], members[m["red"]], members[m["blue"]])
                 for n, m in enumerate(ev.get("playoffs", []), 1)]
 
-    event = {"code": code, "name": ev["name"], "city": ev["city"], "stateprov": "", "country": ev["country"],
-             "dateStart": f"{date}T00:00:00", "dateEnd": f"{date}T00:00:00"}
+    event = {"code": code, "name": ev["name"], "city": ev["city"], "stateprov": ev.get("stateprov", ""),
+             "country": ev["country"], "dateStart": f"{date}T00:00:00", "dateEnd": f"{date}T00:00:00"}
     for name, key, value in [("schedule", "schedule", schedule), ("matches", "matches", matches),
                              ("scores", "matchScores", scores), ("event", "events", [event]),
                              ("rankings", "rankings", rankings), ("playoff-matches", "matches", playoffs),
@@ -297,7 +302,7 @@ def index_page(rows, season_year, generated):
         # Events link to their stats page; practice-only events have none, so link the official results.
         link = f"./{r['code']}" if r["has_stats"] else f"https://ftc-events.firstinspires.org/{r['season']}/{r['code']}"
         winners = " / ".join(str(t) for t in (s or {}).get("winners") or []) or "—"
-        mark = " †" if r.get("unofficial") else ""
+        mark = " ‡" if r.get("from_stream") else " †" if r.get("unofficial") else ""
         lines.append(f"| {r['date']} | [{r['name']}]({link}){mark} | {r['location']} | {r['teams']} | {r['played']} | "
                      f"{level} | {winners} | {videos} |")
     lines += [
@@ -312,6 +317,8 @@ def index_page(rows, season_year, generated):
         "",
         "† Unofficial event that isn't on FTC Events; its results were read from the livestream.",
         "",
+        *(["‡ FTC Events doesn't have this event's qualification results, so they were read from the livestream.", ""]
+          if any(r.get("from_stream") for r in rows) else []),
         f"<small>Updated {generated:%B} {generated.day}, {generated.year}. Event and match data provided by the "
         "[FIRST Tech Challenge Events API](https://ftc-events.firstinspires.org/services/API).</small>",
         "",
@@ -338,6 +345,8 @@ def main():
     candidates = sorted(
         (e for e in events if e["typeName"] != "Kickoff" and e["dateStart"][:10] <= today.isoformat()),
         key=lambda e: (e["dateStart"], e["code"]), reverse=True)
+    unofficial = json.loads((TOOL_DIR / "unofficial-events.json").read_text(encoding="utf-8"))
+    from_stream = {code for code, ev in unofficial.items() if not code.startswith("_") and ev.get("official")}
 
     def process(event):
         cache = cached(event, args.refresh)
@@ -346,6 +355,11 @@ def main():
         if not all_played:
             return None
         quals = [m for m in all_played if m["tournamentLevel"] == "QUALIFICATION"]
+        if event["code"] in from_stream:
+            if not quals:
+                return None  # The qualification results read from the stream replace this row.
+            print(f"Warning: {event['code']} now has qualification results in the API; "
+                  "remove its entry from unofficial-events.json", file=sys.stderr)
         teams = len({t["teamNumber"] for m in all_played for t in m["teams"]})
         videos = event_videos(event, curated)
         row = dict(season=args.season, code=event["code"], name=event["name"].strip(), start=event["dateStart"],
@@ -368,18 +382,22 @@ def main():
     with ThreadPoolExecutor(WORKERS) as pool:
         rows = [row for row in pool.map(process, candidates) if row]
 
-    unofficial = json.loads((TOOL_DIR / "unofficial-events.json").read_text(encoding="utf-8"))
+    listed = {r["code"] for r in rows}
     for code, ev in unofficial.items():
-        if code.startswith("_") or ev["date"] > today.isoformat():
+        if code.startswith("_") or ev["date"] > today.isoformat() or code in listed:
             continue
+        official = bool(ev.get("official"))
         event = {"code": code, "name": ev["name"], "dateStart": ev["date"], "dateEnd": ev["date"],
-                 "city": ev["city"], "country": ev["country"], "stateprov": "", "liveStreamUrl": ev.get("video")}
+                 "city": ev["city"], "country": ev["country"], "stateprov": ev.get("stateprov", ""),
+                 "liveStreamUrl": ev.get("video")}
         videos = event_videos(event, curated)
         teams = len({t for m in ev["quals"] for t in m["red"] + m["blue"]})
-        row = dict(season=args.season, code=code, name=ev["name"], start=ev["date"], unofficial=True,
+        row = dict(season=args.season, code=code, name=ev["name"], start=ev["date"],
+                   unofficial=not official, from_stream=official,
                    date=short_date(ev["date"], ev["date"]), location=location(event),
                    teams=teams, played=len(ev["quals"]), videos=videos, has_stats=True)
-        print(f"{code}: unofficial, {len(ev['quals'])} quals, {teams} teams, {len(videos)} video(s)", file=sys.stderr)
+        print(f"{code}: {'quals from stream' if official else 'unofficial'}, {len(ev['quals'])} quals, "
+              f"{teams} teams, {len(videos)} video(s)", file=sys.stderr)
         row["summary"], page = stats_page(args.season, event, len(ev["quals"]), teams, videos, season_year, unofficial=ev)
         (out / f"{code}.md").write_text(page, encoding="utf-8", newline="\n")
         rows.append(row)

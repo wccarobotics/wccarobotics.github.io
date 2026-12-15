@@ -11,11 +11,159 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 
 | Date | Event | Location | Teams | Quals | Avg OPR | Top OPR | High score | Winners | Video |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
+| Dec 13 | [Hawking League Tournament](./USWAHALT) | Snoqualmie, WA | 26 | 33 | 37.5 | 163.0 | 222 | 23849 / 23305 | [Livestream](https://ftcwa.live/2027/hawking) |
+| Dec 13 | [Red Tornado Qualifier](./USPALAQ2) | Lancaster, PA | 23 | 29 | 34.7 | 117.7 | 174 | 16468 / 11792 | [Livestream](https://www.ftcpenn.org/streams) |
+| Dec 13 | [P2-8 Northeast League Meet](./USNJNEM6) | Oradell, NJ | 27 | 34 | 28.8 | 92.0 | 152 | — | — |
+| Dec 13 | [Cut the Red Wire FTC Team #6078 Scrimmage](./USNCAPN) | Apex, NC | 14 | 18 | 19.9 | 39.8 | 79 | — | — |
+| Dec 13 | [Pepin League Meet 3](./USMNPPM3) | Owatonna, MN | 13 | 17 | 28.7 | 53.7 | 105 | — | — |
+| Dec 13 | [New Brighton Sunday](./USMNNBQ2) | New Brighton, MN | 26 | 39 | 25.9 | 67.3 | 138 | 26530 / 31190 | — |
+| Dec 13 | [WNEU Qualifier 1](./USMASPQ1) | Springfield, MA | 18 | 27 | 42.2 | 147.9 | 219 | 18438 / 26413 | [Livestream](https://www.youtube.com/live/0puAhmwLpbk) |
+| Dec 13 | [Marietta-Wheeler Meet #3](./USGAMWM3) | Marietta, GA | 17 | 22 | 38.8 | 118.5 | 171 | — | [Livestream](https://www.youtube.com/live/45gwJBSuku4) |
+| Dec 13 | [Manassas Qualifier II](./USCHSMAQ2) | Manassas, VA | 36 | 45 | 29.8 | 91.7 | 131 | 13100 / 31071 | [Livestream](https://www.youtube.com/c/FIRSTChesapeake) |
+| Dec 13 | [Charlottesville Qualifier II](./USCHSCHQ2) | Charlottesville, VA | 35 | 44 | 29.1 | 57.8 | 110 | 18442 / 31944 | [Livestream](https://www.youtube.com/c/FIRSTChesapeake) |
+| Dec 13 | [SDFTC Xylocopa Meet 2](./USCASDSDMLM17) | Chula Vista, CA | 15 | 23 | 31.1 | 78.2 | 122 | — | — |
+| Dec 13 | [SDFTC Stenotritus Meet 2](./USCASDSDMLM11) | Chula Vista, CA | 14 | 21 | 38.3 | 117.2 | 174 | — | — |
+| Dec 13 | [SDFTC Osmia Meet 2](./USCASDSDMLM10) | Chula Vista, CA | 15 | 23 | 40.3 | 116.4 | 182 | — | — |
+| Dec 13 | [NorCal San Jose #4 QT](./USCANOSJQ4) | San Jose, CA | 15 | 19 | 30.1 | 81.4 | 142 | 30592 / 31263 | [Livestream](https://www.youtube.com/live/_95bQmMA3co) |
+| Dec 13 | [China Shanghai #4 Qualifier](./CNSHQ4) | Shanghai, China | 24 | 36 | 64.5 | 125.4 | 248 | 22406 / 19683 | — |
+| Dec 13 | [Elk Meet 2](./CAABEKM2) | Edmonton, AB | 11 | 17 | 35.0 | 103.2 | 180 | — | — |
+| Dec 12 | [Seven Rivers League Tournament Presented by Trane Technologies](./USWINOSLLT) | West Salem, WI | 25 | 32 | 28.1 | 50.3 | 121 | 31930 / 38142 | [Livestream](https://www.youtube.com/live/Vh5NklHvLUs) |
+| Dec 12 | [Jag-Wire Qualifier](./USWIGBQ) | Green Bay, WI | 24 | 30 | 36.6 | 123.0 | 182 | 20293 / 21737 | [Livestream](https://www.youtube.com/live/4QbwaoEyKO4) |
+| Dec 12 | [Wu League Tournament](./USWAWULT) | Bonney Lake, WA | 31 | 39 | 44.5 | 121.5 | 201 | 21229 / 35817 | [Livestream](https://www.youtube.com/live/o5qMvKiB7Hc) |
+| Dec 12 | [Watt League Tournament](./USWAWALT) | Olympia, WA | 28 | 35 | 29.8 | 64.2 | 130 | 11138 / 9876 | [Livestream](https://www.youtube.com/live/pm2NeNH-0wA) |
+| Dec 12 | [Curie League Tournament](./USWACULT) | Kennewick, WA | 23 | 29 | 37.9 | 107.6 | 208 | 36442 / 7935 | — |
+| Dec 12 | [Sleigh the Field Scrimmage](./USVTHIQ) | Hinesburg, VT | 12 | 15 | 20.7 | 47.6 | 97 | 5741 / 31126 | — |
+| Dec 12 | [Lubbock-B League Meet #2](./USTXWPLBM2) | Lubbock, TX | 28 | 35 | 22.6 | 105.7 | 155 | — | — |
+| Dec 12 | [Edison Qualifier](./USTXSOHAQ) | Harlingen, TX | 38 | 48 | 20.6 | 74.8 | 100 | 12305 / 12393 | — |
+| Dec 12 | [NTX Fall Qualifier #5b](./USTXNOPTQ2) | Plano, Texas, TX | 33 | 42 | 25.6 | 109.2 | 167 | 25576 / 30201 | [Livestream](https://www.youtube.com/live/f5GLsJegRFE) |
+| Dec 12 | [NTX Fall Qualifier #5a](./USTXNOPTQ1) | Plano, Texas, TX | 27 | 34 | 32.2 | 129.1 | 181 | 37624 / 21514 | [Livestream](https://www.youtube.com/live/B0q0FaUV8Pw) |
+| Dec 12 | [NTX U-League Meet #2 PM Session](./USTXNONUPMM2) | Dallas, Texas, TX | 22 | 33 | 19.7 | 63.3 | 106 | — | [Livestream](https://www.youtube.com/live/naMME7l_--Q) |
+| Dec 12 | [NTX U-League Meet #2 AM Session](./USTXNONUAMM2) | Dallas, Texas, TX | 17 | 26 | 39.0 | 111.6 | 203 | — | [Livestream](https://www.youtube.com/live/naMME7l_--Q) |
+| Dec 12 | [Neil Armstrong Meet 2](./USTXHONAM2) | The Woodlands, TX | 16 | 20 | 19.4 | 39.4 | 87 | — | — |
+| Dec 12 | [Mary Jackson Meet 2](./USTXHOMJM2) | Houston, TX | 15 | 19 | 20.2 | 46.1 | 76 | — | — |
+| Dec 12 | [Katherine Johnson Meet 2](./USTXHOKJM2) | Houston, TX | 18 | 23 | 23.3 | 74.8 | 150 | — | — |
+| Dec 12 | [JPL Meet 1](./USTXHOJPM1) | Nacogdoches, TX | 11 | 17 | 24.0 | 73.5 | 145 | — | — |
+| Dec 12 | [Johnson Meet 2](./USTXHOJM2) | Houston, TX | 19 | 24 | 21.1 | 52.0 | 100 | — | — |
+| Dec 12 | [CTX North San Antonio League Meet 2](./USTXCENSM2) | San Antonio, TX | 16 | 20 | 32.2 | 105.4 | 184 | — | [Livestream part 1](https://www.youtube.com/live/a0QN_4V1dg4) · [Livestream part 2](https://www.youtube.com/live/zm8ia6pKUTg) |
+| Dec 12 | [CTX HSI Lobos League Meet 2](./USTXCEHLM2) | San Antonio, TX | 21 | 32 | 18.6 | 51.7 | 100 | — | — |
+| Dec 12 | [CTX Hill Country League Meet 2](./USTXCEHCM2) | San Antonio, TX | 17 | 22 | 22.3 | 87.2 | 140 | — | [Livestream](https://www.youtube.com/live/zm8ia6pKUTg) |
+| Dec 12 | [CTX GEMS Emerald League Meet 3](./USTXCEGEM3) | Austin, TX | 16 | 20 | 30.2 | 92.7 | 190 | — | [Livestream](https://www.youtube.com/live/fW-32rnyskQ) |
+| Dec 12 | [CTX GEMS Diamond League Meet 3](./USTXCEGDM3) | Austin, TX | 15 | 19 | 32.9 | 63.4 | 146 | — | [Livestream](https://www.youtube.com/live/JVG3NSCIj_0) |
+| Dec 12 | [CTX CARL League Meet 2](./USTXCECAM2) | Cedar Park, TX | 16 | 24 | 43.5 | 174.0 | 248 | — | — |
+| Dec 12 | [CTX Blackjack Hearts League Meet 2](./USTXCEBHM2) | Austin, TX | 14 | 21 | 36.3 | 78.7 | 129 | — | — |
+| Dec 12 | [CTX Blackjack Clubs League Meet 2](./USTXCEBCM2) | Austin, TX | 14 | 21 | 31.2 | 74.7 | 123 | — | — |
+| Dec 12 | [Lancaster Area Qualifier](./USPALAQ1) | Lancaster, PA | 24 | 30 | 37.1 | 150.3 | 197 | 18603 / 7244 | [Livestream](https://www.youtube.com/live/ocbh6cITD2c) |
+| Dec 12 | [Three Sisters League Meet 2](./USORTSM2) | Eugene, OR | 16 | 20 | 24.1 | 61.6 | 106 | — | — |
+| Dec 12 | [SOAR League Meet 2](./USORSOM2) | Roseburg, OR | 20 | 25 | 28.6 | 80.5 | 158 | — | [Livestream](https://www.youtube.com/live/sZv2bD9B20g) |
+| Dec 12 | [Silicon Forest League Meet 2](./USORSFM2) | Hillsboro, OR | 17 | 22 | 51.0 | 172.7 | 354 | — | [Livestream](https://www.youtube.com/live/B3KtFsVT51A) |
+| Dec 12 | [Iron Mountain League Meet 2](./USORIRM2) | Wilsonville, OR | 12 | 15 | 26.3 | 61.2 | 107 | — | [Livestream](https://www.youtube.com/live/b0FamghZ3u4) |
+| Dec 12–13 | [Syracuse University Qualifier](./USNYEXSYQ) | Syracuse, NY | 28 | 35 | 28.3 | 54.2 | 112 | 5356 / 5485 | [Livestream](https://excelsiorny.org/live) |
+| Dec 12 | [P2-7 Central League Meet](./USNJCENM4) | Piscataway Township, NJ | 30 | 38 | 31.8 | 92.1 | 144 | — | — |
+| Dec 12 | [PEA Scrimmage](./USNHEXN) | Exeter, NH | 14 | 21 | 29.2 | 107.9 | 143 | — | — |
+| Dec 12 | [Creighton Prep Scrimmage](./USNEOMN2) | Omaha, NE | 23 | 29 | 32.1 | 168.6 | 207 | — | [Livestream part 1](https://www.youtube.com/live/9ibwQ-NptVk) · [Livestream part 2](https://www.youtube.com/live/Se2vbGVwrIE) · [Livestream part 3](https://www.youtube.com/live/GjdU6Ad09Ss) |
+| Dec 12 | [NC 16-Team Scrimmage](./USNCGRN) | Greensboro, NC | 14 | 18 | 29.0 | 64.1 | 113 | — | — |
+| Dec 12 | [Kickapoo Meet #1 @ 10 AM](./USMOKSSWM3) | Springfield, MO | 9 | 14 | 17.4 | 22.3 | 50 | — | [Livestream](https://www.youtube.com/live/8dDcAubhBv4) |
+| Dec 12 | [South Tech Meet @ 8 AM](./USMOKSSTLSM3) |  St. Louis, MO | 11 | 17 | 25.8 | 80.1 | 147 | — | [Livestream](https://www.youtube.com/live/st6vi0mtvSU) |
+| Dec 12 | [Orchard Farm Meet #1 @ 10 AM](./USMOKSSTLNM3) | St Charles, MO | 5 | 8 | 13.6 | 20.9 | 56 | — | — |
+| Dec 12 | [Eureka Meet @ 1 PM](./USMOKSSTLMM5) | Eureka, MO | 10 | 15 | 27.8 | 75.9 | 147 | — | [Livestream](https://www.youtube.com/live/7xOALS2JqHQ) |
+| Dec 12 | [Eureka Meet @ 8 AM](./USMOKSSTLMM4) | Eureka, MO | 11 | 17 | 24.0 | 64.7 | 134 | — | [Livestream](https://www.youtube.com/live/UiwSZIHPX58) |
+| Dec 12 | [Holden Meet @ 10:30 AM](./USMOKSKCMM4) | Holden, MO | 12 | 18 | 27.5 | 54.1 | 89 | — | [Video](https://www.youtube.com/watch?v=_sVFawzJ_64) |
+| Dec 12 | [Holden Meet @ 8 AM](./USMOKSKCEM4) | Holden, MO | 10 | 15 | 30.6 | 100.7 | 155 | — | [Video](https://www.youtube.com/watch?v=jzE_6Y5GUdY) |
+| Dec 12 | [Holden Meet @ 1 PM](./USMOKSKCEM3) | Holden, MO | 11 | 17 | 32.3 | 101.0 | 147 | — | [Video](https://www.youtube.com/watch?v=-ld37wmMzrc) |
+| Dec 12 | [New Brighton Saturday](./USMNNBQ1) | New Brighton, MN | 25 | 38 | 26.1 | 69.6 | 121 | 7288 / 20032 | — |
+| Dec 12 | [Mille Lacs League Meet 3](./USMNMLM3) | Minneapolis, MN | 18 | 23 | 30.3 | 67.1 | 121 | — | — |
+| Dec 12 | [Andromeda Anomaly Scrimmage](https://ftc-events.firstinspires.org/2026/USMAAYN) | Ayer, MA | 7 | 4 practice | — | — | — | — | — |
+| Dec 12 | [Alexandria Qualifier](./USLAALQ) | Alexandria, LA | 11 | 17 | 23.1 | 42.9 | 87 | 9768 / 23264 | [Livestream](https://www.youtube.com/live/LdNa07jrhnc) |
+| Dec 12 | [U of L Speed School Meet](./USKYCENTM1) | Louisville, KY | 14 | 18 | 39.3 | 117.1 | 220 | — | — |
+| Dec 12 | [South Suburbs Meet 2](./USILSSM2) | Palos Heights, IL | 13 | 17 | 31.0 | 73.5 | 130 | — | [Livestream](https://www.youtube.com/live/5p1VCOXJONw) |
+| Dec 12 | [Central Meet 2 - Varna](./USILCIM8) | Varna, IL | 16 | 20 | 47.7 | 116.3 | 179 | — | — |
+| Dec 12 | [Central Meet 2 - Forsyth](./USILCIM3) | Forsyth, IL | 17 | 22 | 45.4 | 111.1 | 199 | — | [Livestream](https://www.youtube.com/live/9f9OqHI22XA) |
+| Dec 12 | [Chicago Meet 2 - Hancock](./USILCCM2) | Chicago, IL | 19 | 24 | 28.3 | 75.4 | 127 | — | [Livestream](https://www.youtube.com/live/x2gYa9k1QqE) |
+| Dec 12 | [Zinnia Tiffin](./USIAZINM6) | Tiffin, IA | 21 | 32 | 22.2 | 42.2 | 83 | — | — |
+| Dec 12 | [Winterberry Arlington](./USIAWINBM5) | Arlington, IA | 12 | 18 | 19.8 | 39.0 | 67 | — | — |
+| Dec 12 | [Sunflower Shenandoah December](./USIASUNM4) | Shenandoah, IA | 14 | 21 | 32.6 | 142.6 | 189 | — | [Livestream](https://www.youtube.com/live/gqQAYcu00Yo) |
+| Dec 12 | [Milkweed Dubuque #2](./USIAMILKM2) | Dubuque, IA | 20 | 30 | 34.7 | 114.7 | 182 | — | — |
+| Dec 12 | [Iris Mason City](./USIAIRISM5) | Mason City, IA | 23 | 35 | 24.4 | 57.0 | 119 | — | [Livestream](https://www.youtube.com/live/lBAdEsdgBVE) |
+| Dec 12 | [Thomas County Meet #3](./USGATM3) | Bainbridge, GA | 8 | 10 | 24.6 | 44.5 | 104 | — | — |
+| Dec 12 | [Thomas County Meet #2](./USGATM2) | Thomasville, GA | 8 | 10 | 22.6 | 50.5 | 83 | — | — |
+| Dec 12 | [Paulding-Dallas Meet #5](./USGAPDM5) | Dallas, GA | 13 | 17 | 30.2 | 65.2 | 105 | — | — |
+| Dec 12 | [Paulding-Dallas Meet #4](./USGAPDM4) | Dallas, GA | 13 | 17 | 27.9 | 78.0 | 113 | — | — |
+| Dec 12 | [North Georgia Meet #3](./USGANM3) | Gainesville, GA | 16 | 20 | 37.1 | 109.6 | 184 | — | — |
+| Dec 12 | [Douglasville-DCHS Meet #3](./USGADM3) | Douglasville, GA | 13 | 17 | 31.6 | 98.6 | 145 | — | — |
+| Dec 12 | [Atlanta-Marist League Tournament](./USGAATLLT) | Atlanta, GA | 18 | 23 | 34.4 | 90.1 | 171 | 19571 / 31978 | — |
+| Dec 12 | [South Florida Meet 2](./USFLSFM2) | Davie, FL | 30 | 38 | 28.6 | 122.2 | 176 | — | [Livestream](https://www.youtube.com/live/PKNthWIsIbE) |
+| Dec 12 | [ROBOT League Meet 3](./USFLROM3) | Lecanto, FL | 24 | 36 | 29.8 | 90.4 | 183 | — | [Livestream part 1](https://www.youtube.com/live/w1bAaQPUWy4) · [Livestream part 2](https://www.youtube.com/live/QTA_cGllpjg) |
+| Dec 12 | [Northeast Florida Meet 3](./USFLNEM3) | Jacksonville, FL | 32 | 40 | 31.9 | 77.5 | 131 | — | [Livestream](https://www.youtube.com/live/DAAx_PpPzCU) |
+| Dec 12 | [Gulf Coast Meet 2](./USFLGCM2) | Dunedin, FL | 30 | 45 | 24.8 | 89.2 | 146 | — | — |
+| Dec 12 | [Applied Forces Scrimmage](./USDEWIN) | Wilmington, DE | 14 | 21 | 20.8 | 60.0 | 118 | — | — |
+| Dec 12 | [East Grand Scrimmage](./USCOGRN) | Granby, CO | 6 | 9 | 13.3 | 22.1 | 46 | — | — |
+| Dec 12 | [Boulder Qualifier](./USCOBOQ) | Boulder, CO | 19 | 29 | 26.5 | 58.3 | 94 | 19541 / 36095 | [Livestream](https://www.youtube.com/live/N-8epx5Px1k) |
+| Dec 12 | [Manassas Qualifier I](./USCHSMAQ1) | Manassas, VA | 36 | 45 | 28.5 | 134.7 | 204 | 2818 / 226 | [Livestream](https://www.youtube.com/live/pkdDi5Litgc) |
+| Dec 12 | [Charlottesville Qualifier I](./USCHSCHQ1) | Charlottesville, VA | 36 | 45 | 22.8 | 79.9 | 121 | 8630 / 26394 | [Livestream](https://www.youtube.com/live/KxGoJurR8gI) |
+| Dec 12 | [SDFTC Megachile Meet 2](./USCASDSDMLM9) | Chula Vista, CA | 17 | 26 | 27.4 | 54.8 | 122 | — | — |
+| Dec 12 | [SDFTC Bombus Meet 2](./USCASDSDMLM8) | Chula Vista, CA | 17 | 26 | 27.0 | 65.3 | 121 | — | — |
+| Dec 12 | [SDFTC Apis Meet 2](./USCASDSDMLM7) | Chula Vista, CA | 17 | 26 | 26.1 | 44.4 | 94 | — | — |
+| Dec 12 | [NorCal San Jose #3 QT](./USCANOSJQ3) | San Jose, CA | 15 | 19 | 46.1 | 103.0 | 204 | 30618 / 38299 | — |
+| Dec 12 | [NorCal SB Meet 2](./USCANOSBM2) | Santa Clara, CA | 14 | 18 | 27.0 | 69.8 | 121 | — | — |
+| Dec 12 | [NorCal PN Meet 2](./USCANOPNM2) | Pacifica, CA | 16 | 20 | 33.9 | 80.3 | 126 | — | — |
+| Dec 12 | [NorCal NE Meet 2](./USCANONEM2) | Sacramento, CA | 16 | 24 | 23.9 | 52.5 | 94 | — | — |
+| Dec 12 | [SoCal - P - Scrimmage 3](./USCALALAS9) | Lancaster, CA | 9 | 12 | 22.9 | 36.6 | 72 | — | — |
+| Dec 12 | [SoCal - W - Scrimmage 2](./USCALALAS10) | Los Angeles, CA | 11 | 14 | 24.3 | 43.2 | 79 | — | — |
+| Dec 12 | [SoCal - H - Scrimmage 3](./USCALAESS4) | El Segundo, CA | 14 | 18 | 33.6 | 81.2 | 159 | — | [Livestream](https://www.youtube.com/live/Qu6_vkJj5Wo) |
+| Dec 12 | [SoCal - G - Scrimmage 3](./USCALACAS5) | Carson, CA | 12 | 15 | 39.5 | 79.5 | 145 | — | [Livestream](https://www.youtube.com/live/aN_bKETXubE) |
+| Dec 12 | [Quartz - Waddell Qualifier](./USAZWAQ) | Waddell, AZ | 20 | 25 | 24.7 | 71.6 | 128 | 35802 / 18420 | [Livestream](https://www.youtube.com/live/_p4K27DJROE) |
+| Dec 12 | [Diamondback - Tucson Qualifier](./USAZTUQ) | Tucson, AZ | 14 | 21 | 30.6 | 61.4 | 113 | 26670 / 14584 | [Livestream](https://www.youtube.com/live/349t6bC68Mo) |
+| Dec 12 | [Red Rock - Microchip Qualifier #1](./USAZCHQ1) | Chandler, AZ | 20 | 25 | 20.6 | 55.0 | 93 | 20775 / 35849 | [Livestream part 1](https://www.youtube.com/live/tbp2_9HA0ZE) · [Livestream part 2](https://www.youtube.com/live/0L42J2eXAvQ) |
+| Dec 12 | [Mountain Home Mayhem](./USARMHQ) | Mountain Home, AR | 7 | 11 | 46.2 | 70.8 | 146 | 92 / 7209 | [Livestream](https://www.youtube.com/live/RGkd66STZE4) |
+| Dec 12 | [NCT Qualifier](./USALHUQ) | Owens Cross Roads, AL | 17 | 22 | 32.7 | 118.6 | 167 | 12611 / 11542 | [Livestream](https://www.youtube.com/live/casTtu_8D2w) |
+| Dec 12 | [Southcentral League Meet 2](./USAKAKM4) | Anchorage, AK | 19 | 24 | 28.2 | 56.7 | 127 | — | — |
+| Dec 12 | [Southcentral League Meet 3](./USAKAKM3) | Anchorage, AK | 18 | 23 | 31.4 | 68.5 | 112 | — | — |
+| Dec 12 | [Kyiv Scrimmage 2](./UAKYN2) | Kyiv, Ukraine | 4 | 5 | 31.8 | 39.2 | 79 | — | — |
+| Dec 12 | [Eastern Frost Arena](./ROPLM5) | Bucuresti, Romania | 14 | 21 | 85.1 | 138.3 | 264 | — | [Livestream part 1](https://www.youtube.com/live/_dgIUwPsWmE) · [Livestream part 2](https://www.youtube.com/live/We4woAcGKC0) |
+| Dec 12 | [Retro Reboot League Meet](./ROMDM1) | Timișoara, Romania | 17 | 26 | 63.8 | 147.2 | 267 | — | — |
+| Dec 12 | [4 STARS make BUZZ](./ROB1M3) | Pitesti, Romania | 13 | 20 | 70.8 | 140.5 | 326 | — | [Livestream](https://www.youtube.com/live/Nq2u0JVoPWM) |
+| Dec 12 | [Qualifier Veghel](./NLVEQ) | Veghel, Netherlands | 13 | 20 | 30.6 | 135.2 | 221 | 23417 / 16785 | [Livestream](https://www.youtube.com/live/vlya2ME1UG8) |
+| Dec 12 | [Aktobe Palantyr FIRST Regional](./KZAKQ1) | Aktobe, Kazakhstan | 29 | 37 | 31.4 | 141.5 | 180 | 21062 / 25528 | — |
+| Dec 12 | [Karácsonyi scrimmage](./HUDEN1) | Debrecen, Hungary | 4 | 6 | 29.4 | 44.0 | 64 | — | — |
+| Dec 12 | [China Shanghai #3 Qualifier](./CNSHQ3) | Shanghai, China | 23 | 35 | 57.8 | 123.5 | 247 | 24255 / 25720 | — |
+| Dec 12 | [Kingston Qualifier](./CAONKIQ) | Kingston, ON | 23 | 29 | 28.5 | 59.2 | 133 | 19446 / 19532 | [Livestream](https://www.youtube.com/live/gM-jPiyh5s0) |
+| Dec 12 | [Bolton Qualifier](./CAONBOQ) | Bolton, ON | 31 | 47 | 32.0 | 83.3 | 151 | 32343 / 22242 | [Livestream](https://www.youtube.com/live/ZUDQkX_80q0) |
+| Dec 12 | [Esquimalt Qualifier](./CABCVIQ1) | Victoria, BC | 18 | 23 | 25.1 | 54.6 | 100 | 16353 / 20025 | [Livestream](https://www.youtube.com/live/5eN_6o5udxQ) |
+| Dec 12 | [Wolverine Meet 2](./CAABWVM2) | Calgary, AB | 11 | 17 | 23.0 | 39.0 | 94 | — | — |
+| Dec 12 | [Wolf Pack Scrimmage](./CAABCAN) | Calgary, AB | 10 | 13 | 13.5 | 28.2 | 57 | — | — |
+| Dec 12 | [Bison Meet 2](./CAABBIM2) | Edmonton, AB | 13 | 20 | 29.3 | 46.8 | 113 | — | — |
+| Dec 11–12 | [Central Ohio Olentangy Qualifier](./USOHPOQ) | Powell, OH | 16 | 24 | 31.6 | 54.9 | 98 | 27125 / 22483 | [Livestream](https://www.youtube.com/live/LiLPEfJeV-M) |
+| Dec 11–12 | [Dayton Qualifier](./USOHCEQ) | Centerville, OH | 24 | 30 | 30.5 | 127.5 | 187 | 23435 / 32896 | — |
+| Dec 11–12 | [Alamogordo Qualifier](./USNMALQ) | Alamogordo, NM | 14 | 18 | 23.3 | 57.3 | 92 | 16265 / 37458 | [Livestream](https://www.youtube.com/live/F7UHay1RZVg) |
+| Dec 11–12 | [Scott County Qualifier](./USMSMOQ) | Morton, MS | 12 | 15 | 28.5 | 47.8 | 113 | 14627 / 6556 | — |
+| Dec 11–13 | [Michigan - FiM Championship SE - Woodie Flowers Division](./USMISECMPWF) | Howell, MI | 36 | 72 | 71.6 | 126.4 | 243 | 24253 / 13684 | [Day 1 livestream](https://www.youtube.com/live/_T8k0-NZXe8) · [Day 2 livestream](https://www.youtube.com/live/KCJcjR78468) |
+| Dec 11–13 | [Michigan - FiM Championship SE - Marie Curie Division](./USMISECMPMC) | Howell, MI | 36 | 72 | 70.8 | 136.8 | 272 | 10016 / 10644 | [Day 1 livestream](https://www.youtube.com/live/54EtO5LzLLU) · [Day 2 livestream](https://www.youtube.com/live/bwBx3tYSg_I) |
+| Dec 11–13 | [Michigan - FiM Championship SE](https://ftc-events.firstinspires.org/2026/USMISECMP) | Howell, MI | 4 | 3 practice | — | — | — | — | — |
+| Dec 11–12 | [Treasure Valley Qualifying Event](./USIDMEQ) | Meridian, ID | 11 | 17 | 31.7 | 66.6 | 119 | 5026 / 13003 | — |
+| Dec 11–12 | [Regional Jalisco — Guadalajara](./MXGUQ) | Guadalajara, Mexico | 23 | 29 | 28.9 | 81.4 | 186 | 30311 / 23758 | — |
+| Dec 11–12 | [Regional Coahuila — Torreón](./MXCOQ) | Coahuila, Mexico | 21 | 27 | 44.1 | 110.4 | 174 | 15600 / 17755 | — |
+| Dec 11 | [Sutton Scrimmage](https://ftc-events.firstinspires.org/2026/GBSUN) | Sutton, United Kingdom | 5 | 2 practice | — | — | — | — | [Livestream](https://www.youtube.com/live/2gWdoJge5Ak) |
+| Dec 11 | [Beaver Meet 2](./CAABBVM2) | Calgary, AB | 12 | 18 | 26.4 | 82.0 | 124 | — | — |
+| Dec 11–12 | [Seletiva Regional FIRST Tech Challenge - São Paulo](./BRJUQ) | Jundiaí, Brazil | 12 | 18 | 39.6 | 76.4 | 144 | 26456 / 31888 | — |
+| Dec 10 | [CTX HoT League Meet 3](./USTXCEWAM3) | Waco, TX | 19 | 29 | 23.9 | 57.2 | 127 | — | — |
+| Dec 10 | [Columbia Basin League Scrimmage](./USORPEN) | Pendleton, OR | 20 | 22 | 13.7 | 40.8 | 65 | — | — |
+| Dec 10–12 | [Michigan - FiM Championship NW - Woodie Flowers Division](./USMINWCMPWF) | Midland, MI | 36 | 72 | 56.3 | 126.8 | 269 | 10255 / 5957 | [Day 1 livestream](https://www.youtube.com/live/_XkipkJ4F9A) · [Day 2 livestream](https://www.youtube.com/live/EqupN_0hpRo) |
+| Dec 10–12 | [Michigan - FiM Championship NW - Marie Curie Division](./USMINWCMPMC) | Midland, MI | 36 | 72 | 58.0 | 131.2 | 202 | 10653 / 15104 | [Day 1 livestream](https://www.youtube.com/live/4L5qX1V4OYk) · [Day 2 livestream](https://www.youtube.com/live/OHbduK2NWVw) |
+| Dec 10–12 | [Michigan - FiM Championship NW](https://ftc-events.firstinspires.org/2026/USMINWCMP) | Midland, MI | 4 | 2 practice | — | — | — | — | [Livestream](https://www.youtube.com/live/OHbduK2NWVw) |
+| Dec 10 | [Zinnia Williamsburg](./USIAZINM5) | Williamsburg, IA | 13 | 20 | 24.1 | 51.1 | 87 | — | — |
+| Dec 10 | [Hawaii Scrimmage](./USHIHON) | Honolulu, HI | 11 | 14 | 34.9 | 64.5 | 118 | — | — |
+| Dec 10 | [Orlando Robotics Meet 2C](./USFLORM2C) | Altamonte Springs, FL | 12 | 15 | 31.9 | 64.8 | 127 | — | — |
+| Dec 10–12 | [Seletiva Regional FIRST Tech Challenge  - Bahia](./BRSAQ) | Salvador, Brazil | 8 | 12 | 42.6 | 112.9 | 191 | 16049 / 16052 | [Day 1 livestream](https://www.youtube.com/live/TljGw_fz82M) · [Day 2 livestream](https://www.youtube.com/live/LuvoXMhO_44) |
+| Dec 9 | [Lavender Vets Memorial](./USIALAVM6) | Cedar Rapids, IA | 16 | 20 | 22.9 | 57.2 | 94 | — | [Livestream](https://www.youtube.com/live/b8zktqVvfug) |
+| Dec 9–11 | [Thailand Championship](./THCMP) | Chiang Mai, Thailand | 25 | 38 | 57.7 | 164.7 | 285 | 28191 / 24070 | [Livestream](https://www.youtube.com/live/c7jQBXWGOm0) |
+| Dec 9–10 | [Regional CDMX — Colegio Hebreo Maguen David](./MXCUQ) | Cuajimalpa, Mexico | 11 | 17 | 30.8 | 54.0 | 107 | 6584 / 37700 | — |
+| Dec 8 | [Orlando Robotics Meet 2B](./USFLORM2B) | Winter Park, FL | 13 | 17 | 29.7 | 124.2 | 160 | — | — |
+| Dec 7–8 | [Seletiva Regional FIRST Tech Challenge - Santa Catarina](./BRSSQ) | São Bento do Sul, Brazil | 16 | 24 | 45.1 | 102.7 | 163 | 24557 / 23069 | — |
 | Dec 6 | [West Virginia FTC Scrimmage](./USWVFAN) | Fairmont, WV | 8 | 12 | 59.1 | 127.4 | 244 | — | — |
 | Dec 6 | [Pasteur League Tournament](./USWAPALT1) | Mill Creek, WA | 27 | 34 | 40.2 | 131.9 | 191 | 16750 / 14343 | [Livestream](https://www.youtube.com/live/pTTtFlzkymI) |
 | Dec 6 | [NEOH League Meet 3](./USOHNEOHM3) | Mayfield Heights, OH | 16 | 20 | 32.4 | 73.7 | 121 | — | [Livestream](https://www.youtube.com/live/x4yjSbx2yQE) |
 | Dec 6 | [NYC Qualifier 4](./USNYNYBRQ4) | Brooklyn, NY | 30 | 38 | 26.7 | 101.2 | 153 | 17253 / 8721 | [Livestream part 1](https://www.youtube.com/live/Vl0Fy86IOdA) · [Livestream part 2](https://www.youtube.com/live/nDRN8TuOS3w) |
-| Dec 6 | [P2-6 Northern League Meet](./USNJNOM4) | Scotch Plains, NJ | 28 | 35 | 32.7 | 89.5 | 146 | — | — |
+| Dec 6 | [P2-6 Northern League Meet](./USNJNOM4) | Scotch Plains, NJ | 28 | 35 | 32.7 | 85.8 | 146 | — | — |
 | Dec 6 | [Maple Grove Sunday](./USMNMGQ2) | Maple Grove, MN | 26 | 39 | 34.7 | 79.4 | 148 | 37032 / 22110 | — |
 | Dec 6 | [Westfield 2 QT](./USINWEQ2) | Westfield, IN | 24 | 30 | 29.1 | 57.8 | 143 | 22331 / 35818 | [Livestream part 1 (Twitch)](https://www.twitch.tv/videos/2951071092) · [Livestream part 2 (Twitch)](https://www.twitch.tv/videos/2951340440) |
 | Dec 6 | [Washington DC Qualifier II](./USCHSWAQ2) | Washington, DC | 24 | 30 | 29.2 | 46.1 | 119 | 32034 / 13270 | [Livestream](https://www.youtube.com/live/PR88vDYGTLs) |
@@ -34,7 +182,7 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 | Dec 5 | [Beehive Qualifier](./USUTSAQ) | Sandy, UT | 22 | 28 | 26.5 | 57.6 | 107 | 5026 / 33748 | [Livestream](https://www.youtube.com/live/cqFq4RJTydw) |
 | Dec 5 | [Odessa League Meet #2](./USTXWPODM2) | Odessa, TX | 12 | 15 | 18.5 | 32.9 | 63 | — | — |
 | Dec 5 | [Lubbock-A League Meet #2](./USTXWPLAM2) | Lubbock, TX | 20 | 25 | 22.8 | 45.7 | 102 | — | — |
-| Dec 5 | [El Paso League Meet #2](./USTXWPEPM2) | El Paso, TX | 19 | 24 | 22.1 | 49.2 | 77 | — | — |
+| Dec 5 | [El Paso League Meet #2](./USTXWPEPM2) | El Paso, TX | 19 | 24 | 22.1 | 49.2 | 77 | — | [Livestream](https://www.youtube.com/live/cjjCK7zitEk) |
 | Dec 5 | [Amarillo League Meet #2](./USTXWPAMM2) | Amarillo, TX | 25 | 32 | 25.1 | 59.1 | 111 | — | — |
 | Dec 5 | [NTX Fall Qualifier #4](./USTXNOWTQ1) | Wylie, Texas, TX | 37 | 47 | 25.1 | 189.9 | 242 | 18270 / 17294 | [Livestream](https://www.youtube.com/live/qhENs2pfW_s) |
 | Dec 5 | [NTX I-League Meet #2](./USTXNONIM3) | Plano, Texas, TX | 21 | 32 | 39.8 | 154.9 | 278 | — | [Livestream](https://www.youtube.com/live/IdA9itJjbZI) |
@@ -53,6 +201,7 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 | Dec 5 | [Herrington League Meet 3](./USOKOKHGM3) | Tulsa, OK | 11 | 17 | 35.0 | 171.7 | 258 | — | [Livestream](https://www.youtube.com/live/Sga03CdoCBE) |
 | Dec 5 | [Hadfield League Meet 3](./USOKOKHFM3) | Okarche, OK | 14 | 21 | 32.2 | 72.9 | 137 | — | [Livestream](https://www.youtube.com/live/hyS95CVg8e8) |
 | Dec 5 | [DaVinci League Meet 3](./USOKOKDVM3) | TBD, OK | 9 | 14 | 37.1 | 76.5 | 129 | — | [Livestream](https://www.youtube.com/live/CaUAPVClt84) |
+| Dec 5 | [Carver League Meet 3](./USOKOKCRM3) | Mustang, OK | 17 | 26 | 35.4 | 128.3 | 190 | — | [Livestream](https://www.youtube.com/live/X2gM3p-I4V0) |
 | Dec 5 | [Central Ohio League Meet 3](./USOHCOHM3) | Columbus, OH | 13 | 20 | 34.6 | 140.2 | 186 | — | [Livestream](https://www.youtube.com/live/E-ZAtix4IL4) |
 | Dec 5 | [NYC Qualifier 3](./USNYNYBRQ1) | Brooklyn, NY | 27 | 34 | 30.0 | 59.8 | 131 | 4174 / 9372 | [Livestream](https://www.youtube.com/live/LHEXGNpnlQA) |
 | Dec 5 | [Southern League Meet # 4S](./USNVSNM4) | Las Vegas, NV | 15 | 19 | 33.6 | 95.2 | 142 | — | — |
@@ -84,7 +233,8 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 | Dec 5 | [Chicago Meet 2 - Harper 1](./USILCCM2H1) | Chicago, IL | 14 | 18 | 25.1 | 40.7 | 79 | — | — |
 | Dec 5 | [Zinnia Iowa City Johnson Cty](./USIAZINM4) | Iowa City, IA | 15 | 23 | 20.2 | 32.3 | 69 | — | — |
 | Dec 5 | [Sunflower Lenox](./USIASUNM3) | Lenox, IA | 16 | 20 | 32.6 | 146.0 | 195 | — | [Livestream](https://www.youtube.com/live/eNx4fAEHIR4) |
-| Dec 5 | [Milkweed Pleasant Valley](./USIAMILKM6) | Bettendorf, IA | 8 | 2 | 34.4\* | 51.0\* | 102 | — | [Livestream](https://www.youtube.com/live/a4HhqflW08c) |
+| Dec 5 | [Milkweed Pleasant Valley](./USIAMILKM6) | Bettendorf, IA | 12 | 18 | 38.7 | 114.2 | 182 | — | [Livestream](https://www.youtube.com/live/a4HhqflW08c) |
+| Dec 5 | [Lavender Taft](./USIALAVM7) | Cedar Rapids, IA | 16 | 20 | 31.5 | 100.9 | 140 | — | [Livestream](https://www.youtube.com/live/0rOAuSyQDqE) |
 | Dec 5 | [Iris Ames](./USIAIRISM1) | Ames, IA | 19 | 29 | 24.8 | 93.8 | 168 | — | [Livestream](https://www.youtube.com/live/5goVTo-F-jI) |
 | Dec 5 | [Daisy Pella](./USIADAIM3) | Pella, IA | 25 | 38 | 39.4 | 103.7 | 167 | — | [Livestream](https://www.youtube.com/live/Z-dPwF7Cz9c) |
 | Dec 5 | [Coneflower Hull](./USIACONEM5) | Hull, IA | 12 | 18 | 38.2 | 98.6 | 181 | — | [Livestream](https://www.youtube.com/live/h8blk3b_9Vs) |
@@ -118,7 +268,7 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 | Dec 5 | [Notre-Dame-de-Lourdes Scrimmage](./CAQCLON) | Longueuil, QC | 9 | 14 | 26.0 | 48.2 | 97 | 36077 / 20278 | — |
 | Dec 5 | [St. Catharines Qualifier](./CAONSCQ) | St. Catharines, ON | 24 | 30 | 30.1 | 82.0 | 143 | 18433 / 16417 | [Livestream](https://www.youtube.com/live/LNzbY1C_wD0) |
 | Dec 5 | [Ottawa Qualifier](./CAONKAQ) | Kanata, ON | 34 | 43 | 22.7 | 103.1 | 161 | 24760 / 37253 | [Livestream](https://www.youtube.com/live/Xm6eMF2ESp8) |
-| Dec 5–6 | [Newfoundland and Labrador Championship](./CANLCMP) | St. John's, NL | 11 | 14 | 16.7 | 22.9 | 48 | 38194 / 32049 | — |
+| Dec 5–6 | [Newfoundland and Labrador Championship](./CANLCMP) | St. John's, NL | 11 | 14 | 16.7 | 22.9 | 48 | 38774 / 32293 | — |
 | Dec 5 | [L.A. Matheson Qualifier](./CABCSUQ) | Surrey, BC | 20 | 25 | 43.5 | 100.9 | 179 | 26908 / 16205 | [Livestream](https://www.youtube.com/live/4XMtR_aMA74) |
 | Dec 5 | [Rattlesnake Meet 2](./CAABRSM2) | Foothills, AB | 11 | 17 | 35.5 | 68.1 | 140 | — | — |
 | Dec 5 | [Coyote Meet 2](./CAABCYM2) | Lacombe, AB | 13 | 20 | 30.9 | 44.6 | 89 | — | — |
@@ -573,4 +723,4 @@ See also [hive tip scoring errors](./missed-tips): matches where the official hi
 
 † Unofficial event that isn't on FTC Events; its results were read from the livestream.
 
-<small>Updated December 7, 2026. Event and match data provided by the [FIRST Tech Challenge Events API](https://ftc-events.firstinspires.org/services/API).</small>
+<small>Updated December 15, 2026. Event and match data provided by the [FIRST Tech Challenge Events API](https://ftc-events.firstinspires.org/services/API).</small>

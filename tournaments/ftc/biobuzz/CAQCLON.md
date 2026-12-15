@@ -25,7 +25,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 14 qualificati
 | 1 | 21755 Les Algorithmes | 5-1-0 | 3.00 | 54.7 | 50% | 0% | 0% |
 | 2 | 34057 Alpha Lab | 5-1-0 | 2.83 | 62.5 | 33% | 0% | 0% |
 | 3 | 36077 Supernova | 4-2-0 | 2.50 | 72.3 | 33% | 17% | 0% |
-| 4 | 22838 Alpha Lab Omega | 4-2-0 | 2.50 | 53.8 | 33% | 17% | 0% |
+| 4 | 22838 Alpha Prime | 4-2-0 | 2.50 | 53.8 | 33% | 17% | 0% |
 | 5 | 28333 Alpha Lab | 3-3-0 | 2.00 | 46.7 | 50% | 0% | 0% |
 | 6 | 20278 Neurobots #1 | 2-4-0 | 1.67 | 46.8 | 67% | 0% | 0% |
 | 7 | 27640 Fossilized Functions | 1-5-0 | 1.00 | 35.5 | 50% | 0% | 0% |
@@ -40,7 +40,7 @@ Computed rankings match the official rankings.
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | 36077 Supernova | 4-2-0 | 48.2 | 46.8 | 2.0 | -0.1 | 48.1 | 75.7 | 5.1 | -1.1 |
 | 2 | 34057 Alpha Lab | 5-1-0 | 40.4 | 36.9 | 11.6 | 9.7 | 50.2 | 65.8 | 4.6 | +0.4 |
-| 3 | 22838 Alpha Lab Omega | 4-2-0 | 32.6 | 30.2 | 3.0 | 1.7 | 34.3 | 57.2 | 3.9 | +0.1 |
+| 3 | 22838 Alpha Prime | 4-2-0 | 32.6 | 30.2 | 3.0 | 1.7 | 34.3 | 57.2 | 3.9 | +0.1 |
 | 4 | 28333 Alpha Lab | 3-3-0 | 27.5 | 24.5 | 6.8 | 0.4 | 27.8 | 50.8 | 2.2 | +0.8 |
 | 5 | 21755 Les Algorithmes | 5-1-0 | 26.4 | 28.2 | 5.9 | 6.8 | 33.3 | 54.7 | 3.5 | +1.5 |
 | 6 | 27640 Fossilized Functions | 1-5-0 | 19.6 | 13.9 | 1.0 | -3.7 | 15.9 | 42.2 | 1.6 | -0.6 |
@@ -62,7 +62,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 6 | 36077 Supernova | 27.4 | 49.9 | 56% |
 | 7 | 20278 Neurobots #1 | 28.8 | 52.5 | 56% |
 | 8 | 21755 Les Algorithmes | 28.2 | 51.6 | 58% |
-| 9 | 22838 Alpha Lab Omega | 24.6 | 48.9 | 61% |
+| 9 | 22838 Alpha Prime | 24.6 | 48.9 | 61% |
 
 ## Playoffs
 
@@ -72,7 +72,7 @@ Def: differences between teams are consistent with random match-to-match variati
 
 | Alliance | Captain | 1st pick | Record | Result |
 |---:|---|---|---:|---|
-| 1 | 21755 Les Algorithmes | 22838 Alpha Lab Omega | 1-2 | Out in Lower Bracket Round 3 |
+| 1 | 21755 Les Algorithmes | 22838 Alpha Prime | 1-2 | Out in Lower Bracket Round 3 |
 | 2 | 34057 Alpha Lab | 28333 Alpha Lab | 2-3 | Finalist |
 | 3 | 36077 Supernova | 20278 Neurobots #1 | 4-0 | Winner |
 | 4 | 27640 Fossilized Functions | 39286 Les RiverBots CCL | 0-2 | Out in Lower Bracket Round 2 |

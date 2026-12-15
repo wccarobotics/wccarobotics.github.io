@@ -37,7 +37,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 45 qualificati
 | 13 | 13550 Code Red Robotics - M.E… | 3-2-0 | 2.80 | 51.4 | 100% | 0% | 0% |
 | 14 | 15465 Team KRASH | 2-3-0 | 2.60 | 97.6 | 100% | 40% | 0% |
 | 15 | 11786 2PawR - Cyber Swarm | 3-2-0 | 2.60 | 54.0 | 60% | 20% | 0% |
-| 16 | 25721 Liberty Bees #25721 | 2-3-0 | 2.40 | 80.8 | 100% | 20% | 0% |
+| 16 | 25721 Liberty Bees | 2-3-0 | 2.40 | 80.8 | 100% | 20% | 0% |
 | 17 | 37927 2PawR - Wasps | 2-3-0 | 2.40 | 77.6 | 100% | 20% | 0% |
 | 18 | 27093 Heimdall | 2-3-0 | 2.40 | 72.0 | 100% | 20% | 0% |
 | 19 | 23609 Slauson Golden Bears | 3-2-0 | 2.40 | 62.2 | 60% | 0% | 0% |
@@ -71,7 +71,7 @@ Computed rankings match the official rankings.
 | 4 | 30837 Ann Arbor Androids | 4-0-1 | 69.8 | 67.0 | 17.1 | 3.6 | 73.4 | 94.4 | 3.4 | +1.1 |
 | 5 | 15465 Team KRASH | 2-3-0 | 64.9 | 55.5 | 26.6 | -14.9 | 50.0 | 101.6 | 3.0 | -1.0 |
 | 6 | 31261 Hack Attack | 5-0-0 | 57.0 | 61.6 | 21.3 | 2.8 | 59.8 | 102.6 | 4.0 | +1.0 |
-| 7 | 25721 Liberty Bees #25721 | 2-3-0 | 54.1 | 54.2 | 22.9 | 16.1 | 70.2 | 80.8 | 1.9 | +0.1 |
+| 7 | 25721 Liberty Bees | 2-3-0 | 54.1 | 54.2 | 22.9 | 16.1 | 70.2 | 80.8 | 1.9 | +0.1 |
 | 8 | 13417 Circuit Rush | 1-3-1 | 50.7 | 47.8 | 12.1 | 1.0 | 51.7 | 59.0 | 2.4 | -0.9 |
 | 9 | 8603 The Fighting Gnomes | 2-3-0 | 50.4 | 28.4 | 12.0 | 8.6 | 59.0 | 73.4 | 2.0 | 0.0 |
 | 10 | 26859 Spark Squad | 3-2-0 | 50.1 | 45.7 | 8.2 | -3.3 | 46.8 | 93.4 | 2.9 | +0.1 |
@@ -109,7 +109,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
 | 1 | 8603 The Fighting Gnomes | 23.0 | 81.3 | 27% |
-| 2 | 25721 Liberty Bees #25721 | 26.7 | 93.8 | 28% |
+| 2 | 25721 Liberty Bees | 26.7 | 93.8 | 28% |
 | 3 | 7305 Clague GearCats | 28.8 | 87.0 | 31% |
 | 4 | 10721 Fenrir | 23.4 | 80.5 | 32% |
 | 5 | 23606 Clague CouGears | 21.8 | 79.0 | 34% |
@@ -157,7 +157,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 2 | 19382 Mimir | 30837 Ann Arbor Androids | 1-2 | Out in Lower Bracket Round 5 |
 | 3 | 11254 Robo Rhinos | 26859 Spark Squad | 4-2 | Finalist |
 | 4 | 15301 Valkyries | 15465 Team KRASH | 0-2 | Out in Lower Bracket Round 3 |
-| 5 | 36173 Wing Nuts | 25721 Liberty Bees #25721 | 2-2 | Out in Lower Bracket Round 4 |
+| 5 | 36173 Wing Nuts | 25721 Liberty Bees | 2-2 | Out in Lower Bracket Round 4 |
 | 6 | 23858 Trojan TechBots | 23606 Clague CouGears | 0-2 | Out in Lower Bracket Round 3 |
 
 ### Playoff matches
@@ -190,7 +190,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Think Award 2nd Place | 23606 Clague CouGears |
 | Connect Award | 8478 E-Bots White |
 | Connect Award 2nd Place | 32002 Phoenix Fire |
-| Sustain Award | 25721 Liberty Bees #25721 |
+| Sustain Award | 25721 Liberty Bees |
 | Sustain Award 2nd Place | 37927 2PawR - Wasps |
 | Innovate Award sponsored by RTX | 19382 Mimir |
 | Innovate Award sponsored by RTX 2nd Place | 25906 STEAM Engines |

@@ -121,6 +121,24 @@ Def: differences between teams are consistent with random match-to-match variati
 | Lower Bracket Round 3 Match 5 | 27560 / 22817 (A1) | 0 | **1** | 36540 / 20266 (A3) |
 | Final Bracket Round 4 Match 6 | 26908 / 16205 (A2) | **114** | 108 | 36540 / 20266 (A3) |
 
+## Awards
+
+| Award | Recipient |
+|---|---|
+| Inspire Award | 26908 Teamsters |
+| Inspire Award 2nd Place | 27560 PMR PHOENIX |
+| Winning Alliance - Captain | 26908 Teamsters |
+| Winning Alliance - 1st Team Selected | 16205 Lightning Bots |
+| Finalist Alliance - Captain | 36540 Nelson Nerds |
+| Finalist Alliance - 1st Team Selected | 20266 POWER |
+| Think Award | 18589 Celtic Silverfish |
+| Connect Award | 30843 KSS ONE - Autonomous Pr… |
+| Sustain Award | 24232 PMR MAGMA |
+| Innovate Award sponsored by RTX | 36540 Nelson Nerds |
+| Control Award | 22817 KNOTbot |
+| Reach Award | 22829 BotSquared |
+| Design Award | 16205 Lightning Bots |
+
 ## Glossary
 
 | Term | Meaning |

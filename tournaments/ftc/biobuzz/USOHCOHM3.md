@@ -30,7 +30,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualificati
 | 6 | 27125 OZone Purple | 3-3-0 | 2.67 | 75.5 | 83% | 17% | 17% |
 | 7 | 31641 OZone Orange | 2-4-0 | 2.00 | 59.5 | 67% | 17% | 17% |
 | 8 | 31642 OZone Yellow | 2-4-0 | 1.83 | 50.7 | 83% | 0% | 0% |
-| 9 | 19671 Brain Waves | 2-4-0 | 1.50 | 48.0 | 33% | 17% | 0% |
+| 9 | 19671 Brainwaves | 2-4-0 | 1.50 | 48.0 | 33% | 17% | 0% |
 | 10 | 36393 Reverse Current | 2-4-0 | 1.50 | 43.0 | 50% | 0% | 0% |
 | 11 | 37860 Crimson Creators | 1-5-0 | 1.17 | 51.8 | 67% | 0% | 0% |
 | 12 | 20197 OZone Blue | 2-4-0 | 1.17 | 33.7 | 17% | 0% | 0% |
@@ -53,7 +53,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 9 | 22483 OZone Green | 5-1-0 | 20.3 | 22.2 | -1.0 | -4.7 | 15.6 | 72.7 | 4.0 | +1.0 |
 | 10 | 31641 OZone Orange | 2-4-0 | 18.0 | 17.6 | 8.7 | 3.4 | 21.4 | 59.5 | 2.6 | -0.6 |
 | 11 | 36393 Reverse Current | 2-4-0 | 13.5 | 13.3 | 9.1 | -1.2 | 12.3 | 43.0 | 2.7 | -0.7 |
-| 12 | 19671 Brain Waves | 2-4-0 | 9.2 | 11.5 | 0.8 | -2.5 | 6.7 | 48.0 | 1.6 | +0.4 |
+| 12 | 19671 Brainwaves | 2-4-0 | 9.2 | 11.5 | 0.8 | -2.5 | 6.7 | 48.0 | 1.6 | +0.4 |
 | 13 | 20197 OZone Blue | 2-4-0 | 7.5 | 7.8 | 4.0 | -0.1 | 7.4 | 33.7 | 0.7 | +1.3 |
 
 Def: differences between teams are consistent with random match-to-match variation (p = 0.82); treat them as noise.
@@ -66,7 +66,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 2 | 20197 OZone Blue | 26.2 | 75.1 | 47% |
 | 3 | 31641 OZone Orange | 41.5 | 69.5 | 50% |
 | 4 | 27125 OZone Purple | 43.5 | 68.7 | 50% |
-| 5 | 19671 Brain Waves | 39.1 | 74.0 | 52% |
+| 5 | 19671 Brainwaves | 39.1 | 74.0 | 52% |
 | 6 | 37860 Crimson Creators | 27.6 | 70.8 | 53% |
 | 7 | 31640 OZone Red | 40.3 | 69.4 | 54% |
 | 8 | 5754 Marbotics | 26.7 | 67.6 | 55% |

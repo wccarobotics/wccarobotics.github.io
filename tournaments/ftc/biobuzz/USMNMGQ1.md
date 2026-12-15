@@ -145,6 +145,26 @@ Def: differences between teams are larger than random variation would explain (p
 | Lower Bracket Round 5 Match 9 | 8101 / 17240 (A2) | 71 | **80** | 16917 / 10273 (A3) |
 | Final Bracket Round 6 Match 10 | 21567 / 7289 (A1) | **157** | 88 | 16917 / 10273 (A3) |
 
+## Awards
+
+| Award | Recipient |
+|---|---|
+| Inspire Award | 16917 Gear Wizards |
+| Inspire Award 2nd Place | 25956 Sensory Overload |
+| Inspire Award 3rd Place | 8636 FIRE |
+| Winning Alliance - Captain | 21567 Programming Pythons |
+| Winning Alliance - 1st Team Selected | 7289 Genius |
+| Finalist Alliance - Captain | 16917 Gear Wizards |
+| Finalist Alliance - 1st Team Selected | 10273 The Cat in The Hat Come… |
+| Think Award | 21567 Programming Pythons |
+| Think Award 2nd Place | 26171 USBEES |
+| Connect Award | 36703 Taped Together |
+| Sustain Award | 31446 STEM Sisters |
+| Innovate Award sponsored by RTX | 19594 Ruby Skulls of the Gold… |
+| Control Award | 10273 The Cat in The Hat Come… |
+| Reach Award | 17240 Iron Eagles |
+| Design Award | 7289 Genius |
+
 ## Glossary
 
 | Term | Meaning |

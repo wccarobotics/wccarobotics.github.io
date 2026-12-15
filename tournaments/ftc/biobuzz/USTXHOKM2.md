@@ -32,7 +32,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 19 qualificati
 | 8 | 35759 Neon Nova | 2-2-1 | 2.20 | 44.2 | 80% | 0% | 0% |
 | 9 | 33642 Bwood_BUCBOTS | 2-3-0 | 2.20 | 39.6 | 100% | 0% | 0% |
 | 10 | 27043 Sassy Sisters | 2-3-0 | 2.00 | 42.4 | 80% | 0% | 0% |
-| 11 | 22495 Shark Nerds 1 | 2-3-0 | 2.00 | 36.6 | 80% | 0% | 0% |
+| 11 | 22495 Shark GPT | 2-3-0 | 2.00 | 36.6 | 80% | 0% | 0% |
 | 12 | 6510 CyberSharks | 2-3-0 | 1.80 | 39.2 | 60% | 0% | 0% |
 | 13 | 26141 WBJH Bout Bots | 2-3-0 | 1.80 | 24.8 | 60% | 0% | 0% |
 | 14 | 22771 ViBotics | 1-4-0 | 1.40 | 30.6 | 80% | 0% | 0% |
@@ -55,7 +55,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 9 | 22614 Clute Robotics: Scorpion | 2-3-0 | 13.6 | 18.9 | 5.0 | 1.2 | 14.8 | 47.2 | 2.3 | -0.3 |
 | 10 | 4641 RoboSharks | 2-3-0 | 12.9 | 19.0 | 4.5 | 1.7 | 14.6 | 45.6 | 2.6 | -0.6 |
 | 11 | 6510 CyberSharks | 2-3-0 | 12.3 | 7.6 | 3.0 | -3.6 | 8.8 | 47.2 | 3.1 | -1.1 |
-| 12 | 22495 Shark Nerds 1 | 2-3-0 | 11.5 | 17.7 | 7.8 | -4.0 | 7.5 | 36.6 | 1.1 | +0.9 |
+| 12 | 22495 Shark GPT | 2-3-0 | 11.5 | 17.7 | 7.8 | -4.0 | 7.5 | 36.6 | 1.1 | +0.9 |
 | 13 | 19420 Travis Crab Bots | 3-2-0 | 10.6 | 14.0 | 2.3 | -1.2 | 9.3 | 45.6 | 3.0 | 0.0 |
 | 14 | 7788 Travis Fiddlerbots | 1-3-1 | 10.4 | 9.0 | 4.7 | 6.3 | 16.8 | 28.0 | 1.1 | +0.4 |
 | 15 | 35759 Neon Nova | 2-2-1 | 8.3 | 15.5 | 4.7 | -0.7 | 7.6 | 44.2 | 2.0 | +0.5 |
@@ -73,7 +73,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 5 | 23237 Adroit Robotics Alpha | 11.9 | 47.6 | 42% |
 | 6 | 36770 Dippin' Bots | 16.5 | 50.7 | 44% |
 | 7 | 22771 ViBotics | 14.0 | 38.9 | 47% |
-| 8 | 22495 Shark Nerds 1 | 25.0 | 49.3 | 49% |
+| 8 | 22495 Shark GPT | 25.0 | 49.3 | 49% |
 | 9 | 26141 WBJH Bout Bots | 20.2 | 44.3 | 53% |
 | 10 | 22614 Clute Robotics: Scorpion | 33.6 | 50.6 | 59% |
 | 11 | 35759 Neon Nova | 35.9 | 50.5 | 59% |

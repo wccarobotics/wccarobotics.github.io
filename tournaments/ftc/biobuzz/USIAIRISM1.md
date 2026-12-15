@@ -28,7 +28,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 29 qualificati
 | 4 | 15071 bOwbOtz | 5-1-0 | 2.83 | 63.3 | 33% | 0% | 0% |
 | 5 | 10656 Falcon Bots | 4-2-0 | 2.83 | 60.3 | 83% | 0% | 0% |
 | 6 | 6025 Riverhawk Robotics | 4-2-0 | 2.83 | 50.5 | 67% | 17% | 0% |
-| 7 | 36669 G-R | 5-1-0 | 2.67 | 72.0 | 0% | 17% | 0% |
+| 7 | 36669 Robo Rebels | 5-1-0 | 2.67 | 72.0 | 0% | 17% | 0% |
 | 8 | 10069 N.O.V.A.S | 4-2-0 | 2.67 | 39.2 | 67% | 0% | 0% |
 | 9 | 23791 Lion Robotics 8th Grade | 3-3-0 | 2.17 | 44.0 | 50% | 17% | 0% |
 | 10 | 13186 Lactose Intolerance | 3-3-0 | 2.17 | 42.0 | 67% | 0% | 0% |
@@ -51,7 +51,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 1 | 21311 Lion Robotics Gold | 6-0-0 | 93.8 | 87.4 | 18.7 | 1.9 | 95.8 | 119.7 | 6.0 | 0.0 |
 | 2 | 18050 Team Photon | 5-1-0 | 41.6 | 43.0 | 13.2 | 3.2 | 44.8 | 73.3 | 4.4 | +0.6 |
 | 3 | 10656 Falcon Bots | 4-2-0 | 39.8 | 37.8 | 18.7 | -0.6 | 39.2 | 60.3 | 4.3 | -0.3 |
-| 4 | 36669 G-R | 5-1-0 | 39.6 | 42.1 | 10.1 | 1.7 | 41.3 | 72.0 | 4.6 | +0.4 |
+| 4 | 36669 Robo Rebels | 5-1-0 | 39.6 | 42.1 | 10.1 | 1.7 | 41.3 | 72.0 | 4.6 | +0.4 |
 | 5 | 15071 bOwbOtz | 5-1-0 | 33.8 | 24.4 | 7.2 | 4.3 | 38.2 | 73.3 | 4.8 | +0.2 |
 | 6 | 32248 Awkward Turtlebots | 2-4-0 | 27.2 | 27.6 | 3.7 | -0.5 | 26.7 | 43.5 | 2.3 | -0.3 |
 | 7 | 13186 Lactose Intolerance | 3-3-0 | 25.5 | 21.4 | 2.6 | 2.2 | 27.7 | 45.3 | 2.6 | +0.4 |
@@ -89,7 +89,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 13 | 10656 Falcon Bots | 23.3 | 48.6 | 56% |
 | 14 | 10069 N.O.V.A.S | 24.0 | 48.4 | 58% |
 | 15 | 21311 Lion Robotics Gold | 25.8 | 40.1 | 60% |
-| 16 | 36669 G-R | 32.4 | 41.4 | 64% |
+| 16 | 36669 Robo Rebels | 32.4 | 41.4 | 64% |
 | 17 | 15071 bOwbOtz | 39.5 | 45.9 | 75% |
 | 18 | 3738 The Error Codes | 30.3 | 36.2 | 76% |
 | 19 | 6025 Riverhawk Robotics | 35.6 | 40.1 | 81% |

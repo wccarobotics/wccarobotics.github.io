@@ -145,6 +145,26 @@ Def: differences between teams are consistent with random match-to-match variati
 | Lower Bracket Round 5 Match 9 | 36792 / 30307 (A1) | 120 | **121** | 24183 / 26529 (A2) |
 | Final Bracket Round 6 Match 10 | 37032 / 22110 (A6) | **113** | 82 | 24183 / 26529 (A2) |
 
+## Awards
+
+| Award | Recipient |
+|---|---|
+| Inspire Award | 23363 The Wizards |
+| Inspire Award 2nd Place | 23620 Artificial Intelligence |
+| Inspire Award 3rd Place | 30307 Bug In The System |
+| Winning Alliance - Captain | 37032 Rivers Edge Robotics |
+| Winning Alliance - 1st Team Selected | 22110 Exploding Microwaves |
+| Finalist Alliance - Captain | 24183 Mint Condition |
+| Finalist Alliance - 1st Team Selected | 26529 Nano Navy |
+| Think Award | 27202 Terminal Velocity |
+| Think Award 2nd Place | 22110 Exploding Microwaves |
+| Connect Award | 24015 Batman |
+| Sustain Award | 11412 Green Stop Signs |
+| Innovate Award sponsored by RTX | 37032 Rivers Edge Robotics |
+| Control Award | 36792 Rob. |
+| Reach Award | 13247 Ouroboros |
+| Design Award | 35791 Autonomously Punny |
+
 ## Glossary
 
 | Term | Meaning |

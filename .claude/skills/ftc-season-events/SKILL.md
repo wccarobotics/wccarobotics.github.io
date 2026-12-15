@@ -215,6 +215,15 @@ each entry into API-format JSON (in `.scratch/unofficial-events/`), runs `FtcSta
 it, and lists the event with a † mark. Pick a code that can't clash with a real one (e.g.
 `BRGOAMI1`). The `_comment` in the file documents the fields.
 
+The same file covers official events whose qualification results never reached the API (the
+index shows them as "N practice" or with no row, e.g. USLAALQ had only its playoffs). Use the
+real event code with `"official": true` and `"stateprov"`, and copy the alliances and playoffs
+from the API. The entry replaces the API's row (marked ‡, still linking FTC Events), and the build
+warns once the API gets qualification results of its own, so the entry can be removed. With no
+full match list on screen, check the transcription against any mid-event rankings screen (RP and
+tiebreak averages per team) and the final order on the alliance selection screen; a team's match
+count that's one short there reveals a surrogate.
+
 Find the results efficiently. Don't scan the whole video:
 
 1. Download the auto-captions (`--write-auto-subs --sub-langs "<lang>-orig" --sub-format json3`)

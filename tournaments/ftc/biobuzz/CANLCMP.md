@@ -72,14 +72,14 @@ Def: differences between teams are consistent with random match-to-match variati
 
 ## Playoffs
 
-**Winning alliance:** Alliance 1 — 38194 Concordes Robotics, 32049 Warriors FTC
+**Winning alliance:** Alliance 2 — 38774 WVH Beetles, 32293 MCHS Clippers Robotics
 
 ### Alliances
 
 | Alliance | Captain | 1st pick | Record | Result |
 |---:|---|---|---:|---|
-| 1 | 38194 Concordes Robotics | 32049 Warriors FTC | 3-2 | Winner |
-| 2 | 38774 WVH Beetles | 32293 MCHS Clippers Robotics | 3-1 | Finalist |
+| 1 | 38194 Concordes Robotics | 32049 Warriors FTC | 3-2 | Finalist |
+| 2 | 38774 WVH Beetles | 32293 MCHS Clippers Robotics | 3-1 | Winner |
 | 3 | 39791 Terrestrial Husky | 39332 SKH Robotics | 1-2 | Out in Lower Bracket Round 3 |
 | 4 | 33490 Indy’s Innovators | 32209 Cougar Robotics | 0-2 | Out in Lower Bracket Round 2 |
 
@@ -94,6 +94,24 @@ Def: differences between teams are consistent with random match-to-match variati
 | Lower Bracket Round 3 Match 5 | 38194 / 32049 (A1) | **50** | 29 | 39791 / 39332 (A3) |
 | Final Bracket Round 4 Match 6 | 38774 / 32293 (A2) | 37 | **51** | 38194 / 32049 (A1) |
 | Final Bracket Round 5 Match 7 | 38774 / 32293 (A2) | **45** | 32 | 38194 / 32049 (A1) |
+
+## Awards
+
+| Award | Recipient |
+|---|---|
+| Inspire Award | 32293 MCHS Clippers Robotics |
+| Inspire Award 2nd Place | 38194 Concordes Robotics |
+| Winning Alliance - Captain | 38774 WVH Beetles |
+| Winning Alliance - 1st Team Selected | 32293 MCHS Clippers Robotics |
+| Finalist Alliance - Captain | 38194 Concordes Robotics |
+| Finalist Alliance - 1st Team Selected | 32049 Warriors FTC |
+| Think Award | 32049 Warriors FTC |
+| Connect Award | 38774 WVH Beetles |
+| Sustain Award | 39332 SKH Robotics |
+| Innovate Award sponsored by RTX | 32209 Cougar Robotics |
+| Control Award | 39293 The Cavaliers |
+| Reach Award | 33490 Indy’s Innovators |
+| Design Award | 32716 HEART Innovators |
 
 ## Glossary
 

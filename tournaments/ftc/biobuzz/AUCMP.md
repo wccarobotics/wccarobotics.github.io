@@ -199,6 +199,33 @@ Def: differences between teams are consistent with random match-to-match variati
 | Lower Bracket Round 5 Match 13 | 26000 / 11146 (A1) | **218** | 202 | 23636 / 14380 (A2) |
 | Final Bracket Round 6 Match 14 | 18359 / 11143 (A3) | **168** | 136 | 26000 / 11146 (A1) |
 
+## Awards
+
+| Award | Recipient |
+|---|---|
+| Inspire Award | 26000 Theseus |
+| Inspire Award 2nd Place | 35755 Reset Robotics |
+| Inspire Award 3rd Place | 30781 Helix Black |
+| Winning Alliance - Captain | 18359 Pymble Kids |
+| Winning Alliance - 1st Team Selected | 11143 Barker Yellowbacks |
+| Finalist Alliance - Captain | 26000 Theseus |
+| Finalist Alliance - 1st Team Selected | 11146 Barker Redbacks |
+| Think Award | 37063 The Joebytes |
+| Think Award 2nd Place | 18360 Pymble Pride |
+| Connect Award | 36666 Blueshift |
+| Connect Award 2nd Place | 19450 Splitbot |
+| Sustain Award | 14380 Blue BotBuilders |
+| Sustain Award 2nd Place | 11506 Flaming Tacos |
+| Innovate Award sponsored by RTX | 23334 Axiom |
+| Innovate Award sponsored by RTX 2nd Place | 30070 Iron Cubs |
+| Control Award | 11146 Barker Redbacks |
+| Control Award 2nd Place | 11143 Barker Yellowbacks |
+| Reach Award | 29081 Melbourne RoboCats 29081 |
+| Reach Award 2nd Place | 23369 Fluffy Terminators |
+| Design Award | 11148 Barker Greybacks |
+| Design Award 2nd Place | 12993 RoboKings Aurum |
+| Judges' Choice Award | 35750 Baulko GearHeads |
+
 ## Glossary
 
 | Term | Meaning |

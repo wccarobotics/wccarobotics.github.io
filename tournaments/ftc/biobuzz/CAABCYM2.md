@@ -23,7 +23,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualificati
 | Rank | Team | W-L-T | RP | Tiebreak | Swarm% | Pollinator1% | Pollinator2% |
 |---:|---|---:|---:|---:|---:|---:|---:|
 | 1 | 27622 URL Mech Mavericks 3.0 | 5-1-0 | 3.50 | 65.5 | 100% | 0% | 0% |
-| 2 | 22460 SJHS Gyro Falcons - Rei… | 4-2-0 | 3.00 | 60.5 | 100% | 0% | 0% |
+| 2 | 22460 SJHS Gyro Falcons - BEE… | 4-2-0 | 3.00 | 60.5 | 100% | 0% | 0% |
 | 3 | 4169 URL R.A.I.D | 4-2-0 | 2.83 | 67.0 | 83% | 0% | 0% |
 | 4 | 24701 LTCHS - Corsair | 4-2-0 | 2.67 | 59.8 | 67% | 0% | 0% |
 | 5 | 31154 URL Buzz Botz | 3-3-0 | 2.33 | 57.8 | 83% | 0% | 0% |
@@ -45,7 +45,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 1 | 27622 URL Mech Mavericks 3.0 | 5-1-0 | 44.6 | 35.8 | 10.9 | 3.4 | 48.1 | 75.5 | 4.7 | +0.3 |
 | 2 | 4169 URL R.A.I.D | 4-2-0 | 40.3 | 39.1 | 10.3 | 2.3 | 42.6 | 70.3 | 4.0 | 0.0 |
 | 3 | 24701 LTCHS - Corsair | 4-2-0 | 38.0 | 30.8 | 7.2 | 3.2 | 41.2 | 69.8 | 4.1 | -0.1 |
-| 4 | 22460 SJHS Gyro Falcons - Rei… | 4-2-0 | 36.6 | 30.4 | 9.6 | -3.1 | 33.5 | 67.2 | 3.9 | +0.1 |
+| 4 | 22460 SJHS Gyro Falcons - BEE… | 4-2-0 | 36.6 | 30.4 | 9.6 | -3.1 | 33.5 | 67.2 | 3.9 | +0.1 |
 | 5 | 31154 URL Buzz Botz | 3-3-0 | 31.1 | 30.8 | 6.7 | -1.3 | 29.8 | 61.2 | 3.3 | -0.3 |
 | 6 | 22459 SJHS Gyro Falcons - Flo… | 2-3-1 | 30.8 | 31.7 | 6.3 | -6.0 | 24.8 | 61.2 | 2.9 | -0.4 |
 | 7 | 20190 SJHS Gyro Falcons - Pla… | 3-3-0 | 29.7 | 31.8 | 12.9 | 3.7 | 33.4 | 60.2 | 2.9 | +0.1 |
@@ -69,7 +69,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 5 | 36463 Robot Warriors - Red De… | 32.6 | 63.5 | 50% |
 | 6 | 20190 SJHS Gyro Falcons - Pla… | 30.4 | 62.0 | 51% |
 | 7 | 4169 URL R.A.I.D | 30.1 | 59.7 | 51% |
-| 8 | 22460 SJHS Gyro Falcons - Rei… | 30.6 | 59.4 | 55% |
+| 8 | 22460 SJHS Gyro Falcons - BEE… | 30.6 | 59.4 | 55% |
 | 9 | 24700 LTCHS - Buccaneers | 31.3 | 60.2 | 55% |
 | 10 | 24701 LTCHS - Corsair | 31.9 | 59.4 | 55% |
 | 11 | 31154 URL Buzz Botz | 30.1 | 57.0 | 55% |

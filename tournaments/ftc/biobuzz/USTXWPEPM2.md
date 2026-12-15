@@ -13,7 +13,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 24 qualificati
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
-[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USTXWPEPM2)
+[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USTXWPEPM2) · [Livestream](https://www.youtube.com/live/cjjCK7zitEk)
 
 - Qualification matches played: 24 of 24
 - Teams: 19 · Playoff alliances: 4 · Average OPR: 22.1 · Match margin σ: 16.3

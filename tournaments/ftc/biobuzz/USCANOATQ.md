@@ -97,6 +97,24 @@ Def: differences between teams are consistent with random match-to-match variati
 | Lower Bracket Round 3 Match 5 | 26419 / 25667 (A1) | **94** | 67 | 11311 / 31554 (A4) |
 | Final Bracket Round 4 Match 6 | 23641 / 5773 (A2) | **148** | 126 | 26419 / 25667 (A1) |
 
+## Awards
+
+| Award | Recipient |
+|---|---|
+| Inspire Award | 25742 TechTalons |
+| Inspire Award 2nd Place | 5773 Ink and Metal |
+| Winning Alliance - Captain | 23641 Cuberobot |
+| Winning Alliance - 1st Team Selected | 5773 Ink and Metal |
+| Finalist Alliance - Captain | 26419 CybeRavens |
+| Finalist Alliance - 1st Team Selected | 25667 Leviathan Robotics |
+| Think Award | 36424 Underengineered Toasters |
+| Connect Award | 31554 Panthers |
+| Sustain Award | 25667 Leviathan Robotics |
+| Innovate Award sponsored by RTX | 37954 The Cows |
+| Control Award | 23641 Cuberobot |
+| Reach Award | 26419 CybeRavens |
+| Design Award | 11311 Paragon |
+
 ## Glossary
 
 | Term | Meaning |

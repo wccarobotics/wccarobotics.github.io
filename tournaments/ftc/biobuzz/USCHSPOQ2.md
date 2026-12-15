@@ -35,7 +35,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 45 qualificati
 | 11 | 26073 BeaverBots | 3-2-0 | 3.00 | 87.6 | 80% | 40% | 0% |
 | 12 | 8630 Sparky Jr. | 3-2-0 | 3.00 | 79.2 | 100% | 20% | 0% |
 | 13 | 23382 Fifth Dimension | 3-2-0 | 2.80 | 63.4 | 100% | 0% | 0% |
-| 14 | 18442 Gear Rotation 18442 | 3-2-0 | 2.60 | 73.0 | 40% | 40% | 0% |
+| 14 | 18442 Gear Rotation | 3-2-0 | 2.60 | 73.0 | 40% | 40% | 0% |
 | 15 | 31869 Mecha Mice | 3-2-0 | 2.60 | 72.6 | 40% | 20% | 20% |
 | 16 | 3804 Team Snuffleupagus | 3-2-0 | 2.40 | 62.6 | 60% | 0% | 0% |
 | 17 | 30681 Seafarers | 3-2-0 | 2.40 | 50.4 | 60% | 0% | 0% |
@@ -98,7 +98,7 @@ Computed rankings match the official rankings.
 | 31 | 24219 Duck Robotics | 0-5-0 | 17.0 | 16.0 | 5.3 | -8.7 | 8.2 | 43.2 | 0.3 | -0.3 |
 | 32 | 11112 RoboLords | 1-4-0 | 15.6 | 14.5 | -4.4 | 9.9 | 25.4 | 42.4 | 1.1 | -0.1 |
 | 33 | 34085 PG Clements 1 | 1-4-0 | 12.1 | 12.2 | 6.9 | 3.1 | 15.3 | 41.4 | 1.2 | -0.2 |
-| 34 | 18442 Gear Rotation 18442 | 3-2-0 | 11.9 | 12.0 | 0.8 | 2.6 | 14.5 | 74.0 | 2.6 | +0.4 |
+| 34 | 18442 Gear Rotation | 3-2-0 | 11.9 | 12.0 | 0.8 | 2.6 | 14.5 | 74.0 | 2.6 | +0.4 |
 | 35 | 38128 Titanium Foxes | 0-5-0 | 9.2 | 8.2 | -2.9 | -17.2 | -8.0 | 37.6 | 0.6 | -0.6 |
 | 36 | 8535 Shark Bytes | 1-4-0 | 3.2 | 3.1 | -0.3 | -5.5 | -2.3 | 37.0 | 1.1 | -0.1 |
 
@@ -137,7 +137,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 27 | 26886 Overchargers | 37.6 | 64.8 | 63% |
 | 28 | 31871 Synergy | 32.5 | 50.7 | 69% |
 | 29 | 30681 Seafarers | 33.9 | 56.2 | 70% |
-| 30 | 18442 Gear Rotation 18442 | 62.1 | 69.2 | 70% |
+| 30 | 18442 Gear Rotation | 62.1 | 69.2 | 70% |
 | 31 | 3804 Team Snuffleupagus | 36.8 | 53.9 | 72% |
 | 32 | 12096 Absolute Zero | 38.4 | 50.0 | 73% |
 | 33 | 32326 NOVA Knights | 32.9 | 45.8 | 74% |
@@ -187,7 +187,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Finalist Alliance - Captain | 16605 YogicTransformers |
 | Finalist Alliance - 1st Team Selected | 26073 BeaverBots |
 | Think Award | 22200 Power Potatoes |
-| Think Award 2nd Place | 18442 Gear Rotation 18442 |
+| Think Award 2nd Place | 18442 Gear Rotation |
 | Connect Award | 11112 RoboLords |
 | Connect Award 2nd Place | 369 Oakton Cougar Robotics … |
 | Sustain Award | 33629 SWE Sparks |
