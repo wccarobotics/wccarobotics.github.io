@@ -34,7 +34,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 24 qualificati
 | 10 | 37046 Ctrl | 3-3-0 | 2.17 | 51.2 | 67% | 0% | 0% |
 | 11 | 19218 WeLoveSTEM | 2-4-0 | 1.67 | 58.3 | 33% | 33% | 0% |
 | 12 | 32134 Vanguard | 1-5-0 | 1.50 | 50.3 | 83% | 17% | 0% |
-| 13 | 36476 Kambala Robotics | 1-5-0 | 1.50 | 49.0 | 100% | 0% | 0% |
+| 13 | 36476 BananaBot | 1-5-0 | 1.50 | 49.0 | 100% | 0% | 0% |
 | 14 | 21472 Frankenstein | 1-5-0 | 1.00 | 41.0 | 50% | 0% | 0% |
 | 15 | 39680 Eureka | 2-4-0 | 0.83 | 37.8 | 33% | 17% | 0% |
 | 16 | 37379 Auburn Girls High School | 1-5-0 | 0.67 | 39.8 | 0% | 17% | 0% |
@@ -54,7 +54,7 @@ Computed rankings match the official rankings.
 | 7 | 21520 Tech Crafters | 5-1-0 | 36.7 | 36.8 | 18.0 | 2.2 | 38.9 | 81.3 | 3.3 | +1.7 |
 | 8 | 39680 Eureka | 2-4-0 | 23.3 | 14.5 | 3.4 | -31.9 | -8.6 | 80.2 | 2.5 | -0.5 |
 | 9 | 36666 Blueshift | 4-2-0 | 23.3 | 22.5 | 9.8 | 1.4 | 24.7 | 74.3 | 3.2 | +0.8 |
-| 10 | 36476 Kambala Robotics | 1-5-0 | 22.9 | 21.5 | 3.3 | -11.5 | 11.4 | 52.3 | 1.9 | -0.9 |
+| 10 | 36476 BananaBot | 1-5-0 | 22.9 | 21.5 | 3.3 | -11.5 | 11.4 | 52.3 | 1.9 | -0.9 |
 | 11 | 37046 Ctrl | 3-3-0 | 20.8 | 22.4 | 9.4 | 10.3 | 31.1 | 51.2 | 2.0 | +1.0 |
 | 12 | 19218 WeLoveSTEM | 2-4-0 | 19.2 | 17.7 | 2.2 | 6.2 | 25.5 | 65.0 | 1.8 | +0.2 |
 | 13 | 32134 Vanguard | 1-5-0 | 15.7 | 16.5 | 3.6 | 4.9 | 20.6 | 50.3 | 1.3 | -0.3 |
@@ -71,7 +71,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 1 | 32134 Vanguard | 34.7 | 93.8 | 33% |
 | 2 | 18359 Pymble Kids | 34.6 | 81.5 | 41% |
 | 3 | 37379 Auburn Girls High School | 32.9 | 76.3 | 43% |
-| 4 | 36476 Kambala Robotics | 29.4 | 83.1 | 43% |
+| 4 | 36476 BananaBot | 29.4 | 83.1 | 43% |
 | 5 | 37046 Ctrl | 30.4 | 88.3 | 43% |
 | 6 | 19218 WeLoveSTEM | 45.8 | 91.5 | 45% |
 | 7 | 21472 Frankenstein | 32.9 | 82.2 | 45% |
@@ -121,7 +121,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Finalist Alliance - 1st Team Selected | 23636 Pymble Bees |
 | Think Award | 18359 Pymble Kids |
 | Connect Award | 21472 Frankenstein |
-| Sustain Award | 36476 Kambala Robotics |
+| Sustain Award | 36476 BananaBot |
 | Innovate Award sponsored by RTX | 26202 ARC Sharks Robotics |
 | Control Award | 18360 Pymble Pride |
 | Reach Award | 36666 Blueshift |

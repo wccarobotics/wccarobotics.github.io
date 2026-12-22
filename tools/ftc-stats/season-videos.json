@@ -754,6 +754,7 @@
     { "url": "https://www.twitch.tv/firstmoks", "hide": true, "why": "Twitch channel page; no saved broadcast. FIRST MOKS uploads recordings to YouTube a few days later" }
   ],
   "USFLGCM2": [
+    { "label": "Video", "url": "https://www.youtube.com/watch?v=XxUi1Mb8ve8" },
     { "url": "https://www.twitch.tv/tbtaonline", "hide": true, "why": "Twitch channel page; no saved broadcast (checked Dec 13). TBTA sometimes uploads to YouTube later" }
   ],
   "USCHSMAQ1": [
@@ -877,5 +878,118 @@
   ],
   "USGAMWM3": [
     { "label": "Livestream", "url": "https://www.youtube.com/live/45gwJBSuku4" }
+  ],
+  "USNYNYBRQ6": [
+    { "label": "Livestream part 1", "url": "https://www.youtube.com/live/Xa9JklsRaG0" },
+    { "label": "Livestream part 2", "url": "https://www.youtube.com/live/VlaRRecj1-A" }
+  ],
+  "USNYNYBRQ5": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/sv9xYka87RQ" }
+  ],
+  "TRTUQ1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/uWPF2OOR_AU" }
+  ],
+  "TRTUQ2": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/XjL8R5uqYZc" }
+  ],
+  "ROB2M7": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/iO8aBWw56zA" }
+  ],
+  "ROB2M3": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/EBYTyOVjgQ4" }
+  ],
+  "ROMDM2": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/K-L1aoVlXYo" }
+  ],
+  "ROMDM1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/wflUUII3DBw" }
+  ],
+  "ROB2M5": [
+    { "label": "Livestream (Twitch)", "url": "https://www.twitch.tv/videos/2962912156" },
+    { "url": "https://www.twitch.tv/gammabysava", "hide": true, "why": "Twitch channel page; link the Dec 19 broadcast directly" }
+  ],
+  "NZCMP": [
+    { "label": "Day 1 livestream", "url": "https://www.youtube.com/live/HNxY2rWefYs" },
+    { "label": "Day 2 livestream", "url": "https://www.youtube.com/live/to-ctHxsdZM" }
+  ],
+  "AEDUN1": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/GGCzMD1zUmY" }
+  ],
+  "USWIWHQ": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/p2z5QzLYh_M" },
+    { "url": "https://www.youtube.com/@FIRSTWisconsin/live", "hide": true, "why": "channel page; link the stream directly" }
+  ],
+  "USMOKSSTLSM2": [
+    { "label": "Video", "url": "https://www.youtube.com/watch?v=xfVF8-N2Ffo" }
+  ],
+  "USMOKSSEM3": [
+    { "label": "Video", "url": "https://www.youtube.com/watch?v=HQ_s6c6q1XE" },
+    { "url": "https://www.youtube.com/live/97PwiXAdROM", "hide": true, "why": "scheduled stream that never went live; the recording was uploaded separately (HQ_s6c6q1XE)" }
+  ],
+  "USILSWM2": [
+    { "label": "Video", "url": "https://www.youtube.com/watch?v=TEF8rCDtKWg" }
+  ],
+  "USILSEM2": [
+    { "label": "Video", "url": "https://www.youtube.com/watch?v=0ijNqoV1itw" }
+  ],
+  "USIAMAN": [
+    { "label": "Livestream (31 minutes)", "url": "https://www.youtube.com/live/gNw0c_eDL_M" },
+    { "label": "Livestream", "url": "https://www.youtube.com/live/N7b52krNAIQ" }
+  ],
+  "USIALAVM4": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/ob0PFHyXD3c" },
+    { "url": "https://www.youtube.com/live/fNQTOgXCz9k", "hide": true, "why": "API link is the Dec 16 Harding meet's stream (USIALAVM5)" }
+  ],
+  "USIAIRISM6": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/48UTSbunnqo" }
+  ],
+  "USIAMILKM3": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/jouYRe0Yunw" }
+  ],
+  "USIACONEM3": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/RaYuOYzmrdg" }
+  ],
+  "USIAWINBM3": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/ALrQeXbah5U" }
+  ],
+  "USIAWINBM5": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/n8EiyPu31xw" }
+  ],
+  "USCALAWHS2": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/OKeXtbePFKU" }
+  ],
+  "USCALALCS5": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/DRQkM8_qrWU" }
+  ],
+  "USCALALAS11": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/4yIPebNbyyE" }
+  ],
+  "USMNPPM3": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/tAGYSjSW7UA" }
+  ],
+  "USORTSM2": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/1nQ7Rycw1e0" }
+  ],
+  "USGADM3": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/BB88Ivs2s5c" }
+  ],
+  "USOHCEQ": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/UwqMOsnpyOc" }
+  ],
+  "USNCGRN": [
+    { "label": "Video", "url": "https://www.youtube.com/watch?v=7rxCLEij-IM" }
+  ],
+  "USWVFAN": [
+    { "label": "Livestream", "url": "https://www.youtube.com/live/S9wmWpNPtlg" }
+  ],
+  "USNVNNM2": [
+    { "label": "Video", "url": "https://www.youtube.com/watch?v=DGyW0MeyS4U" }
+  ],
+  "USHICMP": [
+    { "label": "Qualification matches", "url": "https://www.youtube.com/watch?v=Mye08hXzZD0" },
+    { "label": "Playoff match videos", "url": "https://www.youtube.com/playlist?list=PLP0bGDicRdkc" }
+  ],
+  "USHIUSHILT": [
+    { "url": "https://www.twitch.tv/hawaiifirstrobotics", "hide": true, "why": "Twitch channel page; no saved broadcast (checked Dec 22)" }
   ]
 }

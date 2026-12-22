@@ -37,7 +37,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 45 qualificati
 | 13 | 19458 Equilibrium.exe | 3-2-0 | 2.60 | 69.0 | 80% | 0% | 0% |
 | 14 | 37824 WolfBots | 3-2-0 | 2.60 | 67.6 | 80% | 0% | 0% |
 | 15 | 607 Dragoneers | 3-2-0 | 2.60 | 65.4 | 80% | 0% | 0% |
-| 16 | 37240 BIonic Cardinals | 3-2-0 | 2.60 | 62.4 | 60% | 20% | 0% |
+| 16 | 37240 B.I.onic Cardinals | 3-2-0 | 2.60 | 62.4 | 60% | 20% | 0% |
 | 17 | 519 Epsilon Delta Too | 3-2-0 | 2.60 | 52.6 | 80% | 0% | 0% |
 | 18 | 23541 Cyber Sages | 2-2-1 | 2.40 | 60.6 | 100% | 0% | 0% |
 | 19 | 22022 Electric Eagles | 2-3-0 | 2.40 | 58.6 | 100% | 20% | 0% |
@@ -90,7 +90,7 @@ Computed rankings match the official rankings.
 | 23 | 36862 RAD Raptors | 3-2-0 | 22.9 | 24.6 | 7.1 | -6.8 | 16.2 | 53.0 | 1.9 | +1.1 |
 | 24 | 6341 The Tamimers | 0-5-0 | 21.0 | 18.1 | 5.7 | -3.8 | 17.2 | 52.4 | 1.3 | -1.3 |
 | 25 | 38644 Northwood Gladiators | 1-4-0 | 20.2 | 20.7 | 3.2 | 4.3 | 24.5 | 41.8 | 1.3 | -0.3 |
-| 26 | 37240 BIonic Cardinals | 3-2-0 | 16.3 | 18.1 | 0.0 | -4.1 | 12.3 | 62.4 | 2.8 | +0.2 |
+| 26 | 37240 B.I.onic Cardinals | 3-2-0 | 16.3 | 18.1 | 0.0 | -4.1 | 12.3 | 62.4 | 2.8 | +0.2 |
 | 27 | 14691 Mechanical Mafia | 1-4-0 | 15.7 | 12.6 | 2.6 | 5.1 | 20.9 | 33.6 | 1.1 | -0.1 |
 | 28 | 25611 Robotechs | 1-4-0 | 15.6 | 16.3 | 8.4 | 2.5 | 18.1 | 50.4 | 1.2 | -0.2 |
 | 29 | 22022 Electric Eagles | 2-3-0 | 14.7 | 15.4 | 1.1 | -1.9 | 12.8 | 58.6 | 2.4 | -0.4 |
@@ -131,7 +131,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 21 | 37824 WolfBots | 29.1 | 59.0 | 51% |
 | 22 | 31656 Brontosaurus Bots | 34.3 | 61.3 | 56% |
 | 23 | 519 Epsilon Delta Too | 27.7 | 53.9 | 56% |
-| 24 | 37240 BIonic Cardinals | 46.1 | 65.6 | 60% |
+| 24 | 37240 B.I.onic Cardinals | 46.1 | 65.6 | 60% |
 | 25 | 37623 Roboticals | 29.2 | 55.4 | 62% |
 | 26 | 37216 Optim Robotics | 33.1 | 55.3 | 64% |
 | 27 | 22022 Electric Eagles | 43.9 | 55.2 | 65% |

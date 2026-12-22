@@ -29,7 +29,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 35 qualificati
 | 5 | 18200 MSTM Techno Devils | 5-1-0 | 3.67 | 82.5 | 100% | 17% | 0% |
 | 6 | 36775 MSTM Circuit Devils | 4-2-0 | 3.33 | 92.7 | 100% | 33% | 0% |
 | 7 | 35804 Nexus Nova | 5-1-0 | 3.33 | 73.7 | 67% | 17% | 0% |
-| 8 | 39303 A | 3-3-0 | 2.50 | 78.3 | 67% | 33% | 0% |
+| 8 | 39303 Atlas | 3-3-0 | 2.50 | 78.3 | 67% | 33% | 0% |
 | 9 | 22187 Phoenix | 3-3-0 | 2.50 | 76.3 | 83% | 17% | 0% |
 | 10 | 36013 Decagonator | 3-3-0 | 2.33 | 57.2 | 83% | 0% | 0% |
 | 11 | 4443 Sock Monkeys | 2-4-0 | 2.17 | 54.8 | 100% | 17% | 0% |
@@ -40,7 +40,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 35 qualificati
 | 16 | 6147 Newbotics | 2-4-0 | 1.67 | 51.8 | 67% | 0% | 0% |
 | 17 | 21718 Cyberhawk Overdrive | 2-4-0 | 1.67 | 51.7 | 67% | 0% | 0% |
 | 18 | 32050 Unlucky Rubb3r Duckies | 2-4-0 | 1.67 | 46.5 | 67% | 0% | 0% |
-| 19 | 22189 CHRONOS | 2-4-0 | 1.50 | 46.5 | 50% | 0% | 0% |
+| 19 | 22189 Fulminous | 2-4-0 | 1.50 | 46.5 | 50% | 0% | 0% |
 | 20 | 39304 Orbitron | 1-5-0 | 1.33 | 45.7 | 83% | 0% | 0% |
 | 21 | 36920 THE PROBOTS | 1-5-0 | 1.33 | 43.7 | 83% | 0% | 0% |
 | 22 | 33528 Pancake Annihilators | 1-5-0 | 1.00 | 35.7 | 50% | 0% | 0% |
@@ -60,7 +60,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 6 | 22187 Phoenix | 3-3-0 | 46.9 | 46.9 | 17.1 | -3.7 | 43.1 | 76.3 | 3.8 | -0.8 |
 | 7 | 18200 MSTM Techno Devils | 5-1-0 | 43.1 | 43.1 | 13.5 | 1.9 | 45.0 | 82.5 | 4.9 | +0.1 |
 | 8 | 12783 Norwalk RoboWarriors Pu… | 6-0-0 | 41.5 | 41.5 | 7.5 | -0.3 | 41.2 | 82.7 | 5.4 | +0.6 |
-| 9 | 39303 A | 3-3-0 | 38.3 | 38.3 | 14.7 | -1.7 | 36.5 | 78.3 | 3.7 | -0.7 |
+| 9 | 39303 Atlas | 3-3-0 | 38.3 | 38.3 | 14.7 | -1.7 | 36.5 | 78.3 | 3.7 | -0.7 |
 | 10 | 35804 Nexus Nova | 5-1-0 | 32.1 | 32.1 | 5.8 | -0.3 | 31.9 | 73.7 | 3.7 | +1.3 |
 | 11 | 18527 PCM Alchemists | 2-4-0 | 30.1 | 30.1 | 7.0 | -0.4 | 29.7 | 56.2 | 1.8 | +0.2 |
 | 12 | 36013 Decagonator | 3-3-0 | 25.4 | 25.4 | 7.8 | 2.0 | 27.4 | 57.2 | 2.9 | +0.1 |
@@ -68,7 +68,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 14 | 21718 Cyberhawk Overdrive | 2-4-0 | 22.5 | 22.5 | 8.7 | 1.0 | 23.5 | 51.7 | 2.2 | -0.2 |
 | 15 | 6147 Newbotics | 2-4-0 | 22.2 | 22.2 | 8.3 | -8.6 | 13.7 | 51.8 | 2.4 | -0.4 |
 | 16 | 39304 Orbitron | 1-5-0 | 21.8 | 21.8 | 5.2 | -1.0 | 20.8 | 45.7 | 1.5 | -0.5 |
-| 17 | 22189 CHRONOS | 2-4-0 | 21.7 | 21.7 | 3.0 | -0.4 | 21.3 | 46.5 | 2.0 | 0.0 |
+| 17 | 22189 Fulminous | 2-4-0 | 21.7 | 21.7 | 3.0 | -0.4 | 21.3 | 46.5 | 2.0 | 0.0 |
 | 18 | 14568 Norwalk RoboWarriors Go… | 0-6-0 | 21.6 | 21.6 | 5.9 | -0.5 | 21.1 | 39.2 | 0.8 | -0.8 |
 | 19 | 13085 Bionic Dutch | 3-3-0 | 18.8 | 18.8 | 5.7 | -5.6 | 13.2 | 47.7 | 2.6 | +0.4 |
 | 20 | 31844 CtrlAltDefeat | 3-3-0 | 17.7 | 17.7 | 0.3 | -1.2 | 16.5 | 43.8 | 1.9 | +1.1 |
@@ -87,7 +87,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 3 | 8938 Octobots | 20.7 | 77.8 | 33% |
 | 4 | 39304 Orbitron | 23.9 | 75.2 | 37% |
 | 5 | 33528 Pancake Annihilators | 30.1 | 77.8 | 41% |
-| 6 | 22189 CHRONOS | 24.8 | 67.3 | 42% |
+| 6 | 22189 Fulminous | 24.8 | 67.3 | 42% |
 | 7 | 4443 Sock Monkeys | 31.5 | 63.5 | 45% |
 | 8 | 21718 Cyberhawk Overdrive | 29.2 | 68.6 | 47% |
 | 9 | 22187 Phoenix | 29.5 | 70.1 | 50% |
@@ -97,7 +97,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 13 | 32050 Unlucky Rubb3r Duckies | 28.6 | 64.9 | 54% |
 | 14 | 6147 Newbotics | 29.6 | 63.2 | 56% |
 | 15 | 36013 Decagonator | 31.7 | 63.0 | 56% |
-| 16 | 39303 A | 40.1 | 66.6 | 57% |
+| 16 | 39303 Atlas | 40.1 | 66.6 | 57% |
 | 17 | 36920 THE PROBOTS | 34.7 | 64.3 | 58% |
 | 18 | 35804 Nexus Nova | 41.5 | 60.0 | 62% |
 | 19 | 36775 MSTM Circuit Devils | 43.7 | 56.0 | 64% |

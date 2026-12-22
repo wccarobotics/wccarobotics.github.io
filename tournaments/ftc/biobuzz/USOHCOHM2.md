@@ -30,7 +30,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualificati
 | 6 | 31640 OZone Red | 3-3-0 | 2.67 | 63.3 | 83% | 17% | 17% |
 | 7 | 27125 OZone Purple | 3-3-0 | 2.67 | 49.8 | 100% | 17% | 0% |
 | 8 | 31926 BearBots (FTC) | 3-3-0 | 2.00 | 41.7 | 50% | 0% | 0% |
-| 9 | 19671 Brain Waves | 2-4-0 | 2.00 | 38.3 | 100% | 0% | 0% |
+| 9 | 19671 Brainwaves | 2-4-0 | 2.00 | 38.3 | 100% | 0% | 0% |
 | 10 | 36393 Reverse Current | 2-4-0 | 1.83 | 43.2 | 83% | 0% | 0% |
 | 11 | 5754 Marbotics | 1-5-0 | 1.67 | 64.2 | 83% | 17% | 17% |
 | 12 | 31642 OZone Yellow | 2-4-0 | 1.50 | 42.0 | 50% | 0% | 0% |
@@ -51,7 +51,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 7 | 31640 OZone Red | 3-3-0 | 23.7 | 24.4 | 12.8 | -1.0 | 22.8 | 63.3 | 3.2 | -0.2 |
 | 8 | 31641 OZone Orange | 4-2-0 | 20.3 | 17.0 | 2.0 | 5.1 | 25.4 | 62.2 | 3.1 | +0.9 |
 | 9 | 36393 Reverse Current | 2-4-0 | 18.9 | 16.5 | 0.5 | 3.3 | 22.2 | 46.5 | 2.5 | -0.5 |
-| 10 | 19671 Brain Waves | 2-4-0 | 16.3 | 17.6 | 9.6 | 1.1 | 17.4 | 38.3 | 2.0 | 0.0 |
+| 10 | 19671 Brainwaves | 2-4-0 | 16.3 | 17.6 | 9.6 | 1.1 | 17.4 | 38.3 | 2.0 | 0.0 |
 | 11 | 22483 OZone Green | 1-5-0 | 14.7 | 14.8 | 12.8 | -1.2 | 13.6 | 36.5 | 1.7 | -0.7 |
 | 12 | 31926 BearBots (FTC) | 3-3-0 | 13.9 | 15.1 | 1.8 | -0.7 | 13.1 | 41.7 | 2.1 | +0.9 |
 | 13 | 27125 OZone Purple | 3-3-0 | 11.7 | 12.3 | 1.5 | 7.5 | 19.2 | 49.8 | 2.4 | +0.6 |
@@ -64,7 +64,7 @@ Def: differences between teams are consistent with random match-to-match variati
 |---:|---|---:|---:|---:|
 | 1 | 22483 OZone Green | 21.8 | 65.6 | 47% |
 | 2 | 31642 OZone Yellow | 20.6 | 63.9 | 51% |
-| 3 | 19671 Brain Waves | 22.0 | 64.2 | 51% |
+| 3 | 19671 Brainwaves | 22.0 | 64.2 | 51% |
 | 4 | 37860 Crimson Creators | 38.1 | 62.8 | 52% |
 | 5 | 5754 Marbotics | 40.9 | 63.6 | 52% |
 | 6 | 36393 Reverse Current | 27.6 | 68.5 | 55% |

@@ -34,7 +34,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualificati
 | 10 | 27125 OZone Purple | 2-4-0 | 1.83 | 32.5 | 83% | 0% | 0% |
 | 11 | 20197 OZone Blue | 2-4-0 | 1.50 | 31.8 | 50% | 0% | 0% |
 | 12 | 22483 OZone Green | 2-4-0 | 1.17 | 32.5 | 17% | 0% | 0% |
-| 13 | 19671 Brain Waves | 1-5-0 | 1.00 | 24.0 | 50% | 0% | 0% |
+| 13 | 19671 Brainwaves | 1-5-0 | 1.00 | 24.0 | 50% | 0% | 0% |
 
 Computed rankings match the official rankings.
 
@@ -52,7 +52,7 @@ Computed rankings match the official rankings.
 | 8 | 31926 BearBots (FTC) | 3-2-1 | 16.9 | 16.9 | 9.8 | 8.5 | 25.4 | 37.5 | 2.8 | +0.7 |
 | 9 | 31640 OZone Red | 3-2-1 | 14.0 | 14.6 | 4.5 | 5.4 | 19.3 | 32.2 | 2.1 | +1.4 |
 | 10 | 12099 Stars of the Galaxy | 3-3-0 | 13.9 | 14.4 | 6.6 | 4.7 | 18.6 | 36.7 | 2.9 | +0.1 |
-| 11 | 19671 Brain Waves | 1-5-0 | 8.8 | 7.2 | -0.1 | -7.8 | 1.0 | 27.3 | 2.0 | -1.0 |
+| 11 | 19671 Brainwaves | 1-5-0 | 8.8 | 7.2 | -0.1 | -7.8 | 1.0 | 27.3 | 2.0 | -1.0 |
 | 12 | 22483 OZone Green | 2-4-0 | 8.4 | 9.7 | -1.3 | -7.1 | 1.2 | 32.5 | 2.4 | -0.4 |
 | 13 | 27125 OZone Purple | 2-4-0 | 6.9 | 8.9 | 5.4 | -8.6 | -1.6 | 32.5 | 2.5 | -0.5 |
 
@@ -67,7 +67,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 3 | 20197 OZone Blue | 12.9 | 37.3 | 44% |
 | 4 | 31642 OZone Yellow | 15.6 | 37.5 | 47% |
 | 5 | 31926 BearBots (FTC) | 20.6 | 39.1 | 48% |
-| 6 | 19671 Brain Waves | 18.5 | 37.9 | 50% |
+| 6 | 19671 Brainwaves | 18.5 | 37.9 | 50% |
 | 7 | 37860 Crimson Creators | 16.6 | 35.6 | 51% |
 | 8 | 10084 Team Calamari | 13.8 | 30.8 | 53% |
 | 9 | 22483 OZone Green | 24.1 | 38.8 | 53% |

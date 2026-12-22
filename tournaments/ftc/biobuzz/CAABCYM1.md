@@ -22,7 +22,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualificati
 
 | Rank | Team | W-L-T | RP | Tiebreak | Swarm% | Pollinator1% | Pollinator2% |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | 22460 SJHS Gyro Falcons - Rei… | 5-1-0 | 3.50 | 62.0 | 100% | 0% | 0% |
+| 1 | 22460 SJHS Gyro Falcons - BEE… | 5-1-0 | 3.50 | 62.0 | 100% | 0% | 0% |
 | 2 | 22459 SJHS Gyro Falcons - Flo… | 5-1-0 | 3.00 | 66.7 | 50% | 0% | 0% |
 | 3 | 30824 URL RAMPAGE | 4-2-0 | 3.00 | 60.7 | 100% | 0% | 0% |
 | 4 | 20190 SJHS Gyro Falcons - Pla… | 3-3-0 | 2.50 | 51.5 | 100% | 0% | 0% |
@@ -44,7 +44,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | 22459 SJHS Gyro Falcons - Flo… | 5-1-0 | 43.2 | 43.2 | 14.7 | 0.8 | 44.0 | 66.7 | 5.2 | -0.2 |
 | 2 | 30824 URL RAMPAGE | 4-2-0 | 36.2 | 36.2 | 13.6 | 2.7 | 39.0 | 60.7 | 4.4 | -0.4 |
-| 3 | 22460 SJHS Gyro Falcons - Rei… | 5-1-0 | 33.2 | 33.2 | 5.3 | 3.8 | 37.0 | 62.0 | 4.6 | +0.4 |
+| 3 | 22460 SJHS Gyro Falcons - BEE… | 5-1-0 | 33.2 | 33.2 | 5.3 | 3.8 | 37.0 | 62.0 | 4.6 | +0.4 |
 | 4 | 4169 URL R.A.I.D | 2-4-0 | 30.3 | 30.3 | 6.7 | 3.7 | 33.9 | 52.8 | 2.7 | -0.7 |
 | 5 | 37493 CYBER KNIGHTZ - Destiny… | 3-3-0 | 27.2 | 27.2 | 11.8 | 5.0 | 32.2 | 50.5 | 2.6 | +0.4 |
 | 6 | 36463 Robot Warriors - Red De… | 3-3-0 | 26.6 | 26.6 | 15.5 | -0.8 | 25.8 | 51.3 | 3.4 | -0.4 |
@@ -74,7 +74,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 10 | 30824 URL RAMPAGE | 24.4 | 47.4 | 56% |
 | 11 | 24700 LTCHS - Buccaneers | 24.8 | 47.7 | 56% |
 | 12 | 36463 Robot Warriors - Red De… | 28.0 | 49.4 | 59% |
-| 13 | 22460 SJHS Gyro Falcons - Rei… | 28.8 | 48.7 | 61% |
+| 13 | 22460 SJHS Gyro Falcons - BEE… | 28.8 | 48.7 | 61% |
 
 ## Glossary
 

@@ -134,7 +134,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Upper Bracket Round 4 Match 7 | 10820 / 16008 (A1) | **161** | 138 | 30393 / 30391 (A2) |
 | Lower Bracket Round 4 Match 8 | 40 / 23367 (A3) | **133** | 80 | 26656 / 36507 (A6) |
 | Lower Bracket Round 5 Match 9 | 30393 / 30391 (A2) | 104 | **120** | 40 / 23367 (A3) |
-| Final Bracket Round 6 Match 10 | 10820 / 16008 (A1) | **100** | 20 | 40 / 23367 (A3) |
+| Final Bracket Round 6 Match 10 | 10820 / 16008 (A1) | **100** | 0 | 40 / 23367 (A3) |
 
 ## Awards
 

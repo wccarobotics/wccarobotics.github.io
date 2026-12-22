@@ -26,7 +26,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 9 qualificatio
 | 2 | 23779 'Lectric Lemons | 4-1-0 | 3.20 | 28.6 | 80% | 0% | 0% |
 | 3 | 36889 Critical Mass | 3-2-0 | 2.60 | 27.2 | 80% | 0% | 0% |
 | 4 | 6708 Sour Patch Kids | 2-3-0 | 2.00 | 29.6 | 80% | 0% | 0% |
-| 5 | 18748 The Flaming Coconuts | 2-3-0 | 1.80 | 21.2 | 60% | 0% | 0% |
+| 5 | 18748 The Psycho Sharks | 2-3-0 | 1.80 | 21.2 | 60% | 0% | 0% |
 | 6 | 21986 The Midnight Snackers | 2-3-0 | 1.60 | 26.2 | 40% | 0% | 0% |
 | 7 | 7281 Cyber Knights | 1-4-0 | 1.00 | 17.6 | 40% | 0% | 0% |
 
@@ -41,7 +41,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 3 | 6708 Sour Patch Kids | 2-3-0 | 15.9 | 17.6 | 7.2 | -3.0 | 12.9 | 29.6 | 3.0 | -1.0 |
 | 4 | 36889 Critical Mass | 3-2-0 | 13.8 | 15.2 | 6.1 | 3.4 | 17.2 | 27.2 | 2.5 | +0.5 |
 | 5 | 21986 The Midnight Snackers | 2-3-0 | 12.5 | 14.2 | 6.2 | 6.3 | 18.8 | 26.2 | 2.2 | -0.2 |
-| 6 | 18748 The Flaming Coconuts | 2-3-0 | 9.1 | 7.8 | 4.0 | -4.8 | 4.2 | 22.2 | 1.5 | +0.5 |
+| 6 | 18748 The Psycho Sharks | 2-3-0 | 9.1 | 7.8 | 4.0 | -4.8 | 4.2 | 22.2 | 1.5 | +0.5 |
 | 7 | 7281 Cyber Knights | 1-4-0 | 7.2 | 3.3 | 0.9 | -3.2 | 4.0 | 22.6 | 1.7 | -0.7 |
 
 Def: differences between teams are consistent with random match-to-match variation (p = 0.40); treat them as noise.
@@ -50,7 +50,7 @@ Def: differences between teams are consistent with random match-to-match variati
 
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
-| 1 | 18748 The Flaming Coconuts | 13.1 | 31.1 | 40% |
+| 1 | 18748 The Psycho Sharks | 13.1 | 31.1 | 40% |
 | 2 | 21986 The Midnight Snackers | 13.7 | 28.8 | 47% |
 | 3 | 7281 Cyber Knights | 15.0 | 29.9 | 47% |
 | 4 | 36889 Critical Mass | 13.4 | 27.0 | 50% |

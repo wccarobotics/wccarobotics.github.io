@@ -32,7 +32,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 32 qualificati
 | 8 | 22064 ThunderBots | 3-3-0 | 2.50 | 38.5 | 100% | 0% | 0% |
 | 9 | 36535 Electric Ravens | 3-3-0 | 2.33 | 48.5 | 83% | 0% | 0% |
 | 10 | 8743 Raw Bacon | 3-3-0 | 2.33 | 40.5 | 83% | 0% | 0% |
-| 11 | 37118 Iowa City Northwest Mid… | 3-3-0 | 2.33 | 39.2 | 83% | 0% | 0% |
+| 11 | 37118 Scitobor Robotics | 3-3-0 | 2.33 | 39.2 | 83% | 0% | 0% |
 | 12 | 10602 Pioneer Robotics | 3-3-0 | 2.33 | 36.8 | 83% | 0% | 0% |
 | 13 | 5062 Mechanaries | 2-3-1 | 2.17 | 40.0 | 100% | 0% | 0% |
 | 14 | 37123 print("Team Name") | 3-3-0 | 2.17 | 39.8 | 67% | 0% | 0% |
@@ -61,7 +61,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 9 | 5062 Mechanaries | 2-3-1 | 19.9 | 19.8 | 10.8 | -3.1 | 16.8 | 40.0 | 3.4 | -0.9 |
 | 10 | 35810 Eaglebytes | 4-2-0 | 18.8 | 18.8 | 3.0 | -0.2 | 18.6 | 39.3 | 2.5 | +1.5 |
 | 11 | 36909 Comet_Crushers | 2-3-1 | 18.6 | 18.5 | 6.2 | -2.2 | 16.4 | 38.7 | 2.7 | -0.2 |
-| 12 | 37118 Iowa City Northwest Mid… | 3-3-0 | 18.4 | 18.4 | 6.0 | 2.4 | 20.8 | 39.2 | 2.9 | +0.1 |
+| 12 | 37118 Scitobor Robotics | 3-3-0 | 18.4 | 18.4 | 6.0 | 2.4 | 20.8 | 39.2 | 2.9 | +0.1 |
 | 13 | 8696 Trobotix | 4-2-0 | 18.1 | 18.3 | 8.6 | -0.2 | 17.9 | 38.7 | 2.9 | +1.1 |
 | 14 | 25788 Byte Brawlers | 2-4-0 | 18.0 | 17.2 | 6.0 | 0.5 | 18.5 | 39.2 | 2.2 | -0.2 |
 | 15 | 22064 ThunderBots | 3-3-0 | 16.5 | 16.6 | 10.0 | 0.5 | 17.1 | 38.5 | 3.1 | -0.1 |
@@ -89,7 +89,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 9 | 36909 Comet_Crushers | 20.1 | 40.9 | 48% |
 | 10 | 11418 Clipper RoBoats | 20.7 | 41.7 | 49% |
 | 11 | 37017 Wapello Royalty | 19.4 | 40.0 | 50% |
-| 12 | 37118 Iowa City Northwest Mid… | 20.7 | 40.7 | 53% |
+| 12 | 37118 Scitobor Robotics | 20.7 | 40.7 | 53% |
 | 13 | 8696 Trobotix | 20.5 | 41.0 | 53% |
 | 14 | 15055 DeDucktive Thinkers | 21.1 | 39.2 | 56% |
 | 15 | 6458 Burgbots | 22.1 | 39.3 | 58% |

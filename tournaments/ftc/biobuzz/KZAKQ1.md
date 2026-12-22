@@ -31,7 +31,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 37 qualificati
 | 7 | 38883 Silicon | 4-1-0 | 3.00 | 53.4 | 60% | 0% | 0% |
 | 8 | 34111 Delta | 3-2-0 | 2.40 | 79.0 | 40% | 20% | 0% |
 | 9 | 25202 Spark team | 3-2-0 | 2.40 | 78.2 | 40% | 20% | 0% |
-| 10 | 30326 JOO AVALON | 2-3-0 | 2.40 | 66.6 | 100% | 20% | 0% |
+| 10 | 30326 HIKARU | 2-3-0 | 2.40 | 66.6 | 100% | 20% | 0% |
 | 11 | 32664 Rumble | 3-2-0 | 2.40 | 61.4 | 60% | 0% | 0% |
 | 12 | 37799 Qazygurt | 3-2-0 | 2.40 | 49.4 | 60% | 0% | 0% |
 | 13 | 38155 RAF | 3-2-0 | 2.40 | 44.2 | 60% | 0% | 0% |
@@ -66,7 +66,7 @@ Computed rankings match the official rankings.
 | 6 | 33929 GAMBIT | 5-0-0 | 45.6 | 47.1 | 10.0 | 11.2 | 56.8 | 90.8 | 4.2 | +0.8 |
 | 7 | 32664 Rumble | 3-2-0 | 37.2 | 33.4 | 14.8 | -10.4 | 26.9 | 65.4 | 2.7 | +0.3 |
 | 8 | 33655 AlemX | 4-1-0 | 37.0 | 36.8 | -0.5 | 3.1 | 40.1 | 88.2 | 3.7 | +0.3 |
-| 9 | 30326 JOO AVALON | 2-3-0 | 35.7 | 35.7 | 12.9 | -9.1 | 26.6 | 66.6 | 3.0 | -1.0 |
+| 9 | 30326 HIKARU | 2-3-0 | 35.7 | 35.7 | 12.9 | -9.1 | 26.6 | 66.6 | 3.0 | -1.0 |
 | 10 | 39124 INAZUMA | 2-3-0 | 31.8 | 29.5 | 6.0 | -1.2 | 30.6 | 55.6 | 2.3 | -0.3 |
 | 11 | 32284 Meridian | 2-3-0 | 31.0 | 32.8 | 3.6 | 2.6 | 33.6 | 68.6 | 2.8 | -0.8 |
 | 12 | 23088 Hive | 1-4-0 | 29.3 | 23.4 | 12.1 | -1.5 | 27.9 | 44.6 | 1.7 | -0.7 |
@@ -112,7 +112,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 16 | 39434 JOOX | 35.8 | 62.2 | 52% |
 | 17 | 39337 Arys Keleshek | 45.9 | 57.7 | 52% |
 | 18 | 32664 Rumble | 28.2 | 72.5 | 53% |
-| 19 | 30326 JOO AVALON | 30.9 | 60.7 | 54% |
+| 19 | 30326 HIKARU | 30.9 | 60.7 | 54% |
 | 20 | 32284 Meridian | 37.6 | 65.9 | 56% |
 | 21 | 38883 Silicon | 24.3 | 45.6 | 59% |
 | 22 | 36434 BlackPink | 26.2 | 46.4 | 60% |
@@ -171,7 +171,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Connect Award 2nd Place | 38883 Silicon |
 | Sustain Award | 36740 ARASAKA |
 | Sustain Award 2nd Place | 33483 SAU |
-| Innovate Award sponsored by RTX | 30326 JOO AVALON |
+| Innovate Award sponsored by RTX | 30326 HIKARU |
 | Control Award | 32664 Rumble |
 | Reach Award | 37799 Qazygurt |
 | Reach Award 2nd Place | 25202 Spark team |

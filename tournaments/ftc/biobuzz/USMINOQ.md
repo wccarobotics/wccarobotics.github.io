@@ -26,7 +26,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 45 qualificati
 | 2 | 8533 CSA MS Miners | 5-0-0 | 4.80 | 123.0 | 80% | 100% | 0% |
 | 3 | 29694 SILAMBU STRIKERS | 5-0-0 | 4.80 | 99.8 | 100% | 80% | 0% |
 | 4 | 10137 Emerson RoboEagles | 4-1-0 | 4.00 | 101.2 | 100% | 60% | 0% |
-| 5 | 25721 Liberty Bees #25721 | 4-1-0 | 4.00 | 94.8 | 100% | 60% | 0% |
+| 5 | 25721 Liberty Bees | 4-1-0 | 4.00 | 94.8 | 100% | 60% | 0% |
 | 6 | 11129 Novi Robotitans | 3-2-0 | 3.40 | 103.6 | 100% | 60% | 0% |
 | 7 | 19940 TechoRaptors | 4-1-0 | 3.40 | 84.6 | 100% | 0% | 0% |
 | 8 | 8688 Marysville Jr Vi-Bots | 4-1-0 | 3.40 | 84.2 | 60% | 40% | 0% |
@@ -77,7 +77,7 @@ Computed rankings match the official rankings.
 | 10 | 20332 Just Add Logic | 2-3-0 | 43.6 | 41.9 | 22.5 | -5.9 | 37.7 | 72.8 | 1.9 | +0.1 |
 | 11 | 31873 Trinity Robotics | 2-2-1 | 43.2 | 37.2 | 6.6 | -0.6 | 42.6 | 72.4 | 2.3 | +0.2 |
 | 12 | 10164 Techno Toasters Blue | 3-2-0 | 41.4 | 40.6 | 12.8 | -6.6 | 34.8 | 80.8 | 3.2 | -0.2 |
-| 13 | 25721 Liberty Bees #25721 | 4-1-0 | 38.8 | 39.7 | 10.6 | 2.0 | 40.9 | 94.8 | 3.7 | +0.3 |
+| 13 | 25721 Liberty Bees | 4-1-0 | 38.8 | 39.7 | 10.6 | 2.0 | 40.9 | 94.8 | 3.7 | +0.3 |
 | 14 | 23596 Techno Tacos | 4-1-0 | 34.8 | 36.2 | 6.9 | 8.2 | 43.0 | 73.6 | 3.7 | +0.3 |
 | 15 | 27404 Robotic Angels | 1-4-0 | 33.8 | 32.8 | 8.5 | -3.7 | 30.2 | 64.2 | 1.6 | -0.6 |
 | 16 | 23416 Techno Toasters Red | 2-3-0 | 33.4 | 33.4 | 5.1 | -0.7 | 32.7 | 59.8 | 1.9 | +0.1 |
@@ -140,7 +140,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 30 | 30434 Irish Codebreakers | 54.1 | 74.7 | 63% |
 | 31 | 19940 TechoRaptors | 30.1 | 55.5 | 69% |
 | 32 | 29694 SILAMBU STRIKERS | 30.4 | 54.9 | 69% |
-| 33 | 25721 Liberty Bees #25721 | 56.0 | 66.3 | 72% |
+| 33 | 25721 Liberty Bees | 56.0 | 66.3 | 72% |
 | 34 | 23596 Techno Tacos | 38.8 | 66.4 | 75% |
 | 35 | 8688 Marysville Jr Vi-Bots | 62.9 | 70.9 | 78% |
 | 36 | 6294 Atomic Toads | 50.5 | 58.1 | 85% |
@@ -156,7 +156,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 1 | 21331 Silver Hornets | 8533 CSA MS Miners | 3-2 | Finalist |
 | 2 | 29694 SILAMBU STRIKERS | 37709 SILAMBU WARRIORS | 2-2 | Out in Lower Bracket Round 5 |
 | 3 | 10137 Emerson RoboEagles | 11129 Novi Robotitans | 4-1 | Winner |
-| 4 | 25721 Liberty Bees #25721 | 8688 Marysville Jr Vi-Bots | 0-2 | Out in Lower Bracket Round 3 |
+| 4 | 25721 Liberty Bees | 8688 Marysville Jr Vi-Bots | 0-2 | Out in Lower Bracket Round 3 |
 | 5 | 19940 TechoRaptors | 8845 The Wild Bees | 2-2 | Out in Lower Bracket Round 4 |
 | 6 | 23596 Techno Tacos | 23777 Silver Eagles | 0-2 | Out in Lower Bracket Round 3 |
 
@@ -190,7 +190,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Finalist Alliance - 1st Team Selected | 8533 CSA MS Miners |
 | Think Award | 6294 Atomic Toads |
 | Think Award 2nd Place | 37113 RaiderBots |
-| Connect Award | 25721 Liberty Bees #25721 |
+| Connect Award | 25721 Liberty Bees |
 | Connect Award 2nd Place | 23856 When's Lunch? |
 | Sustain Award | 20332 Just Add Logic |
 | Sustain Award 2nd Place | 32759 Daydreams |

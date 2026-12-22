@@ -27,7 +27,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 29 qualificati
 | 3 | 16290 Z.I.P Ties | 5-1-0 | 3.00 | 72.8 | 50% | 0% | 0% |
 | 4 | 7477 Super 7 | 5-1-0 | 2.83 | 64.7 | 33% | 0% | 0% |
 | 5 | 7592 Roarbots | 4-2-0 | 2.83 | 48.0 | 83% | 0% | 0% |
-| 6 | 36559 Robot Rebels: The Big C… | 4-2-0 | 2.67 | 49.3 | 67% | 0% | 0% |
+| 6 | 36559 The Big Cheese | 4-2-0 | 2.67 | 49.3 | 67% | 0% | 0% |
 | 7 | 19785 Rust N’ Combustion | 3-3-0 | 2.33 | 62.3 | 83% | 0% | 0% |
 | 8 | 19885 19885 Phantom Panthers | 3-3-0 | 2.17 | 40.0 | 67% | 0% | 0% |
 | 9 | 32914 Java Generals | 2-4-0 | 1.83 | 64.0 | 67% | 17% | 0% |
@@ -55,7 +55,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 5 | 19785 Rust N’ Combustion | 3-3-0 | 37.9 | 31.3 | 12.8 | -9.1 | 28.8 | 69.0 | 4.4 | -1.4 |
 | 6 | 32914 Java Generals | 2-4-0 | 34.3 | 33.7 | 23.8 | -0.9 | 33.4 | 64.0 | 3.2 | -1.2 |
 | 7 | 7592 Roarbots | 4-2-0 | 31.6 | 29.6 | 13.0 | 13.3 | 45.0 | 51.3 | 2.6 | +1.4 |
-| 8 | 36559 Robot Rebels: The Big C… | 4-2-0 | 23.1 | 23.2 | 5.3 | 6.2 | 29.3 | 49.3 | 2.8 | +1.2 |
+| 8 | 36559 The Big Cheese | 4-2-0 | 23.1 | 23.2 | 5.3 | 6.2 | 29.3 | 49.3 | 2.8 | +1.2 |
 | 9 | 20574 Deland Bull-Dawgs 20574 | 3-3-0 | 22.7 | 21.4 | 2.6 | 4.7 | 27.4 | 50.7 | 2.6 | +0.4 |
 | 10 | 37185 Elite Vortex | 1-5-0 | 19.4 | 19.3 | 4.3 | 1.4 | 20.8 | 42.2 | 2.3 | -1.3 |
 | 11 | 19885 19885 Phantom Panthers | 3-3-0 | 19.0 | 16.2 | 0.8 | 0.4 | 19.4 | 43.3 | 2.3 | +0.7 |
@@ -84,7 +84,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 8 | 19885 19885 Phantom Panthers | 24.3 | 54.9 | 46% |
 | 9 | 37185 Elite Vortex | 22.8 | 52.9 | 47% |
 | 10 | 20574 Deland Bull-Dawgs 20574 | 28.0 | 55.4 | 48% |
-| 11 | 36559 Robot Rebels: The Big C… | 26.2 | 53.0 | 50% |
+| 11 | 36559 The Big Cheese | 26.2 | 53.0 | 50% |
 | 12 | 14765 Mechatronic Mustangs | 28.3 | 55.0 | 50% |
 | 13 | 18258 Doomba 18258 | 25.4 | 50.7 | 54% |
 | 14 | 19785 Rust N’ Combustion | 31.1 | 49.2 | 60% |

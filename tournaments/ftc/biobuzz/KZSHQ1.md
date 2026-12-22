@@ -39,7 +39,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 27 qualificati
 | 15 | 33785 unionTUR | 2-3-0 | 1.80 | 55.6 | 40% | 20% | 0% |
 | 16 | 23085 UlyDala | 1-4-0 | 1.60 | 78.0 | 60% | 40% | 0% |
 | 17 | 27674 KIROSHI | 1-3-1 | 1.60 | 66.4 | 80% | 0% | 0% |
-| 18 | 35635 Nebula✵✵✵ | 0-5-0 | 0.80 | 44.8 | 80% | 0% | 0% |
+| 18 | 35635 Swipers | 0-5-0 | 0.80 | 44.8 | 80% | 0% | 0% |
 | 19 | 39107 CLUTCH | 1-4-0 | 0.80 | 28.2 | 20% | 0% | 0% |
 | 20 | 33830 Phantom | 0-5-0 | 0.60 | 39.6 | 60% | 0% | 0% |
 | 21 | 33595 TOLQYN | 0-5-0 | 0.00 | 33.8 | 0% | 0% | 0% |
@@ -62,7 +62,7 @@ Computed rankings match the official rankings.
 | 10 | 33785 unionTUR | 2-3-0 | 38.2 | 30.6 | 9.0 | -5.1 | 33.1 | 65.2 | 2.2 | -0.2 |
 | 11 | 27674 KIROSHI | 1-3-1 | 36.1 | 34.6 | 4.6 | -17.4 | 18.7 | 70.4 | 1.7 | -0.2 |
 | 12 | 34800 BERKUT | 5-0-0 | 32.2 | 24.5 | 10.6 | 18.5 | 50.7 | 90.8 | 4.2 | +0.8 |
-| 13 | 35635 Nebula✵✵✵ | 0-5-0 | 27.2 | 21.9 | 11.7 | -1.2 | 26.0 | 48.8 | 0.7 | -0.7 |
+| 13 | 35635 Swipers | 0-5-0 | 27.2 | 21.9 | 11.7 | -1.2 | 26.0 | 48.8 | 0.7 | -0.7 |
 | 14 | 26946 4TUNA | 3-1-1 | 26.4 | 25.8 | 8.3 | -4.7 | 21.6 | 91.4 | 3.5 | 0.0 |
 | 15 | 33611 OVERTIME | 3-2-0 | 25.2 | 27.9 | 5.3 | 9.0 | 34.3 | 64.4 | 1.8 | +1.2 |
 | 16 | 33830 Phantom | 0-5-0 | 22.0 | 22.6 | 0.5 | -1.7 | 20.3 | 39.6 | 0.3 | -0.3 |
@@ -79,7 +79,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
 | 1 | 33830 Phantom | 17.6 | 91.0 | 13% |
-| 2 | 35635 Nebula✵✵✵ | 21.6 | 88.4 | 22% |
+| 2 | 35635 Swipers | 21.6 | 88.4 | 22% |
 | 3 | 35577 GSR - Ghost Simon Riley… | 26.7 | 78.5 | 33% |
 | 4 | 27674 KIROSHI | 34.3 | 86.2 | 35% |
 | 5 | 39343 FURIA '-' | 27.7 | 78.1 | 39% |
@@ -112,7 +112,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 2 | 34800 BERKUT | 33611 OVERTIME | 1-2 | Out in Lower Bracket Round 4 |
 | 3 | 37721 AQQU | 27674 KIROSHI | 0-2 | Out in Lower Bracket Round 3 |
 | 4 | 26946 4TUNA | 23085 UlyDala | 4-2 | Finalist |
-| 5 | 33633 02༼ つ ◕_◕ ༽つ | 35635 Nebula✵✵✵ | 0-2 | Out in Lower Bracket Round 3 |
+| 5 | 33633 02༼ つ ◕_◕ ༽つ | 35635 Swipers | 0-2 | Out in Lower Bracket Round 3 |
 | 6 | 39188 Cyber PotatOS | 34446 Fizmat crew | 2-2 | Out in Lower Bracket Round 5 |
 
 ### Playoff matches
@@ -142,7 +142,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Finalist Alliance - Captain | 26946 4TUNA |
 | Finalist Alliance - 1st Team Selected | 23085 UlyDala |
 | Think Award | 25301 URAN52 |
-| Think Award 2nd Place | 35635 Nebula✵✵✵ |
+| Think Award 2nd Place | 35635 Swipers |
 | Connect Award | 34446 Fizmat crew |
 | Sustain Award | 23085 UlyDala |
 | Innovate Award sponsored by RTX | 33633 02༼ つ ◕_◕ ༽つ |

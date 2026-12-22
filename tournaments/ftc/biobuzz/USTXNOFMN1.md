@@ -26,7 +26,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 28 qualificati
 | 2 | 18227 Area 52 | 5-0-0 | 4.20 | 64.2 | 100% | 20% | 0% |
 | 3 | 23465 Silver Talons | 5-0-0 | 4.00 | 60.2 | 100% | 0% | 0% |
 | 4 | 19502 The Moment Makers | 5-0-0 | 3.80 | 78.2 | 80% | 0% | 0% |
-| 5 | 27082 Steel Wings | 5-0-0 | 3.80 | 61.4 | 80% | 0% | 0% |
+| 5 | 27082 Steel Wings 27082 | 5-0-0 | 3.80 | 61.4 | 80% | 0% | 0% |
 | 6 | 32164 Hummingbirds | 4-1-0 | 3.40 | 51.4 | 100% | 0% | 0% |
 | 7 | 15152 Bionic Cats | 3-2-0 | 2.60 | 43.0 | 80% | 0% | 0% |
 | 8 | 25950 Rusty Crabs | 3-2-0 | 2.40 | 50.0 | 60% | 0% | 0% |
@@ -54,7 +54,7 @@ Computed rankings match the official rankings.
 | 1 | 19502 The Moment Makers | 5-0-0 | 46.1 | 46.4 | 18.2 | -6.5 | 39.6 | 78.2 | 4.8 | +0.2 |
 | 2 | 8565 TechnicBots | 5-0-0 | 44.5 | 46.6 | 11.7 | 6.7 | 51.2 | 78.0 | 4.8 | +0.2 |
 | 3 | 18227 Area 52 | 5-0-0 | 34.2 | 30.0 | 2.0 | 8.7 | 42.9 | 68.2 | 4.5 | +0.5 |
-| 4 | 27082 Steel Wings | 5-0-0 | 34.0 | 31.3 | 9.5 | 4.4 | 38.4 | 65.4 | 4.3 | +0.7 |
+| 4 | 27082 Steel Wings 27082 | 5-0-0 | 34.0 | 31.3 | 9.5 | 4.4 | 38.4 | 65.4 | 4.3 | +0.7 |
 | 5 | 25950 Rusty Crabs | 3-2-0 | 32.5 | 26.9 | 2.3 | -0.3 | 32.2 | 59.0 | 3.1 | -0.1 |
 | 6 | 30570 Techs Mechs | 2-3-0 | 31.3 | 32.0 | -2.6 | -11.5 | 19.8 | 50.8 | 2.2 | -0.2 |
 | 7 | 23465 Silver Talons | 5-0-0 | 29.5 | 30.8 | 8.5 | -1.1 | 28.4 | 60.2 | 4.0 | +1.0 |
@@ -98,7 +98,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 16 | 15152 Bionic Cats | 27.2 | 43.0 | 61% |
 | 17 | 32164 Hummingbirds | 26.4 | 38.1 | 67% |
 | 18 | 23465 Silver Talons | 30.7 | 39.4 | 74% |
-| 19 | 27082 Steel Wings | 31.4 | 39.0 | 75% |
+| 19 | 27082 Steel Wings 27082 | 31.4 | 39.0 | 75% |
 | 20 | 19502 The Moment Makers | 32.1 | 41.2 | 75% |
 | 21 | 18227 Area 52 | 34.0 | 40.1 | 79% |
 | 22 | 8565 TechnicBots | 33.5 | 39.4 | 79% |
@@ -112,7 +112,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Alliance | Captain | 1st pick | Record | Result |
 |---:|---|---|---:|---|
 | 1 | 8565 TechnicBots | 19502 The Moment Makers | 3-0 | Winner |
-| 2 | 18227 Area 52 | 27082 Steel Wings | 0-2 | Out in Lower Bracket Round 3 Match 6 Tiebreaker |
+| 2 | 18227 Area 52 | 27082 Steel Wings 27082 | 0-2 | Out in Lower Bracket Round 3 Match 6 Tiebreaker |
 | 3 | 23465 Silver Talons | 32164 Hummingbirds | 2-2 | Out in Lower Bracket Round 5 |
 | 4 | 15152 Bionic Cats | 12398 Bobcat Robotics | 1-2 | Out in Lower Bracket Round 3 |
 | 5 | 25950 Rusty Crabs | 24450 TC-Bot | 1-2 | Out in Lower Bracket Round 4 |

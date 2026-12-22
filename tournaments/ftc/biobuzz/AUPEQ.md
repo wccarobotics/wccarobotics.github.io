@@ -23,7 +23,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 19 qualificati
 | Rank | Team | W-L-T | RP | Tiebreak | Swarm% | Pollinator1% | Pollinator2% |
 |---:|---|---:|---:|---:|---:|---:|---:|
 | 1 | 37615 Hive Tide | 5-0-0 | 4.60 | 106.4 | 60% | 100% | 0% |
-| 2 | 36752 JCCA | 4-1-0 | 3.20 | 59.4 | 60% | 20% | 0% |
+| 2 | 36752 Sharktooth Robotics | 4-1-0 | 3.20 | 59.4 | 60% | 20% | 0% |
 | 3 | 37617 Microbats | 4-1-0 | 3.20 | 56.4 | 80% | 0% | 0% |
 | 4 | 37618 Nunya Beezwax | 4-1-0 | 3.00 | 56.6 | 40% | 20% | 0% |
 | 5 | 29550 Lebob | 3-2-0 | 2.80 | 63.8 | 80% | 20% | 0% |
@@ -46,7 +46,7 @@ Computed rankings match the official rankings.
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | 37615 Hive Tide | 5-0-0 | 98.5 | 91.4 | 24.7 | 3.2 | 101.7 | 114.4 | 5.0 | 0.0 |
 | 2 | 37617 Microbats | 4-1-0 | 42.2 | 37.9 | 11.6 | -6.0 | 36.2 | 60.4 | 3.3 | +0.7 |
-| 3 | 36752 JCCA | 4-1-0 | 40.4 | 42.4 | 7.1 | 1.8 | 42.2 | 59.4 | 3.8 | +0.2 |
+| 3 | 36752 Sharktooth Robotics | 4-1-0 | 40.4 | 42.4 | 7.1 | 1.8 | 42.2 | 59.4 | 3.8 | +0.2 |
 | 4 | 29550 Lebob | 3-2-0 | 39.5 | 40.4 | 23.0 | -5.2 | 34.3 | 63.8 | 3.5 | -0.5 |
 | 5 | 31555 Error 404 | 3-2-0 | 23.9 | 18.4 | 9.3 | 0.7 | 24.6 | 61.6 | 2.9 | +0.1 |
 | 6 | 37618 Nunya Beezwax | 4-1-0 | 21.1 | 23.6 | 4.3 | 11.5 | 32.5 | 56.6 | 3.1 | +0.9 |
@@ -79,7 +79,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 11 | 29550 Lebob | 24.3 | 51.5 | 59% |
 | 12 | 37723 The Monks | 35.6 | 39.1 | 63% |
 | 13 | 37618 Nunya Beezwax | 35.5 | 39.6 | 66% |
-| 14 | 36752 JCCA | 19.0 | 42.2 | 67% |
+| 14 | 36752 Sharktooth Robotics | 19.0 | 42.2 | 67% |
 | 15 | 37725 3CGZ | 37.3 | 41.6 | 70% |
 
 ## Playoffs
@@ -91,7 +91,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Alliance | Captain | 1st pick | Record | Result |
 |---:|---|---|---:|---|
 | 1 | 37615 Hive Tide | 29550 Lebob | 3-0 | Winner |
-| 2 | 36752 JCCA | 37617 Microbats | 2-2 | Finalist |
+| 2 | 36752 Sharktooth Robotics | 37617 Microbats | 2-2 | Finalist |
 | 3 | 37618 Nunya Beezwax | 37658 Russel Robotics | 1-2 | Out in Lower Bracket Round 3 |
 | 4 | 31555 Error 404 | 37725 3CGZ | 0-2 | Out in Lower Bracket Round 2 |
 
@@ -114,11 +114,11 @@ Def: differences between teams are consistent with random match-to-match variati
 | Inspire Award 2nd Place | 37615 Hive Tide |
 | Winning Alliance - Captain | 37615 Hive Tide |
 | Winning Alliance - 1st Team Selected | 29550 Lebob |
-| Finalist Alliance - Captain | 36752 JCCA |
+| Finalist Alliance - Captain | 36752 Sharktooth Robotics |
 | Finalist Alliance - 1st Team Selected | 37617 Microbats |
 | Think Award | 37616 Ogyris Genoveva |
 | Connect Award | 37618 Nunya Beezwax |
-| Sustain Award | 36752 JCCA |
+| Sustain Award | 36752 Sharktooth Robotics |
 | Innovate Award sponsored by RTX | 37617 Microbats |
 | Control Award | 23771 EXOTECH |
 | Reach Award | 37658 Russel Robotics |

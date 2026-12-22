@@ -25,7 +25,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 32 qualificati
 | 1 | 19564 ITKAN Solar | 5-1-0 | 5.17 | 196.3 | 67% | 100% | 100% |
 | 2 | 21171 ITKAN Lunar | 6-0-0 | 4.67 | 149.8 | 67% | 100% | 100% |
 | 3 | 9045 Greenhill Robotics Green | 5-1-0 | 3.67 | 100.7 | 50% | 67% | 0% |
-| 4 | 36538 Crimson Command (UR) | 5-1-0 | 3.67 | 83.2 | 67% | 33% | 17% |
+| 4 | 36538 Crimson Command FTC | 5-1-0 | 3.67 | 83.2 | 67% | 33% | 17% |
 | 5 | 38470 HD-Tech | 5-1-0 | 3.50 | 69.3 | 67% | 17% | 17% |
 | 6 | 38297 MonkBots | 4-2-0 | 3.17 | 84.7 | 83% | 17% | 17% |
 | 7 | 37438 CDA Spontaneous Combust… | 4-2-0 | 3.00 | 66.0 | 83% | 17% | 0% |
@@ -54,7 +54,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 2 | 21171 ITKAN Lunar | 6-0-0 | 128.4 | 125.6 | 37.0 | 3.1 | 131.5 | 182.8 | 5.4 | +0.6 |
 | 3 | 9045 Greenhill Robotics Green | 5-1-0 | 83.5 | 76.7 | 25.1 | -13.7 | 69.9 | 106.5 | 4.5 | +0.5 |
 | 4 | 38297 MonkBots | 4-2-0 | 60.3 | 38.5 | 3.5 | 7.6 | 67.9 | 108.0 | 3.5 | +0.5 |
-| 5 | 36538 Crimson Command (UR) | 5-1-0 | 43.5 | 48.8 | 10.4 | 3.2 | 46.6 | 83.2 | 5.2 | -0.2 |
+| 5 | 36538 Crimson Command FTC | 5-1-0 | 43.5 | 48.8 | 10.4 | 3.2 | 46.6 | 83.2 | 5.2 | -0.2 |
 | 6 | 13072 Fellowship of the Robot | 1-5-0 | 39.1 | 28.9 | 8.6 | 6.6 | 45.7 | 88.2 | 3.6 | -2.6 |
 | 7 | 37626 ITKAN Wildflowers | 3-3-0 | 31.5 | 22.2 | 4.7 | 10.5 | 42.0 | 71.8 | 2.5 | +0.5 |
 | 8 | 36082 The-Viltrumites | 4-2-0 | 30.1 | 34.0 | 5.7 | 1.1 | 31.1 | 77.2 | 3.1 | +0.9 |
@@ -98,7 +98,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 18 | 15878 Braswell Bengalbots | 53.5 | 67.4 | 63% |
 | 19 | 38470 HD-Tech | 50.1 | 58.6 | 64% |
 | 20 | 24290 RoboRulers | 53.9 | 78.0 | 64% |
-| 21 | 36538 Crimson Command (UR) | 51.7 | 50.8 | 80% |
+| 21 | 36538 Crimson Command FTC | 51.7 | 50.8 | 80% |
 
 ## Glossary
 

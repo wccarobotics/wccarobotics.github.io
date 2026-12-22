@@ -29,7 +29,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualificati
 | 5 | 18359 Pymble Kids | 4-1-0 | 2.60 | 68.0 | 20% | 0% | 0% |
 | 6 | 36154 Actually Arsonists | 3-2-0 | 2.60 | 54.6 | 80% | 0% | 0% |
 | 7 | 21657 Crobits | 3-2-0 | 2.60 | 51.4 | 80% | 0% | 0% |
-| 8 | 36476 Kambala Robotics | 3-2-0 | 2.40 | 53.6 | 60% | 0% | 0% |
+| 8 | 36476 BananaBot | 3-2-0 | 2.40 | 53.6 | 60% | 0% | 0% |
 | 9 | 36153 TBA | 3-2-0 | 2.40 | 46.4 | 60% | 0% | 0% |
 | 10 | 29081 Melbourne RoboCats 29081 | 2-3-0 | 2.20 | 49.6 | 100% | 0% | 0% |
 | 11 | 32741 Chatswood HS RAMO | 2-3-0 | 2.20 | 42.8 | 100% | 0% | 0% |
@@ -59,7 +59,7 @@ Computed rankings match the official rankings.
 | 12 | 37063 The Joebytes | 4-1-0 | 21.1 | 26.5 | 4.5 | -5.5 | 15.6 | 54.8 | 3.2 | +0.8 |
 | 13 | 34804 Falcon Dynamics | 1-4-0 | 20.8 | 23.2 | 14.5 | -5.3 | 15.4 | 46.6 | 1.8 | -0.8 |
 | 14 | 32741 Chatswood HS RAMO | 2-3-0 | 17.6 | 18.0 | 6.1 | 11.3 | 29.0 | 42.8 | 1.6 | +0.4 |
-| 15 | 36476 Kambala Robotics | 3-2-0 | 15.9 | 23.3 | 11.0 | 1.9 | 17.8 | 53.6 | 2.8 | +0.2 |
+| 15 | 36476 BananaBot | 3-2-0 | 15.9 | 23.3 | 11.0 | 1.9 | 17.8 | 53.6 | 2.8 | +0.2 |
 | 16 | 37681 Error404 | 0-5-0 | 10.7 | 14.5 | 6.0 | -3.3 | 7.4 | 43.2 | 1.6 | -1.6 |
 
 Def: differences between teams are consistent with random match-to-match variation (p = 0.70); treat them as noise.
@@ -82,7 +82,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 12 | 37681 Error404 | 32.5 | 53.7 | 55% |
 | 13 | 36155 Dolce far niente | 27.9 | 49.4 | 57% |
 | 14 | 37063 The Joebytes | 33.7 | 48.5 | 70% |
-| 15 | 36476 Kambala Robotics | 37.7 | 48.7 | 72% |
+| 15 | 36476 BananaBot | 37.7 | 48.7 | 72% |
 | 16 | 36755 Melbourne RoboCats 36755 | 35.7 | 46.1 | 73% |
 
 ## Playoffs
@@ -124,7 +124,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Sustain Award | 29081 Melbourne RoboCats 29081 |
 | Innovate Award sponsored by RTX | 32741 Chatswood HS RAMO |
 | Control Award | 34804 Falcon Dynamics |
-| Reach Award | 36476 Kambala Robotics |
+| Reach Award | 36476 BananaBot |
 | Design Award | 18359 Pymble Kids |
 | Judges' Choice Award | 37014 NEW AI Green |
 

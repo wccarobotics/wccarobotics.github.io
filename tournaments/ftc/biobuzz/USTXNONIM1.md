@@ -32,7 +32,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 27 qualificati
 | 8 | 36923 CircuitForge | 3-2-0 | 2.40 | 35.0 | 60% | 0% | 0% |
 | 9 | 15524 Cardinalbots | 2-3-0 | 2.00 | 53.6 | 40% | 20% | 20% |
 | 10 | 27468 ITKAN SMS Matcha Buzz | 3-2-0 | 2.00 | 41.0 | 20% | 0% | 0% |
-| 11 | 36538 Crimson Command (UR) | 3-2-0 | 1.80 | 39.2 | 0% | 0% | 0% |
+| 11 | 36538 Crimson Command FTC | 3-2-0 | 1.80 | 39.2 | 0% | 0% | 0% |
 | 12 | 24290 RoboRulers | 2-3-0 | 1.60 | 47.8 | 20% | 20% | 0% |
 | 13 | 38297 MonkBots | 2-3-0 | 1.60 | 38.4 | 20% | 20% | 0% |
 | 14 | 9626 Hockabots | 2-3-0 | 1.60 | 28.0 | 40% | 0% | 0% |
@@ -58,7 +58,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 6 | 27468 ITKAN SMS Matcha Buzz | 3-2-0 | 32.2 | 29.0 | 11.3 | -11.6 | 20.6 | 45.0 | 2.9 | +0.1 |
 | 7 | 25659 RECOILROBOTICS | 3-2-0 | 26.5 | 20.3 | 1.4 | 7.3 | 33.9 | 72.4 | 3.0 | 0.0 |
 | 8 | 15524 Cardinalbots | 2-3-0 | 24.5 | 26.8 | 3.9 | 4.2 | 28.7 | 53.6 | 2.5 | -0.5 |
-| 9 | 36538 Crimson Command (UR) | 3-2-0 | 23.0 | 18.8 | 3.1 | -9.3 | 13.7 | 43.2 | 2.5 | +0.5 |
+| 9 | 36538 Crimson Command FTC | 3-2-0 | 23.0 | 18.8 | 3.1 | -9.3 | 13.7 | 43.2 | 2.5 | +0.5 |
 | 10 | 9626 Hockabots | 2-3-0 | 18.5 | 14.2 | 5.2 | -7.2 | 11.2 | 36.0 | 2.9 | -0.9 |
 | 11 | 13072 Fellowship of the Robot | 1-4-0 | 18.0 | 19.1 | -0.0 | -1.6 | 16.5 | 24.8 | 0.7 | +0.3 |
 | 12 | 36923 CircuitForge | 3-2-0 | 17.6 | 19.1 | 13.5 | 7.4 | 24.9 | 35.0 | 2.5 | +0.5 |
@@ -87,7 +87,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 7 | 19564 ITKAN Solar | 16.7 | 43.4 | 51% |
 | 8 | 15524 Cardinalbots | 29.1 | 66.1 | 51% |
 | 9 | 27468 ITKAN SMS Matcha Buzz | 12.8 | 45.9 | 52% |
-| 10 | 36538 Crimson Command (UR) | 20.2 | 49.5 | 53% |
+| 10 | 36538 Crimson Command FTC | 20.2 | 49.5 | 53% |
 | 11 | 24290 RoboRulers | 34.6 | 47.9 | 54% |
 | 12 | 32495 VeritasVikings | 34.5 | 58.5 | 56% |
 | 13 | 37626 ITKAN Wildflowers | 43.0 | 61.1 | 57% |

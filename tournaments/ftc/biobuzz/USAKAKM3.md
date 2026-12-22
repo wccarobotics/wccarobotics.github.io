@@ -38,7 +38,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 23 qualificati
 | 14 | 18848 Nautilus Gears | 1-4-0 | 1.20 | 56.4 | 60% | 0% | 0% |
 | 15 | 29659 Hackfish | 1-4-0 | 1.20 | 51.0 | 60% | 0% | 0% |
 | 16 | 19953 Soaring Circuits | 1-4-0 | 1.20 | 40.4 | 60% | 0% | 0% |
-| 17 | 16660 Technofeathers | 0-4-1 | 1.20 | 39.0 | 100% | 0% | 0% |
+| 17 | 16660 ERROR 404: Team Not Fou… | 0-4-1 | 1.20 | 39.0 | 100% | 0% | 0% |
 | 18 | 12656 ThunderBots | 0-5-0 | 1.00 | 44.8 | 100% | 0% | 0% |
 
 These rankings cover this meet only; the official rankings are league rankings that combine matches from every league meet.
@@ -62,7 +62,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 13 | 29659 Hackfish | 1-4-0 | 23.4 | 24.7 | 8.8 | 5.8 | 29.2 | 51.0 | 1.4 | -0.4 |
 | 14 | 12656 ThunderBots | 0-5-0 | 20.6 | 21.1 | 9.7 | 11.7 | 32.3 | 44.8 | 1.0 | -1.0 |
 | 15 | 25625 Mechalodons | 1-4-0 | 19.4 | 21.4 | 9.8 | -0.4 | 19.0 | 55.6 | 2.1 | -1.1 |
-| 16 | 16660 Technofeathers | 0-4-1 | 18.7 | 17.5 | 5.3 | -14.4 | 4.4 | 39.0 | 0.8 | -0.3 |
+| 16 | 16660 ERROR 404: Team Not Fou… | 0-4-1 | 18.7 | 17.5 | 5.3 | -14.4 | 4.4 | 39.0 | 0.8 | -0.3 |
 | 17 | 19953 Soaring Circuits | 1-4-0 | 14.4 | 14.7 | 3.9 | -2.4 | 12.0 | 40.4 | 1.1 | -0.1 |
 | 18 | 36460 Octo-π | 5-0-0 | 9.6 | 7.2 | 7.9 | -0.6 | 9.0 | 58.4 | 3.4 | +1.6 |
 
@@ -72,7 +72,7 @@ Def: differences between teams are consistent with random match-to-match variati
 
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
-| 1 | 16660 Technofeathers | 25.1 | 71.3 | 30% |
+| 1 | 16660 ERROR 404: Team Not Fou… | 25.1 | 71.3 | 30% |
 | 2 | 30503 Protostar | 28.9 | 72.0 | 34% |
 | 3 | 12656 ThunderBots | 24.2 | 66.9 | 34% |
 | 4 | 29659 Hackfish | 27.6 | 67.2 | 36% |

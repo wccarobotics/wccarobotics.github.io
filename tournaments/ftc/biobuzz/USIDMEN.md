@@ -27,7 +27,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 14 qualificati
 | 3 | 31552 Bot Masters | 4-2-0 | 2.00 | 30.7 | 0% | 0% | 0% |
 | 4 | 13003 Electromanders | 3-3-0 | 2.00 | 29.3 | 50% | 0% | 0% |
 | 5 | 38150 SI Imagineers | 3-3-0 | 1.83 | 35.7 | 33% | 0% | 0% |
-| 6 | 31970 Rusty Ratchets 31970 | 3-3-0 | 1.83 | 30.8 | 33% | 0% | 0% |
+| 6 | 31970 Rusty Ratchets | 3-3-0 | 1.83 | 30.8 | 33% | 0% | 0% |
 | 7 | 20371 Chargers | 2-4-0 | 1.67 | 35.3 | 67% | 0% | 0% |
 | 8 | 14147 High Voltage Couch Bana… | 1-5-0 | 1.17 | 33.8 | 67% | 0% | 0% |
 | 9 | 20169 The Quackens | 1-5-0 | 0.83 | 26.7 | 33% | 0% | 0% |
@@ -45,7 +45,7 @@ Computed rankings match the official rankings.
 | 5 | 13003 Electromanders | 3-3-0 | 16.3 | 13.3 | 3.5 | 3.0 | 19.3 | 32.7 | 2.8 | +0.2 |
 | 6 | 20371 Chargers | 2-4-0 | 16.0 | 16.1 | 9.0 | 0.7 | 16.8 | 35.3 | 2.4 | -0.4 |
 | 7 | 14147 High Voltage Couch Bana… | 1-5-0 | 12.7 | 13.6 | 6.3 | -1.0 | 11.7 | 33.8 | 1.7 | -0.7 |
-| 8 | 31970 Rusty Ratchets 31970 | 3-3-0 | 12.0 | 13.0 | -1.3 | 2.7 | 14.7 | 30.8 | 2.7 | +0.3 |
+| 8 | 31970 Rusty Ratchets | 3-3-0 | 12.0 | 13.0 | -1.3 | 2.7 | 14.7 | 30.8 | 2.7 | +0.3 |
 | 9 | 20169 The Quackens | 1-5-0 | 6.2 | 7.0 | 6.5 | -8.5 | -2.3 | 26.7 | 1.4 | -0.4 |
 
 Def: differences between teams are consistent with random match-to-match variation (p = 0.24); treat them as noise.
@@ -60,7 +60,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 4 | 20169 The Quackens | 20.5 | 39.7 | 49% |
 | 5 | 31552 Bot Masters | 14.3 | 35.9 | 51% |
 | 6 | 38150 SI Imagineers | 17.1 | 32.4 | 53% |
-| 7 | 31970 Rusty Ratchets 31970 | 18.8 | 37.5 | 55% |
+| 7 | 31970 Rusty Ratchets | 18.8 | 37.5 | 55% |
 | 8 | 5026 Tesla Coils | 17.9 | 32.4 | 55% |
 | 9 | 11973 Riverstone OtterBots | 14.2 | 28.7 | 59% |
 

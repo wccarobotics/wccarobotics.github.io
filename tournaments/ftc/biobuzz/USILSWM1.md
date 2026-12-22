@@ -31,7 +31,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 17 qualificati
 | 7 | 37545 Cougears Undercover | 2-3-0 | 2.40 | 87.0 | 80% | 40% | 0% |
 | 8 | 24030 Skyline Robotics | 3-2-0 | 2.40 | 65.2 | 60% | 0% | 0% |
 | 9 | 8620 Wormgear Warriors | 2-3-0 | 2.20 | 68.0 | 100% | 0% | 0% |
-| 10 | 24060 THE KNIGHTS | 2-3-0 | 2.20 | 67.6 | 100% | 0% | 0% |
+| 10 | 24060 CAD Crusaders | 2-3-0 | 2.20 | 67.6 | 100% | 0% | 0% |
 | 11 | 38944 Gear Girls JV | 2-3-0 | 2.00 | 72.8 | 80% | 0% | 0% |
 | 12 | 10254 MCHS RoboLions | 1-4-0 | 1.20 | 62.6 | 60% | 0% | 0% |
 | 13 | 19938 Knights of the Ping Pon… | 0-5-0 | 0.80 | 47.2 | 80% | 0% | 0% |
@@ -47,7 +47,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 3 | 37545 Cougears Undercover | 2-3-0 | 46.4 | 46.4 | 9.6 | 0.5 | 46.9 | 87.0 | 2.9 | -0.9 |
 | 4 | 7129 Robo Raiders | 3-2-0 | 40.6 | 40.6 | 12.3 | 7.7 | 48.3 | 68.8 | 2.2 | +0.8 |
 | 5 | 36054 First Baptist Academy E… | 4-1-0 | 40.5 | 40.5 | 11.0 | -3.6 | 36.9 | 85.2 | 3.5 | +0.5 |
-| 6 | 24060 THE KNIGHTS | 2-3-0 | 37.5 | 37.5 | 19.6 | 3.3 | 40.8 | 67.6 | 1.8 | +0.2 |
+| 6 | 24060 CAD Crusaders | 2-3-0 | 37.5 | 37.5 | 19.6 | 3.3 | 40.8 | 67.6 | 1.8 | +0.2 |
 | 7 | 24030 Skyline Robotics | 3-2-0 | 35.6 | 35.6 | 8.2 | 11.2 | 46.8 | 65.2 | 1.9 | +1.1 |
 | 8 | 38944 Gear Girls JV | 2-3-0 | 32.3 | 32.3 | 18.1 | 4.8 | 37.1 | 72.8 | 2.1 | -0.1 |
 | 9 | 8620 Wormgear Warriors | 2-3-0 | 31.8 | 31.8 | 12.9 | -2.7 | 29.1 | 68.0 | 2.3 | -0.3 |
@@ -62,7 +62,7 @@ Def: differences between teams are consistent with random match-to-match variati
 
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
-| 1 | 24060 THE KNIGHTS | 30.1 | 81.4 | 35% |
+| 1 | 24060 CAD Crusaders | 30.1 | 81.4 | 35% |
 | 2 | 24030 Skyline Robotics | 29.6 | 74.6 | 38% |
 | 3 | 7129 Robo Raiders | 26.7 | 76.1 | 40% |
 | 4 | 37545 Cougears Undercover | 40.6 | 78.0 | 47% |

@@ -13,7 +13,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 12 qualificati
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
-[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USWVFAN)
+[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USWVFAN) · [Livestream](https://www.youtube.com/live/S9wmWpNPtlg)
 
 - Qualification matches played: 12 of 12
 - Teams: 8 · Playoff alliances: 2 · Average OPR: 59.1 · Match margin σ: 55.4

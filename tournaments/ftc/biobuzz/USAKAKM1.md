@@ -36,7 +36,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 24 qualificati
 | 12 | 29659 Hackfish | 2-3-0 | 2.00 | 38.6 | 80% | 0% | 0% |
 | 13 | 29707 Obsidian | 2-3-0 | 1.80 | 35.6 | 60% | 0% | 0% |
 | 14 | 37454 π Lynx | 2-3-0 | 1.80 | 31.2 | 60% | 0% | 0% |
-| 15 | 16660 Technofeathers | 2-3-0 | 1.80 | 29.6 | 60% | 0% | 0% |
+| 15 | 16660 ERROR 404: Team Not Fou… | 2-3-0 | 1.80 | 29.6 | 60% | 0% | 0% |
 | 16 | 12651 Metal Knights | 2-3-0 | 1.60 | 31.8 | 40% | 0% | 0% |
 | 17 | 38152 Knightro | 1-3-1 | 1.40 | 33.8 | 60% | 0% | 0% |
 | 18 | 36460 Octo-π | 1-4-0 | 1.20 | 31.0 | 60% | 0% | 0% |
@@ -65,7 +65,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 15 | 3825 Ψ Lynx | 2-3-0 | 16.3 | 18.2 | 8.8 | 0.1 | 16.3 | 40.6 | 2.5 | -0.5 |
 | 16 | 38152 Knightro | 1-3-1 | 14.5 | 9.4 | 4.4 | -5.2 | 9.4 | 37.8 | 2.4 | -0.9 |
 | 17 | 12651 Metal Knights | 2-3-0 | 13.5 | 14.9 | 1.9 | 6.1 | 19.6 | 31.8 | 1.6 | +0.4 |
-| 18 | 16660 Technofeathers | 2-3-0 | 11.7 | 11.3 | 5.1 | 2.3 | 14.0 | 29.6 | 1.2 | +0.8 |
+| 18 | 16660 ERROR 404: Team Not Fou… | 2-3-0 | 11.7 | 11.3 | 5.1 | 2.3 | 14.0 | 29.6 | 1.2 | +0.8 |
 | 19 | 18672 Battalion Bots | 1-4-0 | -0.7 | 3.7 | 2.6 | 1.0 | 0.3 | 28.0 | 1.3 | -0.3 |
 
 Def: differences between teams are consistent with random match-to-match variation (p = 0.77); treat them as noise.
@@ -75,7 +75,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
 | 1 | 36460 Octo-π | 13.5 | 46.6 | 33% |
-| 2 | 16660 Technofeathers | 17.9 | 52.1 | 37% |
+| 2 | 16660 ERROR 404: Team Not Fou… | 17.9 | 52.1 | 37% |
 | 3 | 37454 π Lynx | 19.3 | 46.9 | 40% |
 | 4 | 20130 DaggerFly | 19.2 | 48.0 | 40% |
 | 5 | 12651 Metal Knights | 18.3 | 49.4 | 43% |

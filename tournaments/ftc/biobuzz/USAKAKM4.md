@@ -38,7 +38,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 24 qualificati
 | 14 | 29707 Obsidian | 1-4-0 | 1.60 | 50.2 | 100% | 0% | 0% |
 | 15 | 25625 Mechalodons | 1-4-0 | 1.60 | 40.6 | 100% | 0% | 0% |
 | 16 | 29659 Hackfish | 1-4-0 | 1.40 | 43.2 | 80% | 0% | 0% |
-| 17 | 16660 Technofeathers | 1-4-0 | 1.40 | 43.0 | 80% | 0% | 0% |
+| 17 | 16660 ERROR 404: Team Not Fou… | 1-4-0 | 1.40 | 43.0 | 80% | 0% | 0% |
 | 18 | 27970 Cyberian Tigers | 1-4-0 | 1.40 | 40.6 | 80% | 0% | 0% |
 | 19 | 19953 Soaring Circuits | 1-4-0 | 0.60 | 27.8 | 0% | 0% | 0% |
 
@@ -63,7 +63,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 13 | 12656 ThunderBots | 3-2-0 | 18.6 | 21.8 | 6.9 | -4.4 | 14.2 | 53.6 | 2.8 | +0.2 |
 | 14 | 29659 Hackfish | 1-4-0 | 17.4 | 19.4 | 4.6 | -5.0 | 12.4 | 43.2 | 1.1 | -0.1 |
 | 15 | 27970 Cyberian Tigers | 1-4-0 | 16.4 | 18.3 | 5.2 | -1.5 | 15.0 | 40.6 | 1.3 | -0.3 |
-| 16 | 16660 Technofeathers | 1-4-0 | 13.9 | 12.9 | 9.8 | -3.4 | 10.5 | 43.0 | 2.0 | -1.0 |
+| 16 | 16660 ERROR 404: Team Not Fou… | 1-4-0 | 13.9 | 12.9 | 9.8 | -3.4 | 10.5 | 43.0 | 2.0 | -1.0 |
 | 17 | 18848 Nautilus Gears | 2-3-0 | 12.7 | 8.8 | 7.1 | 12.4 | 25.1 | 38.6 | 1.5 | +0.5 |
 | 18 | 25625 Mechalodons | 1-4-0 | 12.2 | 11.6 | 10.4 | 8.3 | 20.5 | 40.6 | 0.7 | +0.3 |
 | 19 | 19953 Soaring Circuits | 1-4-0 | 1.2 | 0.9 | 1.4 | 0.7 | 1.9 | 27.8 | 0.9 | +0.1 |
@@ -88,7 +88,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 12 | 20139 Gigabyte | 27.0 | 53.1 | 52% |
 | 13 | 3825 Ψ Lynx | 24.9 | 49.1 | 53% |
 | 14 | 20129 Lupus Borealis | 28.1 | 52.8 | 54% |
-| 15 | 16660 Technofeathers | 29.1 | 52.5 | 57% |
+| 15 | 16660 ERROR 404: Team Not Fou… | 29.1 | 52.5 | 57% |
 | 16 | 38152 Knightro | 30.5 | 52.7 | 63% |
 | 17 | 12656 ThunderBots | 35.0 | 42.6 | 65% |
 | 18 | 26581 Tundra Tech | 36.9 | 53.3 | 66% |

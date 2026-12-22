@@ -91,6 +91,19 @@
     { "name": "FIRST Tech Challenge - Three Sisters League", "handle": "@ftcthreesistersleague", "region": "OR (Three Sisters League, Eugene)" },
     { "name": "NTX FTC", "handle": "@ntxftc", "region": "TX (North Texas leagues)" },
     { "name": "The Level Ups (10368)", "handle": "@10368TheLevelUps", "region": "OK (Carver League meets, Yukon; titles may not name the league)" },
-    { "name": "JUSTICE FTC", "handle": "@justiceftc", "region": "Brazil (Goiás; streamed an unofficial Oct 31 amistoso, may stream BRGOQ on Nov 12)" }
+    { "name": "JUSTICE FTC", "handle": "@justiceftc", "region": "Brazil (Goiás; streamed an unofficial Oct 31 amistoso, may stream BRGOQ on Nov 12)" },
+    { "name": "Polytechnic Puzzle Pieces", "handle": "@polytechnicpuzzlepieces3601", "region": "IL (Southern league, Edwardsville)" },
+    { "name": "Brain Stormz (10298)", "handle": "@BrainStormzFTC", "region": "CA (SoCal League S)" },
+    { "name": "Unique World Robotics", "handle": "@uniqueworldrobotics1283", "region": "UAE" },
+    { "name": "FIRST New Zealand", "handle": "@firstnewzealand", "region": "New Zealand" },
+    { "name": "Fe2O3", "handle": "@FTC-Fe2O3", "region": "OH (Dayton)" },
+    { "name": "RoboRibbits (23509)", "handle": "@RoboRibbitsFTC23509", "region": "GA (Douglasville league)" },
+    { "name": "WizzTech", "handle": "@wizztech2623", "region": "Romania" },
+    { "name": "Robo-Sapiens (19117)", "handle": "@teamrobosapiens19117", "region": "Romania" },
+    { "name": "BroBots Team", "handle": "@brobotsteam6259", "region": "Romania" },
+    { "name": "Decebal Tech", "handle": "@DecebalTech", "region": "Romania" },
+    { "name": "WV Robotics Alliance", "handle": "@WVRobot", "region": "WV" },
+    { "name": "ITKAN Janktastrophe (24064)", "handle": "@ftc24064", "region": "NC" },
+    { "name": "Hawaii FIRST Robotics", "handle": "@hawaiifirstrobotics", "region": "HI" }
   ]
 }

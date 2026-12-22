@@ -32,12 +32,12 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 36 qualificati
 | 8 | 31639 Rose City Robotics | 4-2-0 | 2.83 | 52.7 | 83% | 0% | 0% |
 | 9 | 17703 FullMetal Peregrines | 4-2-0 | 2.83 | 41.7 | 83% | 0% | 0% |
 | 10 | 31567 Nuts & Boltz | 4-2-0 | 2.50 | 54.8 | 50% | 0% | 0% |
-| 11 | 36684 Team MAX 4 | 3-3-0 | 2.50 | 39.7 | 100% | 0% | 0% |
+| 11 | 36684 MAX Thunder | 3-3-0 | 2.50 | 39.7 | 100% | 0% | 0% |
 | 12 | 36518 Technocats | 3-3-0 | 2.33 | 47.0 | 83% | 0% | 0% |
 | 13 | 23535 Titans | 3-3-0 | 2.17 | 49.3 | 67% | 0% | 0% |
 | 14 | 36068 Lumens² | 3-3-0 | 2.00 | 54.2 | 50% | 0% | 0% |
 | 15 | 15668 FullMetal Kestrels | 3-3-0 | 2.00 | 53.3 | 50% | 0% | 0% |
-| 16 | 36683 Team MAX 3 | 3-3-0 | 2.00 | 43.2 | 50% | 0% | 0% |
+| 16 | 36683 MAXIMUS | 3-3-0 | 2.00 | 43.2 | 50% | 0% | 0% |
 | 17 | 14345 R.U.R. (Ross' Universal… | 2-4-0 | 1.33 | 47.8 | 33% | 0% | 0% |
 | 18 | 8942 Team Max | 2-4-0 | 1.33 | 45.2 | 33% | 0% | 0% |
 | 19 | 30448 XLR8 Bots 30448 | 2-4-0 | 1.33 | 28.8 | 33% | 0% | 0% |
@@ -70,9 +70,9 @@ Computed rankings match the official rankings.
 | 15 | 36518 Technocats | 3-3-0 | 22.6 | 23.6 | 6.1 | 1.6 | 24.2 | 47.0 | 2.7 | +0.3 |
 | 16 | 8942 Team Max | 2-4-0 | 21.7 | 19.9 | 4.4 | -1.1 | 20.6 | 48.5 | 3.1 | -1.1 |
 | 17 | 20188 Hotchkiss EFX Gearcats A | 0-6-0 | 21.6 | 21.6 | -0.4 | 0.6 | 22.1 | 37.7 | 1.2 | -1.2 |
-| 18 | 36683 Team MAX 3 | 3-3-0 | 19.5 | 14.3 | 7.1 | -1.7 | 17.9 | 49.8 | 2.4 | +0.6 |
+| 18 | 36683 MAXIMUS | 3-3-0 | 19.5 | 14.3 | 7.1 | -1.7 | 17.9 | 49.8 | 2.4 | +0.6 |
 | 19 | 17703 FullMetal Peregrines | 4-2-0 | 18.6 | 15.2 | 4.5 | 9.1 | 27.7 | 45.0 | 2.7 | +1.3 |
-| 20 | 36684 Team MAX 4 | 3-3-0 | 16.5 | 16.0 | 8.8 | 5.8 | 22.3 | 43.0 | 1.9 | +1.1 |
+| 20 | 36684 MAX Thunder | 3-3-0 | 16.5 | 16.0 | 8.8 | 5.8 | 22.3 | 43.0 | 1.9 | +1.1 |
 | 21 | 30448 XLR8 Bots 30448 | 2-4-0 | 15.8 | 9.3 | 3.0 | -5.4 | 10.4 | 42.5 | 1.4 | +0.6 |
 | 22 | 5520 Aerospace Jets | 1-5-0 | 13.4 | 11.1 | -3.8 | -8.4 | 5.0 | 35.5 | 1.8 | -0.8 |
 | 23 | 27058 Evo Titans | 1-5-0 | 12.9 | 13.4 | 2.6 | -0.8 | 12.1 | 33.7 | 1.3 | -0.3 |
@@ -90,12 +90,12 @@ Def: differences between teams are consistent with random match-to-match variati
 | 4 | 30448 XLR8 Bots 30448 | 24.5 | 59.9 | 37% |
 | 5 | 30391 Penguin Robotics | 18.1 | 52.2 | 38% |
 | 6 | 15668 FullMetal Kestrels | 25.1 | 57.7 | 40% |
-| 7 | 36684 Team MAX 4 | 26.5 | 56.1 | 42% |
+| 7 | 36684 MAX Thunder | 26.5 | 56.1 | 42% |
 | 8 | 5520 Aerospace Jets | 24.7 | 54.1 | 44% |
 | 9 | 20189 Hotchkiss EFX Gearcats B | 22.8 | 53.0 | 45% |
 | 10 | 23658 Robodevils | 24.8 | 54.1 | 45% |
 | 11 | 23535 Titans | 28.4 | 55.0 | 48% |
-| 12 | 36683 Team MAX 3 | 30.3 | 55.1 | 49% |
+| 12 | 36683 MAXIMUS | 30.3 | 55.1 | 49% |
 | 13 | 36518 Technocats | 24.4 | 50.2 | 50% |
 | 14 | 30393 Lumens³ | 26.0 | 51.7 | 52% |
 | 15 | 17703 FullMetal Peregrines | 26.4 | 49.8 | 55% |
@@ -122,7 +122,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 3 | 36507 The GEARS | 31639 Rose City Robotics | 2-2 | Out in Lower Bracket Round 5 |
 | 4 | 23658 Robodevils | 30393 Lumens³ | 1-2 | Out in Lower Bracket Round 4 |
 | 5 | 40 HAX Robotics | 23535 Titans | 4-2 | Finalist |
-| 6 | 17703 FullMetal Peregrines | 36684 Team MAX 4 | 0-2 | Out in Lower Bracket Round 3 |
+| 6 | 17703 FullMetal Peregrines | 36684 MAX Thunder | 0-2 | Out in Lower Bracket Round 3 |
 
 ### Playoff matches
 

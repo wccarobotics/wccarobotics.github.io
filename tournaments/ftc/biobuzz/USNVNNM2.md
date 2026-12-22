@@ -13,7 +13,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 20 qualificati
 
 **Tip:** Click on any team number to highlight all of that team's appearances on the page, or click a column heading to sort.
 
-[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USNVNNM2)
+[Results on FTC Events](https://ftc-events.firstinspires.org/2026/USNVNNM2) · [Video](https://www.youtube.com/watch?v=DGyW0MeyS4U)
 
 - Qualification matches played: 20 of 20
 - Teams: 13 · Playoff alliances: 4 · Average OPR: 31.5 · Match margin σ: 28.4

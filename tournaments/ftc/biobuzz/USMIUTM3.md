@@ -23,8 +23,8 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 19 qualificati
 | Rank | Team | W-L-T | RP | Tiebreak | Swarm% | Pollinator1% | Pollinator2% |
 |---:|---|---:|---:|---:|---:|---:|---:|
 | 1 | 33345 Little Man | 5-0-0 | 3.00 | 33.8 | 0% | 0% | 0% |
-| 2 | 38679 Eppler 22 | 4-1-0 | 2.40 | 34.6 | 0% | 0% | 0% |
-| 3 | 38212 Eppler 16 | 4-1-0 | 2.40 | 32.8 | 0% | 0% | 0% |
+| 2 | 38679 The Techinators | 4-1-0 | 2.40 | 34.6 | 0% | 0% | 0% |
+| 3 | 38212 Vanguard | 4-1-0 | 2.40 | 32.8 | 0% | 0% | 0% |
 | 4 | 38211 Robotnik | 4-1-0 | 2.40 | 30.0 | 0% | 0% | 0% |
 | 5 | 38208 The Humans | 4-1-0 | 2.40 | 27.4 | 0% | 0% | 0% |
 | 6 | 33344 Coding Cobras | 3-2-0 | 1.80 | 34.2 | 0% | 0% | 0% |
@@ -44,13 +44,13 @@ These rankings cover this meet only; the official rankings are league rankings t
 
 | # | Team | W-L-T | OPR | npOPR | Auto | Def | Margin | Avg Score | xW | Luck |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 38679 Eppler 22 | 4-1-0 | 23.6 | 23.0 | 5.2 | 6.1 | 29.7 | 35.6 | 2.9 | +1.1 |
+| 1 | 38679 The Techinators | 4-1-0 | 23.6 | 23.0 | 5.2 | 6.1 | 29.7 | 35.6 | 2.9 | +1.1 |
 | 2 | 33345 Little Man | 5-0-0 | 21.3 | 17.4 | -0.6 | 4.6 | 25.9 | 37.8 | 3.6 | +1.4 |
 | 3 | 33344 Coding Cobras | 3-2-0 | 19.5 | 20.3 | 13.0 | -2.0 | 17.5 | 34.2 | 2.8 | +0.2 |
 | 4 | 38185 BuzzBots | 3-2-0 | 19.0 | 19.3 | 5.3 | 0.7 | 19.6 | 30.6 | 2.6 | +0.4 |
 | 5 | 38675 Shelby Sparks | 0-5-0 | 18.4 | 15.2 | 11.9 | -3.5 | 14.9 | 34.0 | 2.8 | -2.8 |
 | 6 | 38173 FOJJ | 1-4-0 | 18.3 | 19.8 | -0.2 | -2.2 | 16.1 | 32.4 | 2.3 | -1.3 |
-| 7 | 38212 Eppler 16 | 4-1-0 | 17.5 | 17.0 | 6.2 | 1.3 | 18.8 | 33.8 | 3.1 | +0.9 |
+| 7 | 38212 Vanguard | 4-1-0 | 17.5 | 17.0 | 6.2 | 1.3 | 18.8 | 33.8 | 3.1 | +0.9 |
 | 8 | 38211 Robotnik | 4-1-0 | 17.0 | 14.4 | 9.2 | 3.8 | 20.8 | 34.0 | 3.4 | +0.6 |
 | 9 | 38677 Sardines | 2-3-0 | 16.8 | 18.1 | 7.5 | -5.7 | 11.1 | 35.2 | 3.3 | -1.3 |
 | 10 | 38815 The Knights | 1-4-0 | 16.0 | 11.9 | -3.2 | -8.8 | 7.2 | 31.2 | 2.5 | -1.5 |
@@ -67,7 +67,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
 | 1 | 38206 Tech Knights | 15.4 | 36.2 | 36% |
-| 2 | 38679 Eppler 22 | 12.0 | 31.6 | 41% |
+| 2 | 38679 The Techinators | 12.0 | 31.6 | 41% |
 | 3 | 38173 FOJJ | 14.1 | 33.3 | 41% |
 | 4 | 38185 BuzzBots | 11.6 | 30.7 | 45% |
 | 5 | 38209 The Uniteds | 14.4 | 31.5 | 45% |
@@ -77,7 +77,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 9 | 38675 Shelby Sparks | 15.6 | 31.5 | 50% |
 | 10 | 38207 The Thunder Nuggets | 17.7 | 33.5 | 51% |
 | 11 | 33345 Little Man | 16.5 | 30.3 | 57% |
-| 12 | 38212 Eppler 16 | 16.3 | 29.8 | 57% |
+| 12 | 38212 Vanguard | 16.3 | 29.8 | 57% |
 | 13 | 38677 Sardines | 18.4 | 30.0 | 63% |
 | 14 | 38211 Robotnik | 17.0 | 27.6 | 65% |
 | 15 | 38210 The Trampoline Chihuahu… | 19.5 | 29.5 | 65% |

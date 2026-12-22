@@ -45,7 +45,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 51 qualificati
 | 21 | 34730 sipisix | 2-4-0 | 2.00 | 77.5 | 67% | 33% | 0% |
 | 22 | 32728 Celestial | 2-4-0 | 1.83 | 84.5 | 50% | 33% | 0% |
 | 23 | 36465 infiNIS | 2-4-0 | 1.83 | 67.2 | 83% | 0% | 0% |
-| 24 | 25528 Nomadic Dragons | 2-4-0 | 1.83 | 65.8 | 67% | 17% | 0% |
+| 24 | 25528 tuganjer | 2-4-0 | 1.83 | 65.8 | 67% | 17% | 0% |
 | 25 | 22975 BilOrda | 2-4-0 | 1.83 | 53.8 | 50% | 33% | 0% |
 | 26 | 28862 Red Lotus | 2-4-0 | 1.67 | 73.2 | 33% | 33% | 0% |
 | 27 | 25547 ASPIRE | 2-4-0 | 1.67 | 59.8 | 50% | 17% | 0% |
@@ -74,7 +74,7 @@ Computed rankings match the official rankings.
 | 9 | 28862 Red Lotus | 2-4-0 | 53.9 | 51.6 | 10.9 | 6.4 | 60.3 | 76.5 | 2.2 | -0.2 |
 | 10 | 24783 Venom | 4-2-0 | 46.8 | 52.0 | 11.5 | -4.2 | 42.6 | 97.5 | 3.5 | +0.5 |
 | 11 | 29162 xCellence | 5-1-0 | 45.6 | 42.6 | 6.0 | 13.9 | 59.5 | 97.7 | 3.7 | +1.3 |
-| 12 | 25528 Nomadic Dragons | 2-4-0 | 44.4 | 35.0 | 21.7 | 0.1 | 44.5 | 79.2 | 1.7 | +0.3 |
+| 12 | 25528 tuganjer | 2-4-0 | 44.4 | 35.0 | 21.7 | 0.1 | 44.5 | 79.2 | 1.7 | +0.3 |
 | 13 | 34730 sipisix | 2-4-0 | 42.0 | 33.7 | 14.5 | -5.6 | 36.4 | 87.5 | 3.0 | -1.0 |
 | 14 | 33595 TOLQYN | 4-2-0 | 41.9 | 36.8 | 13.9 | 4.6 | 46.4 | 73.3 | 3.3 | +0.7 |
 | 15 | 32728 Celestial | 2-4-0 | 40.5 | 38.0 | 3.4 | 4.2 | 44.7 | 87.8 | 3.0 | -1.0 |
@@ -105,7 +105,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | # | Team | Partner OPR | Opp OPR | Avg-team win% |
 |---:|---|---:|---:|---:|
 | 1 | 24804 xCeption | 16.9 | 91.3 | 25% |
-| 2 | 25528 Nomadic Dragons | 34.8 | 110.7 | 27% |
+| 2 | 25528 tuganjer | 34.8 | 110.7 | 27% |
 | 3 | 28862 Red Lotus | 20.2 | 89.6 | 29% |
 | 4 | 39731 Nexora | 34.7 | 115.7 | 31% |
 | 5 | 38767 Atlantix | 31.8 | 86.3 | 37% |
@@ -186,7 +186,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | Connect Award | 25272 Bil-Barbie |
 | Connect Award 2nd Place | 28888 InSpectors |
 | Sustain Award | 24783 Venom |
-| Innovate Award sponsored by RTX | 25528 Nomadic Dragons |
+| Innovate Award sponsored by RTX | 25528 tuganjer |
 | Control Award | 34350 OZGE |
 | Control Award 2nd Place | 37721 AQQU |
 | Reach Award | 28862 Red Lotus |

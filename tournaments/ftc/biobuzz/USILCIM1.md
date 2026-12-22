@@ -30,7 +30,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 15 qualificati
 | 6 | 15387 Maroon Mechanics | 2-3-0 | 2.00 | 38.8 | 80% | 0% | 0% |
 | 7 | 6596 Robotic Rams | 2-3-0 | 1.80 | 32.0 | 60% | 0% | 0% |
 | 8 | 11177 Gear Grinders | 2-3-0 | 1.80 | 26.8 | 60% | 0% | 0% |
-| 9 | 37450 BroncoBoTs#2 | 2-3-0 | 1.60 | 34.0 | 40% | 0% | 0% |
+| 9 | 37450 TurboBoTs | 2-3-0 | 1.60 | 34.0 | 40% | 0% | 0% |
 | 10 | 15356 BEASTBOTZ | 2-3-0 | 1.60 | 27.8 | 40% | 0% | 0% |
 | 11 | 24149 Marquette RoboCru | 2-3-0 | 1.20 | 19.8 | 0% | 0% | 0% |
 | 12 | 31018 BroncoBoTs | 0-5-0 | 0.00 | 21.4 | 0% | 0% | 0% |
@@ -45,7 +45,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 2 | 31893 Sherrardians of the Gal… | 3-2-0 | 24.7 | 20.9 | 6.3 | -0.1 | 24.6 | 39.6 | 3.4 | -0.4 |
 | 3 | 21930 The Green Machine | 4-1-0 | 21.6 | 21.2 | -3.6 | -2.2 | 19.5 | 41.6 | 3.3 | +0.7 |
 | 4 | 13594 Sherrard TiGEARS | 3-2-0 | 19.8 | 20.2 | 3.1 | -0.4 | 19.4 | 37.4 | 3.1 | -0.1 |
-| 5 | 37450 BroncoBoTs#2 | 2-3-0 | 18.3 | 18.9 | 2.7 | -3.1 | 15.2 | 34.0 | 2.8 | -0.8 |
+| 5 | 37450 TurboBoTs | 2-3-0 | 18.3 | 18.9 | 2.7 | -3.1 | 15.2 | 34.0 | 2.8 | -0.8 |
 | 6 | 15387 Maroon Mechanics | 2-3-0 | 18.2 | 19.0 | 15.1 | 2.2 | 20.5 | 38.8 | 2.1 | -0.1 |
 | 7 | 14167 The Savage Penguins | 3-2-0 | 16.8 | 17.5 | 6.3 | -0.1 | 16.7 | 40.0 | 3.3 | -0.3 |
 | 8 | 15356 BEASTBOTZ | 2-3-0 | 13.5 | 14.1 | 3.6 | 1.0 | 14.5 | 27.8 | 1.8 | +0.2 |
@@ -66,7 +66,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 4 | 15356 BEASTBOTZ | 14.3 | 34.2 | 44% |
 | 5 | 11177 Gear Grinders | 13.3 | 31.3 | 46% |
 | 6 | 31893 Sherrardians of the Gal… | 14.9 | 32.6 | 48% |
-| 7 | 37450 BroncoBoTs#2 | 15.7 | 33.2 | 53% |
+| 7 | 37450 TurboBoTs | 15.7 | 33.2 | 53% |
 | 8 | 6596 Robotic Rams | 20.5 | 33.0 | 54% |
 | 9 | 13594 Sherrard TiGEARS | 17.6 | 32.3 | 56% |
 | 10 | 9189 All Charged Up | 17.3 | 31.9 | 58% |

@@ -24,7 +24,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 23 qualificati
 |---:|---|---:|---:|---:|---:|---:|---:|
 | 1 | 19571 The Robo Brigade | 5-0-0 | 4.00 | 77.4 | 100% | 0% | 0% |
 | 2 | 10219 Batteries Not Included … | 5-0-0 | 4.00 | 67.8 | 100% | 0% | 0% |
-| 3 | 15156 Marist 15156 | 4-1-0 | 3.40 | 62.4 | 100% | 0% | 0% |
+| 3 | 15156 AUTONOMOUS IDENTITY | 4-1-0 | 3.40 | 62.4 | 100% | 0% | 0% |
 | 4 | 16282 Bot Bytes the Rust | 4-1-0 | 3.20 | 50.2 | 80% | 0% | 0% |
 | 5 | 14468 [Undefined] | 3-2-0 | 2.80 | 76.0 | 100% | 0% | 0% |
 | 6 | 31978 Delta T | 3-2-0 | 2.60 | 69.8 | 80% | 0% | 0% |
@@ -58,7 +58,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 9 | 16282 Bot Bytes the Rust | 4-1-0 | 22.8 | 19.4 | 0.6 | -3.7 | 19.1 | 54.2 | 2.5 | +1.5 |
 | 10 | 12687 The Sharks | 2-3-0 | 22.8 | 21.9 | 8.3 | 5.8 | 28.6 | 47.6 | 1.6 | +0.4 |
 | 11 | 16345 Robo Dragons | 2-3-0 | 22.1 | 23.7 | 5.0 | 1.1 | 23.2 | 49.2 | 1.8 | +0.2 |
-| 12 | 15156 Marist 15156 | 4-1-0 | 21.1 | 23.6 | -1.3 | -4.2 | 16.9 | 62.4 | 3.3 | +0.7 |
+| 12 | 15156 AUTONOMOUS IDENTITY | 4-1-0 | 21.1 | 23.6 | -1.3 | -4.2 | 16.9 | 62.4 | 3.3 | +0.7 |
 | 13 | 14943 Weber RamBots | 1-4-0 | 18.0 | 18.3 | 4.8 | -1.3 | 16.7 | 43.0 | 1.3 | -0.3 |
 | 14 | 14470 AimBotz | 1-4-0 | 13.9 | 14.8 | 5.2 | -10.6 | 3.3 | 47.8 | 2.4 | -1.4 |
 | 15 | 26367 Spider Bytes | 2-3-0 | 13.1 | 13.0 | 8.7 | 1.7 | 14.8 | 38.4 | 1.6 | +0.4 |
@@ -89,7 +89,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 15 | 26367 Spider Bytes | 25.3 | 48.2 | 60% |
 | 16 | 10219 Batteries Not Included … | 27.8 | 46.2 | 66% |
 | 17 | 14100 The Smooth Operators | 30.4 | 48.0 | 68% |
-| 18 | 15156 Marist 15156 | 40.9 | 44.1 | 79% |
+| 18 | 15156 AUTONOMOUS IDENTITY | 40.9 | 44.1 | 79% |
 
 ## Glossary
 

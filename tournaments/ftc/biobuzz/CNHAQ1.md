@@ -127,7 +127,7 @@ Def: differences between teams are consistent with random match-to-match variati
 |---|---|---:|---:|---|
 | Upper Bracket Round 1 Match 1 | 12527 / 24567 (A4) | **200** | 186 | 32198 / 19419 (A5) |
 | Upper Bracket Round 1 Match 2 | 23845 / 16095 (A3) | **207** | 127 | 16093 / 27570 (A6) |
-| Upper Bracket Round 2 Match 3 | 32008 / 22389 (A1) | **169** | 40 | 12527 / 24567 (A4) |
+| Upper Bracket Round 2 Match 3 | 32008 / 22389 (A1) | **169** | 0 | 12527 / 24567 (A4) |
 | Upper Bracket Round 2 Match 4 | 19859 / 19600 (A2) | **234** | 158 | 23845 / 16095 (A3) |
 | Lower Bracket Round 3 Match 5 | 12527 / 24567 (A4) | **208** | 114 | 16093 / 27570 (A6) |
 | Lower Bracket Round 3 Match 6 | 23845 / 16095 (A3) | **232** | 120 | 32198 / 19419 (A5) |

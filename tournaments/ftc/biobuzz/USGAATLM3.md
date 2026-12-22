@@ -31,7 +31,7 @@ Rankings, OPR, schedule difficulty, and more, calculated from the 22 qualificati
 | 7 | 12687 The Sharks | 4-1-0 | 3.20 | 52.8 | 80% | 0% | 0% |
 | 8 | 26367 Spider Bytes | 3-2-0 | 2.60 | 50.2 | 80% | 0% | 0% |
 | 9 | 14470 AimBotz | 2-3-0 | 2.20 | 61.6 | 100% | 0% | 0% |
-| 10 | 15156 Marist 15156 | 2-3-0 | 2.20 | 56.8 | 100% | 0% | 0% |
+| 10 | 15156 AUTONOMOUS IDENTITY | 2-3-0 | 2.20 | 56.8 | 100% | 0% | 0% |
 | 11 | 36113 CHRIST Culture Robotics | 2-3-0 | 2.00 | 50.0 | 80% | 0% | 0% |
 | 12 | 34622 Magic Smoke Robotics & … | 2-3-0 | 1.80 | 43.4 | 60% | 0% | 0% |
 | 13 | 112 RoboKnights Team 112 | 1-4-0 | 1.60 | 67.6 | 100% | 0% | 0% |
@@ -54,7 +54,7 @@ These rankings cover this meet only; the official rankings are league rankings t
 | 6 | 112 RoboKnights Team 112 | 1-4-0 | 41.2 | 41.2 | 19.4 | -11.4 | 29.8 | 67.6 | 2.2 | -1.2 |
 | 7 | 15290 RoboKnights 15290 | 1-4-0 | 30.4 | 32.1 | 4.7 | -3.4 | 27.0 | 62.4 | 2.3 | -1.3 |
 | 8 | 12687 The Sharks | 4-1-0 | 26.3 | 26.0 | 2.9 | 3.5 | 29.8 | 52.8 | 2.8 | +1.2 |
-| 9 | 15156 Marist 15156 | 2-3-0 | 25.1 | 25.1 | 18.9 | -0.2 | 24.9 | 56.8 | 2.0 | 0.0 |
+| 9 | 15156 AUTONOMOUS IDENTITY | 2-3-0 | 25.1 | 25.1 | 18.9 | -0.2 | 24.9 | 56.8 | 2.0 | 0.0 |
 | 10 | 14943 Weber RamBots | 0-5-0 | 21.7 | 21.1 | 6.9 | -3.0 | 18.7 | 47.0 | 1.2 | -1.2 |
 | 11 | 12689 Marist 12689 | 1-4-0 | 20.2 | 20.0 | 4.7 | 6.0 | 26.2 | 47.0 | 1.5 | -0.5 |
 | 12 | 14470 AimBotz | 2-3-0 | 19.7 | 19.7 | 1.8 | -2.5 | 17.2 | 61.6 | 2.5 | -0.5 |
@@ -76,7 +76,7 @@ Def: differences between teams are consistent with random match-to-match variati
 | 4 | 12689 Marist 12689 | 26.8 | 77.6 | 39% |
 | 5 | 14468 [Undefined] | 27.5 | 62.9 | 42% |
 | 6 | 112 RoboKnights Team 112 | 26.9 | 70.9 | 46% |
-| 7 | 15156 Marist 15156 | 31.7 | 64.9 | 48% |
+| 7 | 15156 AUTONOMOUS IDENTITY | 31.7 | 64.9 | 48% |
 | 8 | 15290 RoboKnights 15290 | 32.0 | 67.1 | 49% |
 | 9 | 34622 Magic Smoke Robotics & … | 35.8 | 63.4 | 52% |
 | 10 | 36113 CHRIST Culture Robotics | 32.6 | 66.7 | 53% |
